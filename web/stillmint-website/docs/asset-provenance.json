@@ -1,0 +1,66 @@
+[
+  {
+    "kind": "screenshot",
+    "file": "assets/organize-de.png",
+    "language": "de",
+    "source": "actual Stillmint app, dedicated iPhone 17 Simulator with demonstration data",
+    "date": "2026-12-05",
+    "sha256": "05f4c86fae1989702322f65bb51e18a36929aa58abee5cab506c29959eb21fe9"
+  },
+  {
+    "kind": "screenshot",
+    "file": "assets/organize-en.png",
+    "language": "en",
+    "source": "actual Stillmint app, dedicated iPhone 17 Simulator with demonstration data",
+    "date": "2026-12-05",
+    "sha256": "08bdcd6a681a50ba51ccfe06310230b89fca060127b492ea4f596b4cbfb5777f"
+  },
+  {
+    "kind": "screenshot",
+    "file": "assets/organize-es.png",
+    "language": "es",
+    "source": "actual Stillmint app, dedicated iPhone 17 Simulator with demonstration data",
+    "date": "2026-12-05",
+    "sha256": "528480ff76c928a17cca25019f1cf5b370b7d188336cf7029524be208409c431"
+  },
+  {
+    "kind": "screenshot",
+    "file": "assets/organize-fr.png",
+    "language": "fr",
+    "source": "actual Stillmint app, dedicated iPhone 17 Simulator with demonstration data",
+    "date": "2026-12-05",
+    "sha256": "c73122a6a47f263d9b1ea243c9a4b40a35ffa0c33b260c19042ca0a4f88d9b0b"
+  },
+  {
+    "kind": "screenshot",
+    "file": "assets/organize-ja.png",
+    "language": "ja",
+    "source": "actual Stillmint app, dedicated iPhone 17 Simulator with demonstration data",
+    "date": "2026-12-05",
+    "sha256": "122b3b3a03a20f132d1cf59b0d78cb54af35398ad5cb788950439ec90985db2d"
+  },
+  {
+    "kind": "screenshot",
+    "file": "assets/organize-ko.png",
+    "language": "ko",
+    "source": "actual Stillmint app, dedicated iPhone 17 Simulator with demonstration data",
+    "date": "2026-12-05",
+    "sha256": "b2f48b3b607759878f46ab561d209a792c9e05eee7215769d057d635345c4409"
+  },
+  {
+    "kind": "screenshot",
+    "file": "assets/organize-zh-Hans.png",
+    "language": "zh-Hans",
+    "source": "actual Stillmint app, dedicated iPhone 17 Simulator with demonstration data",
+    "date": "2026-12-05",
+    "sha256": "193e8eb61c532340efe87f60b5dbf021f30a2eaf8600c6bfa8c42da438b40692"
+  },
+  {
+    "kind": "screenshot",
+    "file": "assets/welcome-en.png",
+    "language": "en",
+    "source": "actual Stillmint app, dedicated iPhone 17 Simulator with demonstration data",
+    "date": "2026-12-05",
+    "sha256": "355a947b93539c43048f0951c59e0a68c0a9dcd0e0c20e2b3c85843d60554fb6"
+  }
+]

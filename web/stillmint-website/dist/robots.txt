@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://stillmint.upupdays.com/sitemap.xml
