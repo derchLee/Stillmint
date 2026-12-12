@@ -1,34 +1,112 @@
 import SwiftUI
 
 enum CKColor {
-    private static func adaptive(light: UIColor, dark: UIColor) -> Color {
-        Color(UIColor { $0.userInterfaceStyle == .dark ? dark : light })
+    private static func color(_ rgb: UInt32) -> UIColor {
+        UIColor(red: CGFloat((rgb >> 16) & 255) / 255, green: CGFloat((rgb >> 8) & 255) / 255, blue: CGFloat(rgb & 255) / 255, alpha: 1)
     }
-    static let canvas = adaptive(light: UIColor(red: 0.969, green: 0.973, blue: 0.961, alpha: 1), dark: UIColor(red: 0.063, green: 0.071, blue: 0.063, alpha: 1))
-    static let surface = adaptive(light: .white, dark: UIColor(red: 0.106, green: 0.118, blue: 0.106, alpha: 1))
-    static let muted = adaptive(light: UIColor(red: 0.933, green: 0.945, blue: 0.929, alpha: 1), dark: UIColor(red: 0.145, green: 0.161, blue: 0.145, alpha: 1))
-    static let ink = adaptive(light: UIColor(red: 0.094, green: 0.125, blue: 0.098, alpha: 1), dark: UIColor(red: 0.953, green: 0.965, blue: 0.945, alpha: 1))
-    static let secondary = adaptive(light: UIColor(red: 0.325, green: 0.376, blue: 0.341, alpha: 1), dark: UIColor(red: 0.702, green: 0.741, blue: 0.710, alpha: 1))
-    static let keep = adaptive(light: UIColor(red: 0.090, green: 0.420, blue: 0.318, alpha: 1), dark: UIColor(red: 0.380, green: 0.788, blue: 0.655, alpha: 1))
-    static let keepSurface = adaptive(light: UIColor(red: 0.867, green: 0.953, blue: 0.914, alpha: 1), dark: UIColor(red: 0.090, green: 0.227, blue: 0.188, alpha: 1))
-    static let focus = adaptive(light: UIColor(red: 0.192, green: 0.361, blue: 0.745, alpha: 1), dark: UIColor(red: 0.557, green: 0.694, blue: 1, alpha: 1))
-    static let onFocus = adaptive(light: .white, dark: UIColor(red: 0.063, green: 0.071, blue: 0.063, alpha: 1))
+    private static func adaptive(light: UInt32, dark: UInt32) -> Color {
+        Color(UIColor { $0.userInterfaceStyle == .dark ? color(dark) : color(light) })
+    }
+    static let canvas = adaptive(light: 0xF4F7F6, dark: 0x101A18)
+    static let surface = adaptive(light: 0xFFFFFF, dark: 0x1B2925)
+    static let ink = adaptive(light: 0x142B25, dark: 0xEDF7F1)
+    static let secondary = adaptive(light: 0x52675F, dark: 0xB2C7BD)
+    static let focus = adaptive(light: 0x11664D, dark: 0x7DE1B7)
+    static let onFocus = adaptive(light: 0xFFFFFF, dark: 0x142B25)
+    static let danger = adaptive(light: 0xB42332, dark: 0xFFB3BC)
+    static let keep = focus
+    static let keepSurface = focus.opacity(0.08)
+    static let muted = focus.opacity(0.12)
 }
 
 struct PrimaryButtonStyle: ButtonStyle {
     @Environment(\.isEnabled) private var isEnabled
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    var destructive = false
     func makeBody(configuration: Configuration) -> some View {
         configuration.label
             .font(.headline).frame(maxWidth: .infinity, minHeight: 44)
-            .padding(.horizontal, 16).foregroundStyle(isEnabled ? CKColor.onFocus : CKColor.secondary)
-            .background(CKColor.focus.opacity(isEnabled ? (configuration.isPressed ? 0.75 : 1) : 0.18), in: RoundedRectangle(cornerRadius: 14))
+            .padding(.horizontal, 16).padding(.vertical, 8)
+            .foregroundStyle(isEnabled ? CKColor.onFocus : CKColor.secondary)
+            .background((destructive ? CKColor.danger : CKColor.focus).opacity(isEnabled ? (configuration.isPressed ? 0.78 : 1) : 0.12), in: RoundedRectangle(cornerRadius: 16))
+            .animation(reduceMotion ? nil : .easeOut(duration: 0.1), value: configuration.isPressed)
             .layoutProbe("primaryAction")
+    }
+}
+
+struct CKSecondaryButtonStyle: ButtonStyle {
+    @Environment(\.isEnabled) private var isEnabled
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    func makeBody(configuration: Configuration) -> some View {
+        configuration.label.font(.body.weight(.semibold))
+            .frame(maxWidth: .infinity, minHeight: 44).padding(.horizontal, 12).padding(.vertical, 4)
+            .foregroundStyle(isEnabled ? CKColor.focus : CKColor.secondary)
+            .background(CKColor.focus.opacity(configuration.isPressed ? 0.12 : 0.04), in: RoundedRectangle(cornerRadius: 16))
+            .overlay { RoundedRectangle(cornerRadius: 16).strokeBorder(CKColor.focus.opacity(isEnabled ? 0.4 : 0.14), lineWidth: 1) }
+            .animation(reduceMotion ? nil : .easeOut(duration: 0.1), value: configuration.isPressed)
+    }
+}
+
+struct CKIconBadge: View {
+    let symbol: String
+    var body: some View {
+        Image(systemName: symbol).font(.system(size: 24, weight: .semibold))
+            .foregroundStyle(CKColor.focus).frame(width: 44, height: 44)
+            .background(CKColor.keepSurface, in: RoundedRectangle(cornerRadius: 14))
+            .accessibilityHidden(true)
+    }
+}
+
+private struct CKSurface: ViewModifier {
+    let tinted: Bool
+    func body(content: Content) -> some View {
+        content.frame(maxWidth: .infinity, alignment: .leading).padding(16)
+            .background {
+                RoundedRectangle(cornerRadius: 22).fill(CKColor.surface)
+                    .overlay { if tinted { RoundedRectangle(cornerRadius: 22).fill(CKColor.keepSurface) } }
+            }
+            .overlay { RoundedRectangle(cornerRadius: 22).strokeBorder(CKColor.secondary.opacity(0.14), lineWidth: 1) }
+    }
+}
+
+struct CKPanel<Content: View>: View {
+    private let content: Content
+    init(@ViewBuilder content: () -> Content) { self.content = content() }
+    var body: some View { content.modifier(CKSurface(tinted: false)) }
+}
+
+struct CKPanelGroupBoxStyle: GroupBoxStyle {
+    func makeBody(configuration: Configuration) -> some View {
+        VStack(alignment: .leading, spacing: 12) {
+            configuration.label.font(.headline)
+            configuration.content.frame(maxWidth: .infinity, alignment: .leading)
+        }.modifier(CKSurface(tinted: false))
+    }
+}
+
+struct CKSectionHeading: View {
+    let title: String
+    let symbol: String
+    var body: some View {
+        Label(title, systemImage: symbol).font(.headline).foregroundStyle(CKColor.ink).textCase(nil)
+    }
+}
+
+extension View {
+    func ckPanel(tinted: Bool = false) -> some View { modifier(CKSurface(tinted: tinted)) }
+    func ckScreen() -> some View {
+        foregroundStyle(CKColor.ink).tint(CKColor.focus)
+            .groupBoxStyle(CKPanelGroupBoxStyle()).scrollContentBackground(.hidden)
+            .background(CKColor.canvas)
+    }
+    func ckList() -> some View {
+        listStyle(.insetGrouped).listRowSeparatorTint(CKColor.secondary.opacity(0.14)).ckScreen()
     }
 }
 
 struct PrivacyPill: View {
     var body: some View {
-        Label("Analyzed on your iPhone", systemImage: "checkmark.shield")
+        Label(L10n.text("Analyzed on your iPhone"), systemImage: "checkmark.shield")
             .font(.subheadline.weight(.semibold)).foregroundStyle(CKColor.keep)
             .padding(.horizontal, 12).frame(minHeight: 44)
             .background(CKColor.keepSurface, in: Capsule())

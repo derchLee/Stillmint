@@ -1,0 +1,684 @@
+"Select these items" = "Seleccionar estos elementos";
+"Select these copies" = "Seleccionar estas copias";
+"Unmarked items are kept for now. Marked items stay selected." = "Los elementos sin marcar se conservan por ahora. Los marcados siguen seleccionados.";
+"Only this group. Kept and protected items are not marked." = "Solo este grupo. No se marcan los elementos conservados ni protegidos.";
+"Organize photos and videos" = "Organiza fotos y vídeos";
+"Find duplicates and make smaller videos. You choose what to remove." = "Encuentra duplicados y reduce vídeos. Tú decides qué borrar.";
+"Organize photos" = "Organizar fotos";
+"Duplicates, similar photos, screenshots" = "Duplicados, fotos similares y capturas";
+"Organize videos" = "Organizar vídeos";
+"Duplicates, similar videos, recordings, large videos" = "Duplicados, vídeos similares, grabaciones y vídeos grandes";
+"Compress videos" = "Comprimir vídeos";
+"Save a smaller copy. Keep the original." = "Guarda una copia más pequeña. Conserva el original.";
+"Organize" = "Organizar";
+"History" = "Historial";
+"Free remaining" = "Gratis disponibles";
+"Free deletions remaining" = "Eliminaciones gratuitas restantes";
+"Free video compressions remaining" = "Compresiones de vídeo gratuitas restantes";
+"Lifetime totals. No automatic charges." = "Los límites son acumulados. Sin cargos automáticos.";
+"View permanent unlock" = "Ver acceso permanente";
+"Unlimited access" = "Acceso ilimitado";
+"Some items still need checking." = "Aún quedan elementos por revisar.";
+"No matches in this scan. Your library may still contain other items." = "No se encontraron coincidencias en este análisis. Tu fototeca puede contener otros elementos.";
+"No matching items in this scan" = "Sin coincidencias en este análisis";
+"Change organizing category?" = "¿Cambiar de categoría?";
+"Your current choices will be cleared, but nothing will be deleted." = "Se borrará tu selección actual, pero no se eliminará ningún archivo.";
+"Keep current choices" = "Mantener la selección";
+"Clear choices and continue" = "Borrar selección y continuar";
+"Read-only QA: synthetic media only." = "Prueba de solo lectura: solo contenido sintético.";
+"This test app does not read your personal photo library." = "Esta app de prueba no lee tu fototeca personal.";
+"Finding items to organize…" = "Buscando elementos para organizar…";
+"View deep scan" = "Ver análisis profundo";
+"Current choices" = "Selección actual";
+"Choose a category to start." = "Elige una categoría para empezar.";
+"Exact copies have the same content. Similar items need your review." = "Los duplicados exactos tienen el mismo contenido. Revisa los elementos similares antes de decidir.";
+"Mark the items you do not want to keep." = "Marca lo que no quieras conservar.";
+"Only this batch. Kept and protected items are not marked." = "Solo este lote. No se marcan los elementos conservados ni protegidos.";
+"Keep" = "Conservar";
+"Protected" = "Protegido";
+"iPhone asks you to confirm before deleting." = "El iPhone te pedirá confirmación antes de borrar.";
+"Back to change selection" = "Volver y cambiar selección";
+"Only confirmed ordinary deletions use your allowance. A compressed-copy exemption is checked again before deleting." = "Solo las eliminaciones ordinarias confirmadas consumen tu cuota. Antes de borrar se vuelve a comprobar la exención por copia comprimida.";
+"Your original video is kept. One use is counted only after the full copy is saved and verified." = "El vídeo original se conserva. Solo se cuenta un uso al guardar y verificar la copia completa.";
+"Compression quality" = "Calidad de compresión";
+"Preview for free" = "Vista previa gratuita";
+"You are already unlocked." = "Ya tienes el acceso desbloqueado.";
+"Temporary access is active." = "Tu acceso temporal está activo.";
+"Recovery guide" = "Guía de recuperación";
+" (estimated)" = " (estimado)";
+" (measured)" = " (medido)";
+"%@ %@" = "%@ %@";
+"%@ confirmed · %@ unchanged" = "%@ confirmados · %@ sin cambios";
+"%@ deleted · %@ unchanged · estimated removed media %@" = "%@ eliminados · %@ sin cambios · tamaño estimado eliminado %@";
+"%@ remaining in this batch · %@ completed" = "%@ restantes en este lote · %@ completados";
+"%@ sec · estimated %@" = "%@ s · estimado %@";
+"%@ × %@ · estimated %@" = "%@ × %@ · estimado %@";
+"%@, %@, estimated %@" = "%@, %@, estimado %@";
+", %@" = ", %@";
+"A Photos save may have completed, but its exact copy could not be recorded. No allowance was used. Check Photos; Stillmint will not save again or delete the original automatically." = "Es posible que se haya guardado en Fotos, pero no se pudo registrar la copia exacta. No se usó cuota. Revisa Fotos; Stillmint no volverá a guardar ni eliminará el original automáticamente.";
+"A previous Photos save still needs verification. Check its status before exporting another video. A copy may already exist in Photos." = "Un guardado anterior en Fotos sigue pendiente de verificación. Revisa su estado antes de exportar otro vídeo. Puede que ya exista una copia.";
+"A previous cleanup needs verification. No media will be deleted again. Verification is always free." = "Una limpieza anterior necesita verificación. No se volverá a eliminar ningún archivo. La verificación siempre es gratuita.";
+"Activity" = "Actividad";
+"Activity could not be cleared safely. Please try again." = "No se pudo borrar la actividad de forma segura. Inténtalo de nuevo.";
+"Activity could not be read. Clear the unreadable history explicitly before new operations." = "No se pudo leer la actividad. Borra expresamente el historial ilegible antes de iniciar nuevas operaciones.";
+"Activity must be readable before starting a new operation." = "El historial debe poder leerse antes de iniciar una operación.";
+"Album" = "Álbum";
+"Albums and recent media" = "Álbumes y archivos recientes";
+"All" = "Todos";
+"All statuses" = "Todos los estados";
+"Allowances are lifetime totals. Supported formats, available storage and protection rules still apply." = "Las cuotas son totales acumulados. Siguen aplicándose los formatos compatibles, el espacio disponible y las reglas de protección.";
+"Analyzed on your iPhone" = "Analizado en tu iPhone";
+"Another compression is in progress." = "Hay otra compresión en curso.";
+"Balanced" = "Equilibrada";
+"Batch %@ of %@" = "Lote %@ de %@";
+"Batch size" = "Tamaño del lote";
+"Buy Lifetime Unlock · %@" = "Comprar acceso de por vida · %@";
+"Cancel current export" = "Cancelar exportación actual";
+"Cancelled" = "Cancelado";
+"Capture date unknown" = "Fecha de captura desconocida";
+"Changed your mind?" = "¿Has cambiado de idea?";
+"Checking accessible media on this iPhone…" = "Comprobando los archivos accesibles en este iPhone…";
+"Checking purchases…" = "Comprobando compras…";
+"Choose Photo Access" = "Elegir acceso a Fotos";
+"Choose which photos Stillmint can review" = "Elige qué fotos puede analizar Stillmint";
+"Choosing a keeper does not select any photo for deletion." = "Elegir una foto para conservar no selecciona ninguna para eliminar.";
+"Cleanup" = "Limpieza";
+"Cleanup complete" = "Limpieza completada";
+"Cleanup verification" = "Verificación de limpieza";
+"Cleanup verification is pending. No deletion will be repeated. Retry for free. If the result cannot be proven, you may explicitly close it as unverified without changing your allowance." = "La limpieza está pendiente de verificación. No se repetirá la eliminación. Reintenta gratis. Si no se puede demostrar el resultado, puedes cerrarla expresamente como no verificada sin cambiar tu cuota.";
+"Cleanup · %@" = "Limpieza · %@";
+"Clear activity history" = "Borrar historial de actividad";
+"Clear history" = "Borrar historial";
+"Clear local activity history?" = "¿Borrar el historial local?";
+"Close" = "Cerrar";
+"Close capture time" = "Capturas cercanas en el tiempo";
+"Close unverified cleanup" = "Cerrar limpieza no verificada";
+"Compare" = "Comparar";
+"Compare before deciding" = "Compara antes de decidir";
+"Compare photos" = "Comparar fotos";
+"Compare with reference" = "Comparar con la referencia";
+"Complete Batch" = "Completar lote";
+"Completed" = "Completado";
+"Completed compression results could not be restored to Activity. Your saved copies and originals are unchanged." = "No se pudieron recuperar en Actividad los resultados de compresión. Las copias guardadas y los originales no han cambiado.";
+"Compress and save new copy" = "Comprimir y guardar copia nueva";
+"Compress video" = "Comprimir vídeo";
+"Compression" = "Compresión";
+"Compression records could not be read safely." = "No se pudieron leer los registros de compresión de forma segura.";
+"Compression records could not be verified. No new export will start until they can be read safely." = "No se pudieron verificar los registros. No se iniciará otra exportación hasta poder leerlos de forma segura.";
+"Compression was cancelled. Your original is unchanged." = "Compresión cancelada. El original no ha cambiado.";
+"Compression was interrupted. Your original is unchanged. Start a new export when ready." = "La compresión se interrumpió. El original no ha cambiado. Inicia una nueva exportación cuando quieras.";
+"Compression · %@" = "Compresión · %@";
+"Confirmed" = "Confirmado";
+"Confirmed cleanup and compression results appear here. Your media stays in Photos." = "Aquí aparecen los resultados confirmados de limpieza y compresión. Tus archivos permanecen en Fotos.";
+"Content checks are partial. Exact duplicate checking is limited to up to 500 new metadata-matched photos per scan; results are not a complete library analysis." = "La revisión de contenido es parcial. Cada análisis comprueba hasta 500 fotos nuevas con metadatos coincidentes para detectar duplicados exactos; no analiza toda la fototeca.";
+"Continue to Photo Access" = "Continuar al acceso a Fotos";
+"Create free short preview" = "Crear vista previa corta gratis";
+"Create smaller copies while keeping originals. 10 successful compressions are free; previews never use allowance." = "Crea copias más pequeñas y conserva los originales. Hay 20 compresiones gratuitas realizadas con éxito; las vistas previas no consumen cupo.";
+"Current keeper" = "Elemento conservado actualmente";
+"Delete summary" = "Resumen de eliminación";
+"Deleted items move to Recently Deleted in Photos, where Apple may keep them for up to 30 days unless you remove them sooner." = "Los elementos eliminados pasan a Eliminado recientemente en Fotos, donde Apple puede conservarlos hasta 30 días, salvo que los borres antes.";
+"Deletion canceled" = "Eliminación cancelada";
+"Deselect" = "Deseleccionar";
+"Done" = "Listo";
+"Estimated %@" = "Estimado %@";
+"Estimated candidate size: %@. Review before deciding what to remove." = "Tamaño estimado de candidatos: %@. Revísalos antes de decidir qué eliminar.";
+"Estimated potential savings · original may still be kept" = "Ahorro potencial estimado · el original puede conservarse";
+"Estimated removed media" = "Tamaño estimado de archivos eliminados";
+"Estimated source size" = "Tamaño estimado del original";
+"Exact duplicate content checks: %@ of %@ fingerprinted; %@ still unverified. Up to %@ new checks per scan. This is not a complete library analysis." = "Duplicados exactos: %@ con huella de %@; %@ aún sin verificar. Hasta %@ nuevas comprobaciones por análisis. No es un análisis completo de la fototeca.";
+"Exact duplicate group" = "Grupo de duplicados exactos";
+"Exact duplicates" = "Duplicados exactos";
+"Exporting" = "Exportando";
+"Failed" = "Fallido";
+"Finishing saved-copy verification. Your original is kept." = "Finalizando la verificación de la copia guardada. Se conserva el original.";
+"Fixture observations" = "Observaciones de prueba";
+"Free allowance could not be saved. Further deletion is disabled." = "No se pudo guardar la cuota gratuita. Se han desactivado nuevas eliminaciones.";
+"Free allowance could not be verified" = "No se pudo verificar la cuota gratuita";
+"Free allowance could not be verified. Deletion is disabled." = "No se pudo verificar la cuota gratuita. La eliminación está desactivada.";
+"Free includes 100 confirmed deletions and 10 successful video compressions. Safety, protection, previews and recovery stay free." = "Gratis: 100 eliminaciones de elementos confirmadas, 20 compresiones de vídeo realizadas con éxito y 5 archivos ZIP. Seguridad, protección, vistas previas y recuperación siguen siendo gratuitas.";
+"Full Photo Access is needed to verify complete album membership." = "Se necesita acceso completo a Fotos para verificar todos los elementos de los álbumes.";
+"Full Photo Access: results cover currently accessible media and are suggestions for review." = "Acceso completo: los resultados cubren los archivos accesibles actualmente y son sugerencias para revisar.";
+"Full Photos access confirms the saved copy is no longer present. No free compression was used. Your original is unchanged; you can start a new compression." = "Con acceso completo se confirmó que la copia guardada ya no existe. No se usó ninguna compresión gratuita. El original no ha cambiado; puedes iniciar otra compresión.";
+"Groups match close capture times, proportions and local visual features. Suggestions are not a quality guarantee. Compare before deciding; nothing is preselected." = "Los grupos se basan en horas de captura, proporciones y rasgos visuales locales similares. No garantizan calidad. Compara antes de decidir; no hay selección previa.";
+"Help" = "Ayuda";
+"Higher quality" = "Mayor calidad";
+"Higher resolution" = "Mayor resolución";
+"History is stored only on this iPhone. Clearing it does not reset allowances, protection or compression proofs." = "El historial solo se guarda en este iPhone. Borrarlo no restablece cuotas, protección ni pruebas de compresión.";
+"If an active album rule cannot be verified, cleanup is paused. Changing rules starts a new review with no delete selections." = "Si no se puede verificar una regla de álbum activa, se pausa la limpieza. Al cambiar reglas se inicia una revisión nueva sin selecciones de eliminación.";
+"Interrupted" = "Interrumpido";
+"Interrupted compression records could not be recovered safely." = "No se pudieron recuperar de forma segura los registros de compresión interrumpidos.";
+"Items may remain in Recently Deleted. This is not a measurement of device space freed." = "Los elementos pueden seguir en Eliminado recientemente. Esto no mide el espacio liberado en el dispositivo.";
+"Keep the moment. Make a smaller copy." = "Conserva el momento. Reduce la copia.";
+"Know the price before you scan" = "Conoce el precio antes de analizar";
+"Large local video" = "Vídeo local de gran tamaño";
+"Large videos" = "Vídeos grandes";
+"Last 30 days" = "Últimos 30 días";
+"Last 7 days" = "Últimos 7 días";
+"Last 90 days" = "Últimos 90 días";
+"Legal" = "Información legal";
+"Legal links must be configured for release." = "Deben configurarse los enlaces legales antes del lanzamiento.";
+"Lifetime Unlock" = "Acceso de por vida";
+"Lifetime Unlock is unavailable. You can still scan and preview." = "El acceso de por vida no está disponible. Puedes seguir analizando y previsualizando.";
+"Lifetime Unlock: %@ · One-time purchase" = "Acceso de por vida: %@ · Compra única";
+"Lifetime · unlimited compression" = "De por vida · compresión ilimitada";
+"Limited Access · Manage Access" = "Acceso limitado · Gestionar acceso";
+"Limited Photo Access: only photos and videos you allowed are included. Other library items are not analyzed." = "Acceso limitado: solo se incluyen las fotos y vídeos que permitiste. No se analizan otros elementos.";
+"Loading App Store prices…" = "Cargando precios del App Store…";
+"Loading products…" = "Cargando productos…";
+"Make space without guessing." = "Libera espacio sin adivinar.";
+"Manage Photo Access" = "Gestionar acceso a Fotos";
+"Marks this item for the Photos deletion confirmation" = "Marca este elemento para la confirmación de eliminación en Fotos";
+"Measured file size difference · original may still be kept" = "Diferencia de tamaño medida · el original puede conservarse";
+"Measured output size" = "Tamaño medido de la copia";
+"Measured source size" = "Tamaño medido del original";
+"Media unavailable" = "Archivo no disponible";
+"Media with an unknown capture date stays protected while this rule is on." = "Mientras esta regla esté activa, también se protegen los archivos con fecha de captura desconocida.";
+"Metadata checked: %@ of %@" = "Metadatos revisados: %@ de %@";
+"Metadata checked: %@ of %@." = "Metadatos revisados: %@ de %@.";
+"No authorized videos" = "No hay vídeos autorizados";
+"No manually protected items" = "No hay elementos protegidos manualmente";
+"No matching activity" = "No hay actividad coincidente";
+"No matching photos or videos were found in the library you allowed." = "No se encontraron fotos ni vídeos coincidentes en la fototeca autorizada.";
+"No reliable quality preference. Compare before deciding." = "No hay una preferencia de calidad fiable. Compara antes de decidir.";
+"No space savings" = "Sin ahorro de espacio";
+"No subscription or recurring charge." = "Sin suscripciones ni cobros recurrentes.";
+"Not Now" = "Ahora no";
+"Nothing is selected automatically." = "No se selecciona nada automáticamente.";
+"Nothing to review" = "No hay nada que revisar";
+"Nothing was deleted" = "No se eliminó nada";
+"OK" = "Aceptar";
+"Off" = "Desactivado";
+"On-device scan" = "Análisis en el dispositivo";
+"One-time purchase. Unlimited cleanup and full video compression forever. No subscription or recurring charge." = "Compra única. Limpieza y compresión de vídeos completos ilimitadas para siempre. Sin suscripción ni cobros recurrentes.";
+"Open %@ full preview" = "Abrir vista previa completa de %@";
+"Open %@ full-size preview" = "Abrir vista previa a tamaño completo de %@";
+"Open Settings" = "Abrir Ajustes";
+"Open the Photos app, then go to Albums › Recently Deleted to review or recover items Apple still retains." = "Abre Fotos y ve a Álbumes › Eliminado recientemente para revisar o recuperar lo que Apple aún conserve.";
+"Opens a full-size preview" = "Abre una vista previa a tamaño completo";
+"Operation details" = "Detalles de la operación";
+"Operation type" = "Tipo de operación";
+"Operation · %@" = "Operación · %@";
+"Original" = "Original";
+"Output quality" = "Calidad de salida";
+"Partial" = "Parcial";
+"Pause Scan" = "Pausar análisis";
+"Pause this album rule" = "Pausar esta regla de álbum";
+"Payment is charged once to your Apple Account after confirmation." = "El pago se carga una sola vez a tu cuenta de Apple tras confirmar.";
+"Pending verification" = "Pendiente de verificación";
+"Photo" = "Foto";
+"Photo A" = "Foto A";
+"Photo B" = "Foto B";
+"Photo access" = "Acceso a Fotos";
+"Photo access changed. Start a new review with the current scope." = "El acceso a Fotos ha cambiado. Inicia una revisión con el alcance actual.";
+"Photo access has not been granted. Nothing outside your permission will be analyzed." = "No se ha concedido acceso a Fotos. No se analizará nada fuera de tus permisos.";
+"Photo access is off, so saved review progress was cleared." = "El acceso a Fotos está desactivado, por lo que se borró el progreso guardado.";
+"Photo access is off." = "El acceso a Fotos está desactivado.";
+"Photo access is off. Grant access before reviewing current results." = "El acceso a Fotos está desactivado. Autorízalo antes de revisar los resultados actuales.";
+"Photo analysis happens on this iPhone. Stillmint does not upload your photos or videos." = "El análisis se realiza en este iPhone. Stillmint no sube tus fotos ni vídeos.";
+"Photo analysis stays on this iPhone. Limited Access works; Full Access lets you review more of your library." = "Las fotos se analizan en este iPhone. El acceso limitado funciona; el completo permite revisar más archivos.";
+"Photos" = "Fotos";
+"Potential file size difference: %@%@" = "Posible diferencia de tamaño: %@%@";
+"Prefer %@ as keeper" = "Preferir conservar %@";
+"Prefer %@ as keeper without selecting deletion" = "Preferir conservar %@ sin seleccionar eliminación";
+"Preparing preview" = "Preparando vista previa";
+"Preparing video" = "Preparando vídeo";
+"Preview" = "Vista previa";
+"Preview %@" = "Vista previa de %@";
+"Privacy Policy" = "Política de privacidad";
+"Protect recent media" = "Proteger archivos recientes";
+"Protected Items" = "Elementos protegidos";
+"Protected album unavailable" = "Álbum protegido no disponible";
+"Protected albums" = "Álbumes protegidos";
+"Protected item" = "Elemento protegido";
+"Protected items couldn’t be loaded. Deletion is disabled to keep them safe." = "No se pudieron cargar los elementos protegidos. Se desactivó la eliminación para mantenerlos seguros.";
+"Protected items couldn’t be reconciled. Deletion is disabled to keep them safe." = "No se pudieron conciliar los elementos protegidos. Se desactivó la eliminación para mantenerlos seguros.";
+"Protected · Unlock" = "Protegido · Desproteger";
+"Protection changed. Start a fresh review; no deletion choices were carried over." = "La protección ha cambiado. Inicia otra revisión; no se conservaron selecciones para eliminar.";
+"Protection couldn’t be removed." = "No se pudo quitar la protección.";
+"Protection couldn’t be saved. This item was not skipped." = "No se pudo guardar la protección. No se omitió este elemento.";
+"Protection or access changed. Review the original again." = "La protección o el acceso han cambiado. Revisa de nuevo el original.";
+"Protection rules" = "Reglas de protección";
+"Protection rules cannot be fully checked. Manage rules in Settings before cleanup." = "No se pueden verificar todas las reglas de protección. Revísalas en Ajustes antes de limpiar.";
+"Protection rules changed. Start a new review to use the updated rules." = "Las reglas de protección han cambiado. Inicia una revisión nueva para aplicarlas.";
+"Protection rules could not be loaded. Cleanup is paused to keep your media safe." = "No se pudieron cargar las reglas de protección. Se pausó la limpieza para proteger tus archivos.";
+"Protection rules could not be saved. Cleanup is paused." = "No se pudieron guardar las reglas de protección. Se pausó la limpieza.";
+"Protection rules could not be verified. Start a new review after resolving them." = "No se pudieron verificar las reglas de protección. Resuélvelo e inicia otra revisión.";
+"Protection rules must be verified before starting a new batch." = "Las reglas de protección deben verificarse antes de iniciar otro lote.";
+"Purchase canceled." = "Compra cancelada.";
+"Purchase canceled. Your selections are still here." = "Compra cancelada. Tus selecciones siguen aquí.";
+"Purchase could not be verified." = "No se pudo verificar la compra.";
+"Purchase did not complete." = "La compra no se completó.";
+"Purchase did not complete. Your selections are still here." = "La compra no se completó. Tus selecciones siguen aquí.";
+"Purchase is pending approval." = "La compra está pendiente de aprobación.";
+"Purchases" = "Compras";
+"Purchases are unavailable. You can still scan and preview." = "Las compras no están disponibles. Puedes seguir analizando y previsualizando.";
+"Purchases are up to date." = "Las compras están actualizadas.";
+"Purchasing…" = "Comprando…";
+"Ready to save" = "Listo para guardar";
+"Recent media" = "Archivos recientes";
+"Recommended first batch" = "Primer lote recomendado";
+"Recovery: Open Photos › Recently Deleted to recover items Apple still retains." = "Recuperación: abre Fotos › Eliminado recientemente para recuperar lo que Apple aún conserve.";
+"Reference photo" = "Foto de referencia";
+"Remove from deletion" = "Quitar de la eliminación";
+"Remove protection" = "Quitar protección";
+"Requested" = "Solicitados";
+"Requesting photo access" = "Solicitando acceso a Fotos";
+"Rescan Library" = "Volver a analizar fototeca";
+"Restore Purchases" = "Restaurar compras";
+"Restore purchases failed." = "No se pudieron restaurar las compras.";
+"Restore result: %@" = "Resultado de restauración: %@";
+"Restore was canceled." = "Restauración cancelada.";
+"Restoring…" = "Restaurando…";
+"Resume Scan" = "Reanudar análisis";
+"Resume review" = "Reanudar revisión";
+"Retry cleanup verification" = "Reintentar verificación de limpieza";
+"Retry saved-copy verification" = "Reintentar verificación de la copia";
+"Returns to the deletion summary with unchanged items still selected" = "Vuelve al resumen manteniendo seleccionados los elementos sin cambios";
+"Returns to the welcome screen without requesting access" = "Vuelve al inicio sin solicitar acceso";
+"Review" = "Revisar";
+"Review Again" = "Revisar de nuevo";
+"Review Results" = "Resultados de la revisión";
+"Review Selection" = "Revisar selección";
+"Review Unchanged Items" = "Revisar elementos sin cambios";
+"Review at your pace" = "Revisa a tu ritmo";
+"Review before deleting" = "Revísalo antes de eliminar";
+"Review candidates" = "Revisar candidatos";
+"Review candidates are ready" = "Los candidatos están listos";
+"Review original for deletion" = "Revisar el original para eliminar";
+"Review progress couldn’t be restored. Deletion is disabled until a new review starts." = "No se pudo recuperar el progreso. La eliminación está desactivada hasta iniciar otra revisión.";
+"Review progress couldn’t be saved. Deletion is disabled." = "No se pudo guardar el progreso. La eliminación está desactivada.";
+"Review similar photos carefully" = "Revisa con cuidado las fotos similares";
+"Review updated" = "Revisión actualizada";
+"Safety, protection, previews and recovery are always free." = "La seguridad, protección, vistas previas y recuperación siempre son gratuitas.";
+"Sample size does not measure whole-video savings." = "El tamaño de la muestra no mide el ahorro del vídeo completo.";
+"Saved and verified · Keep both" = "Guardado y verificado · Conservar ambos";
+"Saved review progress couldn’t be cleared. Deletion is disabled." = "No se pudo borrar el progreso guardado. La eliminación está desactivada.";
+"Saving" = "Guardando";
+"Scan and preview for free. Delete 100 items and successfully compress 10 videos free, with no size or duration limits." = "Escanea y previsualiza gratis. Elimina 100 elementos, comprime 20 vídeos con éxito y crea 5 archivos ZIP gratis, sin límites de tamaño ni duración.";
+"Scan paused" = "Análisis en pausa";
+"Scan your library or manage Photo Access." = "Analiza la fototeca o gestiona el acceso a Fotos.";
+"Screen recordings" = "Grabaciones de pantalla";
+"Screenshots" = "Capturas de pantalla";
+"Screenshots or recordings to review" = "Capturas o grabaciones para revisar";
+"Select" = "Seleccionar";
+"Select for deletion" = "Seleccionar para eliminar";
+"Selected" = "Seleccionado";
+"Settings" = "Ajustes";
+"Sharper image" = "Imagen más nítida";
+"Similar group %@ of %@ · %@" = "Grupo similar %@ de %@ · %@";
+"Similar photos" = "Fotos similares";
+"Similar proportions" = "Proporciones similares";
+"Size comparison unavailable" = "Comparación de tamaño no disponible";
+"Skip & protect" = "Omitir y proteger";
+"Smaller" = "Más pequeña";
+"Some items couldn’t be deleted" = "No se pudieron eliminar algunos elementos";
+"Source dimensions, higher quality" = "Dimensiones originales, mayor calidad";
+"Start On-device Scan" = "Iniciar análisis local";
+"Start over" = "Empezar de nuevo";
+"Status" = "Estado";
+"Stillmint finds photos and videos worth reviewing. Nothing is selected or deleted without you." = "Stillmint encuentra fotos y vídeos que merece la pena revisar. No se selecciona ni elimina nada sin ti.";
+"Success" = "Correcto";
+"Suggested keeper" = "Sugerida para conservar";
+"Support & Feedback" = "Soporte y comentarios";
+"Support contact is not configured in this build." = "Esta versión no tiene configurado un contacto de soporte.";
+"Terms of Use" = "Condiciones de uso";
+"The compressed video could not be saved to Photos. No free compression was used." = "No se pudo guardar el vídeo comprimido en Fotos. No se usó ninguna compresión gratuita.";
+"The compressed video did not pass validation. Your original is unchanged." = "El vídeo comprimido no superó la validación. El original no ha cambiado.";
+"The compression result is in Activity; its delivery acknowledgement will be retried on restart." = "El resultado está en Actividad; se volverá a intentar confirmar su entrega al reiniciar.";
+"The original is always kept. Export quality depends on the source; compression is not lossless." = "El original siempre se conserva. La calidad depende del vídeo de origen; la compresión no es sin pérdida.";
+"The original is kept by default. Keeping both can use more storage." = "El original se conserva por defecto. Conservar ambos puede ocupar más espacio.";
+"The result cannot be proven. Closing records it as unverified, changes no allowance and deletes nothing. Confirmed cleanups still count normally." = "No se puede demostrar el resultado. Al cerrar se registra como no verificado, sin cambiar cuotas ni eliminar nada. Las limpiezas confirmadas siguen contando normalmente.";
+"The saved copy could not be verified. Original cleanup allowance is unavailable." = "No se pudo verificar la copia guardada. No está disponible la exención de cuota para eliminar el original.";
+"The saved-copy record could not be prepared, so no video resource was added to Photos. No free compression was used. Please try again when storage is available." = "No se pudo preparar el registro, por lo que no se añadió el vídeo a Fotos. No se usó cuota gratuita. Reintenta cuando haya espacio disponible.";
+"The scan stopped. Retry when you’re ready." = "El análisis se detuvo. Vuelve a intentarlo cuando quieras.";
+"The unverified cleanup was closed. Start a fresh review; no deletion choices were carried over." = "Se cerró la limpieza no verificada. Inicia otra revisión; no se conservaron selecciones para eliminar.";
+"The video changed while it was being prepared. Review it and try again." = "El vídeo cambió durante la preparación. Revísalo e inténtalo de nuevo.";
+"The video could not be exported. Your original is unchanged." = "No se pudo exportar el vídeo. El original no ha cambiado.";
+"There is not enough temporary storage to export safely." = "No hay suficiente espacio temporal para exportar de forma segura.";
+"This compression operation could not be found." = "No se encontró esta operación de compresión.";
+"This original is protected or unavailable." = "Este original está protegido o no disponible.";
+"Cleanup is unavailable right now. You can still review your items." = "Ahora no se puede limpiar. Puedes seguir revisando tu selección.";
+"This selection needs ordinary deletion allowance because a compressed copy could not be verified, or your free allowance is exhausted." = "Esta selección necesita cuota de eliminación normal porque no se pudo verificar una copia comprimida, o tu cuota gratuita está agotada.";
+"This video format is not supported for safe compression on this device." = "Este dispositivo no admite la compresión segura de este formato de vídeo.";
+"This video is not available locally. Download it in Photos and try again." = "Este vídeo no está disponible localmente. Descárgalo en Fotos e inténtalo de nuevo.";
+"This video is protected. Review its protection rules before creating a full compressed copy." = "Este vídeo está protegido. Revisa sus reglas antes de crear una copia comprimida completa.";
+"Unchanged" = "Sin cambios";
+"Unlock %@, protected" = "Desproteger %@, protegido";
+"Unlock to delete these items" = "Desbloquear para eliminar estos elementos";
+"Untitled album" = "Álbum sin título";
+"Unverified cleanup closed by you. Some media may have been deleted, but the result could not be proven. No deletion was repeated and no allowance was added or reset." = "Cerraste la limpieza no verificada. Puede que se eliminaran algunos archivos, pero no se pudo demostrar el resultado. No se repitió ninguna eliminación ni se añadió o restableció cuota.";
+"Up to 1080p" = "Hasta 1080p";
+"Up to 720p" = "Hasta 720p";
+"Updated review progress couldn’t be saved. Deletion is disabled." = "No se pudo guardar el progreso actualizado. La eliminación está desactivada.";
+"Validating" = "Validando";
+"Verified" = "Verificado";
+"Verifying…" = "Verificando…";
+"Video" = "Vídeo";
+"Video compression" = "Compresión de vídeo";
+"Video preview unavailable · inspect before deciding" = "Vista previa no disponible · revisa antes de decidir";
+"Visual feature match" = "Rasgos visuales coincidentes";
+"Waiting for Photos…" = "Esperando a Fotos…";
+"Worth reviewing" = "Vale la pena revisar";
+"You edited this photo" = "Has editado esta foto";
+"You favorited this photo" = "Has marcado esta foto como favorita";
+"Your 10 free successful video compressions have been used. Lifetime unlocks unlimited compression." = "Has usado tus 20 compresiones de vídeo gratuitas realizadas con éxito. El desbloqueo permanente permite compresiones ilimitadas.";
+"Your library changed" = "Tu fototeca ha cambiado";
+"Your library changed. Review again before deleting." = "Tu fototeca ha cambiado. Revísala de nuevo antes de eliminar.";
+"Your original is still kept. Device space has not necessarily increased." = "El original sigue guardado. Puede que el espacio libre no haya aumentado.";
+"Your photo library changed, and none of the saved review items are still available." = "Tu fototeca ha cambiado y ninguno de los elementos de la revisión guardada sigue disponible.";
+"Your photo library changed. The saved review was updated to include only items that are still available." = "Tu fototeca ha cambiado. Se actualizó la revisión guardada para incluir solo elementos disponibles.";
+"Your preferred keeper. Deletion choices are unchanged." = "Tu foto preferida para conservar. Las selecciones para eliminar no cambian.";
+"Your result is shown, but Activity could not be saved. Further operations are paused until history is repaired." = "Se muestra el resultado, pero no se pudo guardar la actividad. Se pausan otras operaciones hasta reparar el historial.";
+"cancelled" = "cancelado";
+"failed" = "fallido";
+"partial" = "parcial";
+"pendingVerification" = "pendiente de verificación";
+"protected" = "protegido";
+"selected" = "seleccionado";
+"success" = "correcto";
+"suggested keeper" = "sugerida para conservar";
+"unknown date" = "fecha desconocida";
+
+"Estimated candidates" = "Candidatos (estimación)";
+
+"Scan details" = "Detalles del análisis";
+
+"Content checks are partial." = "La revisión de contenido es parcial.";
+"Find similar photos, screenshots, and large videos. You decide what to keep or delete." = "Encuentra fotos similares, capturas de pantalla y vídeos grandes. Tú decides qué conservar o eliminar.";
+"Free to start" = "Empieza gratis";
+"Choose what Stillmint can review" = "Elige qué puede revisar Stillmint";
+"Showing results from your last scan." = "Se muestran los resultados del último análisis.";
+"Items to review" = "Elementos para revisar";
+"Review recommended items" = "Revisar los elementos recomendados";
+"No items are available to review in this scan." = "No hay elementos para revisar en este análisis.";
+"Refresh suggestions" = "Actualizar sugerencias";
+"Your photo library changed. Start a fresh review; no deletion choices were carried over." = "Tu fototeca ha cambiado. Empieza una nueva revisión; no se han conservado las selecciones de eliminación.";
+"Start organizing" = "Empezar a organizar";
+"Your iPhone will ask which photos and videos to share. You can choose just a few." = "Tu iPhone te preguntará a qué fotos y vídeos quieres dar acceso. Puedes elegir solo algunos.";
+"These are suggestions from your photo library." = "Estas son sugerencias basadas en tu fototeca.";
+"Exact duplicate photos" = "Fotos duplicadas exactas";
+"Exact duplicate videos" = "Vídeos duplicados exactos";
+"Similar videos" = "Vídeos similares";
+"Sampled frames look similar. Audio, edits, or other moments can differ. Preview before deciding." = "Los fotogramas analizados se parecen. El audio, la edición u otros momentos pueden variar. Mira la vista previa antes de decidir.";
+"Items in each group have matching file content. Review the suggested copy before choosing what to delete." = "Los elementos de cada grupo tienen el mismo contenido de archivo. Revisa la copia recomendada antes de elegir qué borrar.";
+"Reference item" = "Elemento de referencia";
+"Group %@ of %@ · %@" = "Grupo %@ de %@ · %@";
+"Select other items in this group" = "Seleccionar los demás elementos del grupo";
+"This only selects items. Nothing is deleted until you review and confirm." = "Solo se seleccionan elementos. No se borra nada hasta que revises y confirmes.";
+"This item is already protected." = "Este elemento ya está protegido.";
+"Video grouping checks a limited set of videos available on this iPhone. Results may not include every match." = "Los grupos se forman con una parte de los vídeos disponibles en este iPhone. Puede que no aparezcan todas las coincidencias.";
+"Your preferred keeper." = "Tu opción preferida para conservar.";
+"Prefer to keep this video" = "Preferir conservar este vídeo";
+"Deep scan" = "Análisis profundo";
+"Check more items available on this iPhone. No iCloud downloads. Keep Stillmint open while it runs." = "Revisa más elementos disponibles en este iPhone. No se descarga nada de iCloud. Mantén Stillmint abierto durante el análisis.";
+"Checked" = "Revisados";
+"Pending" = "Pendientes";
+"Unreadable on this iPhone" = "No legibles en este iPhone";
+"Outside technical limits" = "Fuera de los límites técnicos";
+"Prepare deep scan" = "Preparar análisis profundo";
+"Start deep scan" = "Iniciar análisis profundo";
+"Pause deep scan" = "Pausar análisis profundo";
+"Resume deep scan" = "Reanudar análisis profundo";
+"Cancel deep scan" = "Cancelar análisis profundo";
+"Ready to start" = "Listo para empezar";
+"Deep scan is running" = "Análisis profundo en curso";
+"Deep scan paused" = "Análisis profundo en pausa";
+"Check your access and start again" = "Revisa el acceso y vuelve a empezar";
+"Deep scan ended. Some items may not have been checked." = "El análisis profundo terminó. Algunos elementos podrían no haberse revisado.";
+"Select eligible items in this batch" = "Seleccionar elementos aptos de este lote";
+"Select other items · keep one per group" = "Seleccionar los demás · conservar uno por grupo";
+"Counts are checks, not unique items." = "Los recuentos indican comprobaciones, no elementos únicos.";
+"No eligible deep scan checks were needed." = "No se necesitó ninguna comprobación adicional.";
+"Planned deep scan checks are complete." = "Se completaron las comprobaciones previstas.";
+
+/* Scan refresh and completion feedback */
+"Scan again" = "Volver a escanear";
+"Showing previous results while checking for updates…" = "Se muestran los resultados anteriores mientras se buscan actualizaciones…";
+"Results may be out of date. Scan again to check." = "Los resultados pueden estar desactualizados. Vuelve a escanear.";
+"Last checked: %@" = "Última comprobación: %@";
+"Run deep scan again" = "Repetir escaneo profundo";
+
+/* Candidate choices and explicit deletion scope */
+"1 keeper" = "1 elemento que conservar";
+"Mark for deletion" = "Marcar para eliminar";
+"Pending deletion" = "Pendiente de eliminar";
+"Kept for now" = "Conservado por ahora";
+"Delete this item" = "Eliminar este elemento";
+"Opens confirmation for this item. Other pending choices are kept." = "Abre la confirmación de este elemento. Se conservan las demás selecciones pendientes.";
+"Only this item. Other pending choices are kept." = "Solo este elemento. Se conservan las demás selecciones pendientes.";
+"Only these items. Other pending choices are kept." = "Solo estos elementos. Se conservan las demás selecciones pendientes.";
+"All pending choices across categories." = "Todas las selecciones pendientes de todas las categorías.";
+"Canceling here keeps your pending choices. Nothing is deleted." = "Al volver se conservan las selecciones pendientes. No se elimina nada.";
+"Resume your saved choices before starting another review." = "Reanuda tus selecciones guardadas antes de iniciar otra revisión.";
+
+"The 720p profile cannot preserve this HDR video. Choose Balanced or Higher quality. Your original is unchanged." = "El ajuste seleccionado no puede conservar el HDR de este vídeo. Prueba Mayor calidad o cancela. El original no se modifica.";
+
+"This video cannot be exported with the selected profile. Try another profile. Your original is unchanged." = "Este vídeo no se puede exportar con el perfil elegido. Prueba otro perfil. El original no cambia.";
+
+"HDR color preservation could not be verified. No copy was saved and your original is unchanged." = "No se pudo verificar la conservación del color HDR. No se guardó ninguna copia y el original no cambia.";
+
+"This video's track layout is not supported for safe compression. Your original is unchanged." = "El formato, el rango de color, los tiempos o las dimensiones de este vídeo están fuera del intervalo de compresión admitido. No se ha guardado ninguna copia ni se ha usado una compresión gratuita. Prueba un vídeo estándar disponible en el dispositivo o cancela. El original no se modifica.";
+
+"Deep scan compares photos across capture times. Similar videos must have nearly the same length and framing; clips over 10 minutes, trimmed or cropped clips are outside this check." = "El análisis profundo compara fotos tomadas en distintos momentos. Los vídeos similares deben tener duración y encuadre casi iguales; se excluyen los de más de 10 minutos y los recortados o editados.";
+
+"Comparing photos and videos" = "Comparando fotos y vídeos";
+
+"Quick checks use nearby capture times. Run a deep scan to compare more photos." = "La revisión rápida compara fotos tomadas en momentos cercanos. Ejecuta un análisis profundo para comparar más fotos.";
+
+"Screenshots are organized separately." = "Las capturas de pantalla se organizan por separado.";
+
+"The copy must save at least 5% and 1 MB (1,000,000 bytes). No copy was saved and no free compression was used. Try another profile or cancel. Your original is unchanged." = "La copia debe ahorrar al menos un 5 por ciento y 1 MB (1.000.000 de bytes). No se guardó ninguna copia ni se usó una compresión gratuita. Prueba otro perfil o cancela. El original no ha cambiado.";
+
+"The original or output file size could not be measured. No copy was saved and no free compression was used. Download the original in Photos and retry, or cancel." = "No se pudo medir el tamaño del archivo original o de salida. No se guardó ninguna copia ni se usó una compresión gratuita. Descarga el original en Fotos y vuelve a intentarlo, o cancela.";
+
+"Deep Scan needs a new check because its saved algorithm or coverage cannot be verified. Check your Photos scope, then tap Start or Resume." = "Es necesario repetir el análisis profundo porque no se pueden verificar el algoritmo o la cobertura guardados. Revisa el acceso a Fotos y toca Iniciar o Reanudar.";
+
+"Copies are saved only when they save at least 5% and 1 MB (1,000,000 bytes). Small videos may not reach this minimum. Free previews do not use an allowance." = "Las copias solo se guardan si ahorran al menos un 5 por ciento y 1 MB (1.000.000 de bytes). Los vídeos pequeños pueden no alcanzar este mínimo. Las vistas previas gratuitas no consumen usos.";
+
+"Local visual diagnostics" = "Diagnóstico visual local";
+
+"Record visual comparison counts on this iPhone" = "Registrar recuentos de comparación visual en este iPhone";
+
+"Off by default. Records algorithm versions, candidate and comparison counts, failures and distance ranges in local logs. No photos, locations or full photo identifiers are recorded or uploaded." = "Desactivado por defecto. Registra versiones del algoritmo, recuentos de candidatos y comparaciones, fallos e intervalos de distancia en registros locales. No registra ni sube fotos, ubicaciones ni identificadores completos de fotos.";
+
+"Recognized members include the keeper. Candidates exclude the keeper. Pending deletion counts only items you selected." = "Los elementos detectados incluyen el que se conserva. Los candidatos lo excluyen. Pendientes de eliminar cuenta solo los elementos que has seleccionado.";
+
+"Original: %@ · Output: %@ · File size savings: %@" = "Original: %@ · Salida: %@ · Ahorro de tamaño: %@";
+
+"Size unavailable" = "Tamaño no disponible";
+
+"%@ bytes" = "%@ bytes";
+
+"Source dimensions and frame rate · stronger compression" = "Dimensiones y frecuencia de fotogramas originales · mayor compresión";
+
+"Source dimensions and frame rate · balanced compression" = "Dimensiones y frecuencia de fotogramas originales · compresión equilibrada";
+
+"Source dimensions and frame rate · gentler compression" = "Dimensiones y frecuencia de fotogramas originales · compresión suave";
+
+"This video cannot use a lower bitrate within the supported quality range. It may already be efficiently encoded. No copy was saved and no free compression was used. Try Higher quality or cancel." = "Este vídeo no puede usar una tasa de bits menor dentro del nivel de calidad admitido. Puede que ya esté codificado de forma eficiente. No se ha guardado ninguna copia ni se ha usado una compresión gratuita. Prueba Mayor calidad o cancela.";
+
+"The copy did not pass the picture-quality check. No copy was saved and no free compression was used. Try Higher quality or cancel." = "La copia no ha superado la comprobación de calidad de imagen. No se ha guardado ninguna copia ni se ha usado una compresión gratuita. Prueba Mayor calidad o cancela.";
+
+"Picture quality or frame timing could not be verified. No copy was saved and no free compression was used. Retry with the local original or cancel." = "No se ha podido verificar la calidad de imagen o los tiempos de los fotogramas. No se ha guardado ninguna copia ni se ha usado una compresión gratuita. Vuelve a intentarlo con el original local o cancela.";
+
+"The export stopped because it made no progress or exceeded its time limit. No copy was saved and no free compression was used. Try again or cancel." = "La exportación se ha detenido porque no avanzaba o ha superado el tiempo límite. No se ha guardado ninguna copia ni se ha usado una compresión gratuita. Inténtalo de nuevo o cancela.";
+
+"All profiles keep the source dimensions and frame rate. Actual file size savings vary." = "Todos los ajustes conservan las dimensiones y la frecuencia de fotogramas originales. La reducción real del tamaño del archivo varía.";
+
+"HDR copies preserve verified 10-bit HLG/PQ base HDR. Dolby Vision dynamic metadata is not guaranteed." = "Las copias HDR conservan el HDR base HLG/PQ de 10 bits verificado. No se garantiza conservar los metadatos dinámicos de Dolby Vision.";
+
+"Picture quality is checked at sampled moments. This cannot guarantee identical appearance throughout the video. Compare the free preview before saving." = "La calidad de imagen se comprueba en momentos seleccionados. Esto no garantiza un aspecto idéntico en todo el vídeo. Compara la vista previa gratuita antes de guardar.";
+
+// Plain-language deep-scan results.
+"Photos that cannot be checked for identical original files: %d" = "Fotos cuyos archivos originales no se pueden comprobar como idénticos: %d";
+"We cannot currently confirm whether these photos have identical original files." = "Por ahora no podemos confirmar si los archivos originales de estas fotos son idénticos.";
+"These photos can still be checked for similar pictures. The check has ended. Your original photos are unchanged." = "Estas fotos aún se pueden comprobar por su parecido visual. La revisión ha terminado. Tus fotos originales no han cambiado.";
+"These photos can still be checked for similar pictures. Your original photos are unchanged." = "Estas fotos aún se pueden comprobar por su parecido visual. Tus fotos originales no han cambiado.";
+"Could not read" = "No se pudieron leer";
+"Could not read these items. Check whether they open in Photos, then try again." = "No se pudieron leer estos elementos. Comprueba si se abren en Fotos y vuelve a intentarlo.";
+"Checks that could not finish" = "Comprobaciones que no pudieron terminar";
+"Some checks did not finish. The saved results do not include a reason. You can try again." = "Algunas comprobaciones no terminaron. Los resultados guardados no indican el motivo. Puedes volver a intentarlo.";
+"Some photos or videos could not be checked fully. You can try again." = "No se pudieron comprobar por completo algunas fotos o vídeos. Puedes volver a intentarlo.";
+"Your iPhone is warm. Paused; continue after it cools." = "El iPhone está caliente. En pausa; continúa cuando se enfríe.";
+"Paused. You can continue." = "En pausa. Puedes continuar.";
+"Check the photos available to Stillmint, then start again." = "Comprueba qué fotos puede ver Stillmint y vuelve a empezar.";
+"Check ended. Some checks could not finish." = "La revisión ha terminado. Algunas comprobaciones no pudieron finalizar.";
+"Similar-photo checks are complete." = "La comprobación de fotos similares ha terminado.";
+"Check totals may count the same photo or video more than once." = "Una misma foto o vídeo puede contarse en varias comprobaciones.";
+"Similar-photo checks are complete. Your original photos are unchanged." = "La comprobación de fotos similares ha terminado. Tus fotos originales no han cambiado.";
+
+"The additional information in this video could not be preserved. No copy was saved and no free compression was used." = "No se pudo conservar toda la información adicional de este vídeo. El original no ha cambiado. No se guardó ninguna copia ni se usó una compresión gratuita.";
+
+// Original video review feedback
+"This original video is currently kept and will not be added to pending deletion." = "Este vídeo original se conserva y no se añadirá a los pendientes de eliminar.";
+"The compressed copy is verified. Both videos will be kept. Compare the similar videos before deciding which one to keep." = "La copia comprimida está verificada. Se conservarán ambos vídeos. Compara los vídeos similares antes de decidir cuál conservar.";
+"Checking the original video and saved copy…" = "Comprobando el vídeo original y la copia guardada…";
+"View similar videos" = "Ver vídeos similares";
+"This page is for viewing only. It does not delete videos or change keeper choices." = "Esta página es solo de consulta. No elimina vídeos ni cambia cuál se conserva.";
+"Original review is unavailable while the library is updating. Try again when it finishes." = "No se puede revisar el original mientras se actualiza la fototeca. Inténtalo de nuevo cuando termine.";
+"The original could not be prepared for review. Your choices are unchanged. Review the library and try again." = "No se pudo preparar el original para revisarlo. Tus elecciones no han cambiado. Revisa la fototeca e inténtalo de nuevo.";
+"Original check cancelled. Your choices are unchanged." = "Comprobación del original cancelada. Tus elecciones no han cambiado.";
+
+"%lld items without a date are not included." = "Se excluyen %lld elementos sin fecha.";
+
+"%lld items · %lld original resources" = "%lld elementos · %lld recursos originales";
+
+"%lld of %lld resources · %@ read" = "%lld de %lld recursos · %@ leídos";
+
+"%lld of %lld selected" = "%lld de %lld seleccionados";
+
+"A copy could not be prepared. Check storage and retry. Your local ZIP is still available." = "No se pudo preparar la copia. Comprueba el espacio y reinténtalo. El ZIP local sigue disponible.";
+
+"All matching items start selected. Unselect anything you do not want in the ZIP." = "Todos los elementos coincidentes se seleccionan al principio. Desmarca los que no quieras incluir.";
+
+"Archive by date" = "Archivo ZIP";
+
+"Archive history could not be read. Completed ZIP files remain in Files." = "No se pudo leer el historial. Los ZIP completados permanecen en Archivos.";
+
+"Archive original photos and videos by date. Your originals stay unchanged." = "Archiva fotos y vídeos originales por fecha. Los originales no se modifican.";
+
+"Archive ready" = "Archivo listo";
+
+"Background time expired. No ZIP was created. Keep Stillmint open and retry." = "Se agotó el tiempo en segundo plano. No se creó el ZIP. Mantén Stillmint abierto y reinténtalo.";
+
+"Both the start and end day are included." = "Se incluyen los días de inicio y fin.";
+
+"Cancel" = "Cancelar";
+
+"Cancelled. Your original photos and videos are unchanged." = "Cancelado. Las fotos y vídeos originales no han cambiado.";
+
+"Choose an end date on or after the start date." = "Elige una fecha final igual o posterior a la inicial.";
+
+"Copy saved: %@" = "Copia guardada: %@";
+
+"Create original ZIP" = "Crear ZIP de originales";
+
+"Created archives" = "Archivos creados";
+
+"Date range updated. All items in this range are selected again." = "Rango actualizado. Se han vuelto a seleccionar todos los elementos del rango.";
+
+"Dates changed. Query this range before creating a ZIP." = "Las fechas han cambiado. Consulta este rango antes de crear el ZIP.";
+
+"End date" = "Fecha final";
+
+"Estimated: %@" = "Estimado: %@";
+
+"Files → On My iPhone → Stillmint → Archives" = "Archivos → En mi iPhone → Stillmint → Archives";
+
+"Item %lld: the complete original is unavailable on this iPhone. No ZIP was created. Unselect this item, or download its original in Photos and retry." = "Elemento %lld: el original completo no está disponible en este iPhone. No se creó el ZIP. Desmárcalo o descarga su original en Fotos y reinténtalo.";
+
+"Live Photo" = "Live Photo";
+
+"Manage Access" = "Gestionar acceso";
+
+"No accessible photos or videos match this date range." = "No hay fotos ni vídeos accesibles en este rango.";
+
+"Not enough storage. No ZIP was created. Your originals are unchanged. Free some space and retry." = "No hay espacio suficiente. No se creó el ZIP. Los originales no han cambiado. Libera espacio y reinténtalo.";
+
+"Not selected" = "Sin seleccionar";
+
+"Only items Stillmint is allowed to access are included." = "Solo se incluyen elementos a los que Stillmint tiene acceso.";
+
+"Original information, including location, is preserved. ZIP files may be slightly larger than the original files." = "Se conserva la información original, incluida la ubicación. El ZIP puede ser algo mayor que los archivos originales.";
+
+"Photo access changed or is unavailable. Manage access, then query this range again." = "El acceso a Fotos cambió o no está disponible. Gestiona el acceso y consulta el rango de nuevo.";
+
+"Preparing archive" = "Preparando archivo";
+
+"Query this date range" = "Consultar este rango";
+
+"Querying date range" = "Consultando rango";
+
+"Reading original resources" = "Leyendo recursos originales";
+
+"Review selected items" = "Revisar selección";
+
+"Save a copy cancelled. Your local ZIP is still in Files → On My iPhone → Stillmint → Archives." = "Se canceló la copia. El ZIP local sigue en Archivos → En mi iPhone → Stillmint → Archives.";
+
+"Save a copy to Files" = "Guardar copia en Archivos";
+
+"Saved on this iPhone" = "Guardado en este iPhone";
+
+"Select all" = "Seleccionar todo";
+
+"Select at least one item to create a ZIP." = "Selecciona al menos un elemento para crear el ZIP.";
+
+"Share ZIP" = "Compartir ZIP";
+
+"Start date" = "Fecha inicial";
+
+"The archive could not be completed and verified. Your originals are unchanged. Check storage and retry." = "No se pudo completar y verificar el archivo. Los originales no han cambiado. Comprueba el espacio y reinténtalo.";
+
+"The photo library changed. Query this range again before creating a ZIP." = "La fototeca ha cambiado. Consulta este rango de nuevo antes de crear el ZIP.";
+
+"This ZIP is no longer available here. It may have been moved or deleted in Files. Generate it again if needed." = "Este ZIP ya no está aquí. Puede haberse movido o eliminado en Archivos. Vuelve a generarlo si lo necesitas.";
+
+"Unselect all" = "Desmarcar todo";
+
+"Verifying archive" = "Verificando archivo";
+
+"View ZIP contents" = "Ver contenido del ZIP";
+
+"Writing ZIP" = "Escribiendo ZIP";
+
+"Your original photos and videos are unchanged." = "Las fotos y vídeos originales no han cambiado.";
+
+"ZIP contents" = "Contenido del ZIP";
+
+"ZIP created" = "ZIP creado";
+
+"Synthetic test archive in the app sandbox" = "Archivo de prueba sintético en la app";
+
+"Item %lld" = "Elemento %lld";
+
+"Open-source licenses" = "Licencias de código abierto";
+
+"Licenses could not be loaded." = "No se pudieron cargar las licencias.";
+
+"Original unavailable. Unselect this item or download it in Photos and retry." = "Original no disponible. Desmarca este elemento o descárgalo en Fotos y reinténtalo.";
+
+"Grid view" = "Vista de paneles";
+
+"List view" = "Vista de lista";
+
+"End date moved to match the start date." = "La fecha final se ha ajustado a la fecha inicial.";
+
+"%lld free ZIP archives remaining" = "Quedan %lld archivos ZIP gratuitos";
+
+"Free ZIP archives remaining" = "Archivos ZIP gratuitos restantes";
+
+"Your 5 free ZIP archives have been used. Lifetime unlocks unlimited archives." = "Has usado tus 5 archivos ZIP gratuitos. El desbloqueo permanente permite archivos ilimitados.";
+
+"Free archive allowance could not be verified. No new ZIP was started. Reopen this page to retry." = "No se pudo verificar el cupo gratuito de archivos. No se ha iniciado ningún ZIP nuevo. Vuelve a abrir esta página para reintentar.";
+
+"Your ZIP was saved. Its free allowance record could not be verified. Open this page again to retry before creating another ZIP." = "Tu ZIP se ha guardado, pero no se pudo verificar su registro de uso gratuito. Vuelve a abrir esta página antes de crear otro ZIP.";
+
+"Your 20 free successful video compressions have been used. Lifetime unlocks unlimited compression." = "Has usado tus 20 compresiones de vídeo gratuitas realizadas con éxito. El desbloqueo permanente permite compresiones ilimitadas.";
+
+"Free includes 100 confirmed item deletions, 20 successful video compressions and 5 ZIP archives. Safety, protection, previews and recovery stay free." = "Gratis: 100 eliminaciones de elementos confirmadas, 20 compresiones de vídeo realizadas con éxito y 5 archivos ZIP. Seguridad, protección, vistas previas y recuperación siguen siendo gratuitas.";
+
+"Scan and preview for free. Delete 100 items, successfully compress 20 videos and create 5 ZIP archives free, with no size or duration limits." = "Escanea y previsualiza gratis. Elimina 100 elementos, comprime 20 vídeos con éxito y crea 5 archivos ZIP gratis, sin límites de tamaño ni duración.";
+
+"Create smaller copies while keeping originals. 20 successful compressions are free; previews never use allowance." = "Crea copias más pequeñas y conserva los originales. Hay 20 compresiones gratuitas realizadas con éxito; las vistas previas no consumen cupo.";
+
+"Official Website" = "Sitio web oficial";

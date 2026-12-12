@@ -1,0 +1,684 @@
+"Select these items" = "이 항목 선택";
+"Select these copies" = "이 사본 선택";
+"Unmarked items are kept for now. Marked items stay selected." = "선택하지 않은 항목은 그대로 보관하며, 선택한 항목은 선택 상태를 유지합니다.";
+"Only this group. Kept and protected items are not marked." = "이 그룹에만 적용됩니다. 보관하거나 보호한 항목은 선택하지 않습니다.";
+"Organize photos and videos" = "사진과 동영상 정리";
+"Find duplicates and make smaller videos. You choose what to remove." = "중복을 찾고 동영상 용량을 줄여 보세요. 삭제할 항목은 직접 선택합니다.";
+"Organize photos" = "사진 정리";
+"Duplicates, similar photos, screenshots" = "중복 사진, 비슷한 사진, 스크린샷";
+"Organize videos" = "동영상 정리";
+"Duplicates, similar videos, recordings, large videos" = "중복·비슷한 동영상, 화면 녹화, 큰 동영상";
+"Compress videos" = "동영상 압축";
+"Save a smaller copy. Keep the original." = "용량이 작은 복사본을 저장하고 원본은 그대로 둡니다.";
+"Organize" = "정리";
+"History" = "기록";
+"Free remaining" = "남은 무료 횟수";
+"Free deletions remaining" = "남은 무료 삭제";
+"Free video compressions remaining" = "남은 무료 동영상 압축";
+"Lifetime totals. No automatic charges." = "무료 한도는 누적 기준이며 자동으로 결제되지 않습니다.";
+"View permanent unlock" = "영구 잠금 해제 보기";
+"Unlimited access" = "횟수 제한 없이 이용 중";
+"Some items still need checking." = "아직 확인하지 않은 항목이 있습니다.";
+"No matches in this scan. Your library may still contain other items." = "이번 검사에서는 일치 항목을 찾지 못했습니다. 보관함에 다른 항목이 있을 수 있습니다.";
+"No matching items in this scan" = "이번 검사에서 일치 항목 없음";
+"Change organizing category?" = "정리할 분류를 바꿀까요?";
+"Your current choices will be cleared, but nothing will be deleted." = "현재 선택만 해제되며 아무것도 삭제되지 않습니다.";
+"Keep current choices" = "현재 선택 유지";
+"Clear choices and continue" = "선택 해제 후 계속";
+"Read-only QA: synthetic media only." = "읽기 전용 테스트: 생성한 미디어만 사용합니다.";
+"This test app does not read your personal photo library." = "이 테스트 앱은 개인 사진 보관함을 읽지 않습니다.";
+"Finding items to organize…" = "정리할 항목을 찾는 중…";
+"View deep scan" = "정밀 검사 보기";
+"Current choices" = "현재 선택";
+"Choose a category to start." = "분류를 선택해 시작하세요.";
+"Exact copies have the same content. Similar items need your review." = "완전히 중복된 항목은 내용이 같습니다. 비슷한 항목은 먼저 확인해 주세요.";
+"Mark the items you do not want to keep." = "보관하지 않을 항목을 선택하세요.";
+"Only this batch. Kept and protected items are not marked." = "이번 묶음만 선택합니다. 보관할 항목과 보호된 항목은 선택하지 않습니다.";
+"Keep" = "보관";
+"Protected" = "보호됨";
+"iPhone asks you to confirm before deleting." = "삭제하기 전에 iPhone에서 다시 확인합니다.";
+"Back to change selection" = "돌아가서 선택 수정";
+"Only confirmed ordinary deletions use your allowance. A compressed-copy exemption is checked again before deleting." = "일반 삭제가 확인된 경우에만 한도를 사용합니다. 압축본이 있는 원본의 삭제 한도 면제는 삭제 전에 다시 확인합니다.";
+"Your original video is kept. One use is counted only after the full copy is saved and verified." = "원본 동영상은 유지됩니다. 전체 복사본이 저장되고 확인된 뒤에만 1회를 사용합니다.";
+"Compression quality" = "압축 화질";
+"Preview for free" = "무료 미리보기";
+"You are already unlocked." = "이미 잠금 해제되었습니다.";
+"Temporary access is active." = "기간제 이용권이 활성화되어 있습니다.";
+"Recovery guide" = "삭제 항목 복구 안내";
+" (estimated)" = " (예상)";
+" (measured)" = " (실측)";
+"%@ %@" = "%@ %@";
+"%@ confirmed · %@ unchanged" = "%@개 확인됨 · %@개 변경 없음";
+"%@ deleted · %@ unchanged · estimated removed media %@" = "%@개 삭제됨 · %@개 변경 없음 · 삭제한 미디어 예상 크기 %@";
+"%@ remaining in this batch · %@ completed" = "이 묶음에서 %@개 남음 · %@개 완료";
+"%@ sec · estimated %@" = "%@초 · 예상 %@";
+"%@ × %@ · estimated %@" = "%@ × %@ · 예상 %@";
+"%@, %@, estimated %@" = "%@, %@, 예상 %@";
+", %@" = ", %@";
+"A Photos save may have completed, but its exact copy could not be recorded. No allowance was used. Check Photos; Stillmint will not save again or delete the original automatically." = "사진 앱에 저장되었을 수 있지만 정확한 사본을 기록하지 못했습니다. 무료 횟수는 차감되지 않았습니다. 사진 앱을 확인하세요. Stillmint는 다시 저장하거나 원본을 자동으로 삭제하지 않습니다.";
+"A previous Photos save still needs verification. Check its status before exporting another video. A copy may already exist in Photos." = "이전에 사진 앱에 저장한 결과를 아직 확인해야 합니다. 다른 동영상을 내보내기 전에 상태를 확인하세요. 사진 앱에 사본이 이미 있을 수 있습니다.";
+"A previous cleanup needs verification. No media will be deleted again. Verification is always free." = "이전 정리 결과를 확인해야 합니다. 미디어를 다시 삭제하지 않습니다. 결과 확인은 항상 무료입니다.";
+"Activity" = "활동";
+"Activity could not be cleared safely. Please try again." = "활동 기록을 안전하게 지우지 못했습니다. 다시 시도하세요.";
+"Activity could not be read. Clear the unreadable history explicitly before new operations." = "활동 기록을 읽지 못했습니다. 새 작업을 시작하기 전에 읽을 수 없는 기록을 명시적으로 지워 주세요.";
+"Activity must be readable before starting a new operation." = "새 작업을 시작하려면 활동 기록을 읽을 수 있어야 합니다.";
+"Album" = "앨범";
+"Albums and recent media" = "앨범 및 최근 미디어";
+"All" = "전체";
+"All statuses" = "모든 상태";
+"Allowances are lifetime totals. Supported formats, available storage and protection rules still apply." = "무료 한도는 누적 총량입니다. 지원 형식, 사용 가능한 저장 공간 및 보호 규칙은 계속 적용됩니다.";
+"Analyzed on your iPhone" = "iPhone에서 분석";
+"Another compression is in progress." = "다른 압축이 진행 중입니다.";
+"Balanced" = "균형";
+"Batch %@ of %@" = "%@ / %@ 묶음";
+"Batch size" = "묶음 크기";
+"Buy Lifetime Unlock · %@" = "영구 잠금 해제 구입 · %@";
+"Cancel current export" = "현재 내보내기 취소";
+"Cancelled" = "취소됨";
+"Capture date unknown" = "촬영 날짜 알 수 없음";
+"Changed your mind?" = "마음이 바뀌셨나요?";
+"Checking accessible media on this iPhone…" = "이 iPhone에서 접근 가능한 미디어 확인 중…";
+"Checking purchases…" = "구입 내역 확인 중…";
+"Choose Photo Access" = "사진 접근 권한 선택";
+"Choose which photos Stillmint can review" = "Stillmint가 확인할 수 있는 사진을 선택하세요";
+"Choosing a keeper does not select any photo for deletion." = "보관할 사진을 선택해도 삭제할 사진이 선택되지는 않습니다.";
+"Cleanup" = "정리";
+"Cleanup complete" = "정리 완료";
+"Cleanup verification" = "정리 결과 확인";
+"Cleanup verification is pending. No deletion will be repeated. Retry for free. If the result cannot be proven, you may explicitly close it as unverified without changing your allowance." = "정리 결과 확인 대기 중입니다. 삭제를 반복하지 않습니다. 무료로 다시 확인할 수 있습니다. 결과를 입증할 수 없으면 한도를 변경하지 않고 미확인 상태로 명시적으로 종료할 수 있습니다.";
+"Cleanup · %@" = "정리 · %@";
+"Clear activity history" = "활동 기록 지우기";
+"Clear history" = "기록 지우기";
+"Clear local activity history?" = "이 기기의 활동 기록을 지울까요?";
+"Close" = "닫기";
+"Close capture time" = "비슷한 촬영 시간";
+"Close unverified cleanup" = "미확인 정리 종료";
+"Compare" = "비교";
+"Compare before deciding" = "비교 후 결정하세요";
+"Compare photos" = "사진 비교";
+"Compare with reference" = "기준 사진과 비교";
+"Complete Batch" = "묶음 완료";
+"Completed" = "완료됨";
+"Completed compression results could not be restored to Activity. Your saved copies and originals are unchanged." = "완료된 압축 결과를 활동에 복원하지 못했습니다. 저장된 사본과 원본은 변경되지 않았습니다.";
+"Compress and save new copy" = "압축 후 새 사본 저장";
+"Compress video" = "동영상 압축";
+"Compression" = "압축";
+"Compression records could not be read safely." = "압축 기록을 안전하게 읽지 못했습니다.";
+"Compression records could not be verified. No new export will start until they can be read safely." = "압축 기록을 확인하지 못했습니다. 기록을 안전하게 읽을 수 있을 때까지 새 내보내기를 시작하지 않습니다.";
+"Compression was cancelled. Your original is unchanged." = "압축이 취소되었습니다. 원본은 변경되지 않았습니다.";
+"Compression was interrupted. Your original is unchanged. Start a new export when ready." = "압축이 중단되었습니다. 원본은 변경되지 않았습니다. 준비가 되면 새로 내보내세요.";
+"Compression · %@" = "압축 · %@";
+"Confirmed" = "확인됨";
+"Confirmed cleanup and compression results appear here. Your media stays in Photos." = "확인된 정리 및 압축 결과가 여기에 표시됩니다. 미디어는 사진 앱에 남아 있습니다.";
+"Content checks are partial. Exact duplicate checking is limited to up to 500 new metadata-matched photos per scan; results are not a complete library analysis." = "콘텐츠 검사는 일부만 진행됩니다. 완전히 동일한 사진 검사는 스캔당 메타데이터가 일치하는 새 사진 최대 500장으로 제한됩니다. 전체 보관함 분석이 아닙니다.";
+"Continue to Photo Access" = "사진 접근 설정으로 계속";
+"Create free short preview" = "짧은 미리보기 무료 생성";
+"Create smaller copies while keeping originals. 10 successful compressions are free; previews never use allowance." = "원본을 유지하면서 더 작은 사본을 만듭니다. 압축 성공 20회는 무료이며 미리보기는 횟수를 사용하지 않습니다.";
+"Current keeper" = "현재 보관 항목";
+"Delete summary" = "삭제 요약";
+"Deleted items move to Recently Deleted in Photos, where Apple may keep them for up to 30 days unless you remove them sooner." = "삭제한 항목은 사진 앱의 최근 삭제된 항목으로 이동합니다. 직접 먼저 제거하지 않으면 Apple이 최대 30일 동안 보관할 수 있습니다.";
+"Deletion canceled" = "삭제가 취소되었습니다";
+"Deselect" = "선택 해제";
+"Done" = "완료";
+"Estimated %@" = "예상 %@";
+"Estimated candidate size: %@. Review before deciding what to remove." = "후보 예상 크기: %@. 삭제할 항목을 결정하기 전에 확인하세요.";
+"Estimated potential savings · original may still be kept" = "예상 절감량 · 원본이 보관되어 있을 수 있음";
+"Estimated removed media" = "삭제한 미디어 예상 크기";
+"Estimated source size" = "원본 예상 크기";
+"Exact duplicate content checks: %@ of %@ fingerprinted; %@ still unverified. Up to %@ new checks per scan. This is not a complete library analysis." = "동일 콘텐츠 검사: %@ / %@ 지문 생성 완료, %@ 미확인. 스캔당 최대 %@회 새 검사. 전체 보관함 분석이 아닙니다.";
+"Exact duplicate group" = "완전히 동일한 사진 그룹";
+"Exact duplicates" = "완전히 동일한 항목";
+"Exporting" = "내보내는 중";
+"Failed" = "실패";
+"Finishing saved-copy verification. Your original is kept." = "저장된 사본 확인을 마치는 중입니다. 원본은 보관됩니다.";
+"Fixture observations" = "테스트 관찰값";
+"Free allowance could not be saved. Further deletion is disabled." = "무료 한도를 저장하지 못했습니다. 추가 삭제가 비활성화됩니다.";
+"Free allowance could not be verified" = "무료 한도를 확인하지 못했습니다";
+"Free allowance could not be verified. Deletion is disabled." = "무료 한도를 확인하지 못했습니다. 삭제가 비활성화됩니다.";
+"Free includes 100 confirmed deletions and 10 successful video compressions. Safety, protection, previews and recovery stay free." = "무료로 미디어 100개 삭제, 동영상 압축 성공 20회, ZIP 보관 5회를 제공합니다. 안전, 보호, 미리보기 및 복구는 계속 무료입니다.";
+"Full Photo Access is needed to verify complete album membership." = "앨범의 전체 항목 구성을 확인하려면 모든 사진 접근 권한이 필요합니다.";
+"Full Photo Access: results cover currently accessible media and are suggestions for review." = "모든 사진 접근: 결과는 현재 접근 가능한 미디어를 대상으로 하며, 검토를 위한 제안입니다.";
+"Full Photos access confirms the saved copy is no longer present. No free compression was used. Your original is unchanged; you can start a new compression." = "모든 사진 접근 권한으로 저장된 사본이 더 이상 없음을 확인했습니다. 무료 압축 횟수는 차감되지 않았습니다. 원본은 변경되지 않았으며 새 압축을 시작할 수 있습니다.";
+"Groups match close capture times, proportions and local visual features. Suggestions are not a quality guarantee. Compare before deciding; nothing is preselected." = "그룹은 비슷한 촬영 시간, 비율 및 기기 내 시각적 특징을 기준으로 구성됩니다. 제안은 품질을 보장하지 않습니다. 비교 후 결정하세요. 미리 선택되는 항목은 없습니다.";
+"Help" = "도움말";
+"Higher quality" = "고화질";
+"Higher resolution" = "더 높은 해상도";
+"History is stored only on this iPhone. Clearing it does not reset allowances, protection or compression proofs." = "기록은 이 iPhone에만 저장됩니다. 기록을 지워도 한도, 보호 또는 압축 증명은 초기화되지 않습니다.";
+"If an active album rule cannot be verified, cleanup is paused. Changing rules starts a new review with no delete selections." = "활성 앨범 규칙을 확인할 수 없으면 정리를 일시 정지합니다. 규칙을 변경하면 삭제 선택 없이 새 검토가 시작됩니다.";
+"Interrupted" = "중단됨";
+"Interrupted compression records could not be recovered safely." = "중단된 압축 기록을 안전하게 복구하지 못했습니다.";
+"Items may remain in Recently Deleted. This is not a measurement of device space freed." = "항목이 최근 삭제된 항목에 남아 있을 수 있습니다. 이 값은 기기의 확보된 공간을 실측한 것이 아닙니다.";
+"Keep the moment. Make a smaller copy." = "순간은 그대로. 사본은 더 작게.";
+"Know the price before you scan" = "스캔 전에 가격을 확인하세요";
+"Large local video" = "기기에 있는 대용량 동영상";
+"Large videos" = "대용량 동영상";
+"Last 30 days" = "최근 30일";
+"Last 7 days" = "최근 7일";
+"Last 90 days" = "최근 90일";
+"Legal" = "법적 정보";
+"Legal links must be configured for release." = "출시하려면 법적 정보 링크를 설정해야 합니다.";
+"Lifetime Unlock" = "영구 잠금 해제";
+"Lifetime Unlock is unavailable. You can still scan and preview." = "영구 잠금 해제를 사용할 수 없습니다. 스캔과 미리보기는 계속 이용할 수 있습니다.";
+"Lifetime Unlock: %@ · One-time purchase" = "영구 잠금 해제: %@ · 일회성 구입";
+"Lifetime · unlimited compression" = "영구 이용 · 무제한 압축";
+"Limited Access · Manage Access" = "제한된 접근 · 접근 관리";
+"Limited Photo Access: only photos and videos you allowed are included. Other library items are not analyzed." = "제한된 사진 접근: 허용한 사진과 동영상만 포함됩니다. 다른 보관함 항목은 분석하지 않습니다.";
+"Loading App Store prices…" = "App Store 가격 불러오는 중…";
+"Loading products…" = "상품 불러오는 중…";
+"Make space without guessing." = "직접 확인하고, 공간을 확보하세요.";
+"Manage Photo Access" = "사진 접근 관리";
+"Marks this item for the Photos deletion confirmation" = "이 항목을 사진 앱의 삭제 확인 대상으로 표시합니다";
+"Measured file size difference · original may still be kept" = "실측 파일 크기 차이 · 원본이 보관되어 있을 수 있음";
+"Measured output size" = "결과 파일 실측 크기";
+"Measured source size" = "원본 실측 크기";
+"Media unavailable" = "미디어를 사용할 수 없음";
+"Media with an unknown capture date stays protected while this rule is on." = "이 규칙이 켜져 있으면 촬영 날짜를 알 수 없는 미디어도 보호됩니다.";
+"Metadata checked: %@ of %@" = "메타데이터 확인: %@ / %@";
+"Metadata checked: %@ of %@." = "메타데이터 확인: %@ / %@.";
+"No authorized videos" = "허용된 동영상 없음";
+"No manually protected items" = "직접 보호한 항목 없음";
+"No matching activity" = "일치하는 활동 없음";
+"No matching photos or videos were found in the library you allowed." = "접근을 허용한 보관함에서 일치하는 사진이나 동영상을 찾지 못했습니다.";
+"No reliable quality preference. Compare before deciding." = "신뢰할 만한 화질 우열을 판단할 수 없습니다. 비교 후 결정하세요.";
+"No space savings" = "공간 절감 없음";
+"No subscription or recurring charge." = "구독이나 반복 결제가 없습니다.";
+"Not Now" = "나중에";
+"Nothing is selected automatically." = "자동으로 선택되는 항목은 없습니다.";
+"Nothing to review" = "검토할 항목 없음";
+"Nothing was deleted" = "삭제된 항목 없음";
+"OK" = "확인";
+"Off" = "끔";
+"On-device scan" = "기기 내 스캔";
+"One-time purchase. Unlimited cleanup and full video compression forever. No subscription or recurring charge." = "한 번 구입하면 정리와 전체 동영상 압축을 영구적으로 무제한 이용할 수 있습니다. 구독이나 반복 결제가 없습니다.";
+"Open %@ full preview" = "%@ 전체 미리보기 열기";
+"Open %@ full-size preview" = "%@ 원본 크기 미리보기 열기";
+"Open Settings" = "설정 열기";
+"Open the Photos app, then go to Albums › Recently Deleted to review or recover items Apple still retains." = "사진 앱을 열고 앨범 › 최근 삭제된 항목에서 Apple이 아직 보관 중인 항목을 확인하거나 복구하세요.";
+"Opens a full-size preview" = "원본 크기 미리보기를 엽니다";
+"Operation details" = "작업 상세";
+"Operation type" = "작업 유형";
+"Operation · %@" = "작업 · %@";
+"Original" = "원본";
+"Output quality" = "출력 화질";
+"Partial" = "일부 완료";
+"Pause Scan" = "스캔 일시 정지";
+"Pause this album rule" = "이 앨범 규칙 일시 정지";
+"Payment is charged once to your Apple Account after confirmation." = "확인 후 Apple 계정으로 한 번만 결제됩니다.";
+"Pending verification" = "확인 대기 중";
+"Photo" = "사진";
+"Photo A" = "사진 A";
+"Photo B" = "사진 B";
+"Photo access" = "사진 접근";
+"Photo access changed. Start a new review with the current scope." = "사진 접근 권한이 변경되었습니다. 현재 범위로 새 검토를 시작하세요.";
+"Photo access has not been granted. Nothing outside your permission will be analyzed." = "사진 접근 권한이 허용되지 않았습니다. 허용 범위 밖의 항목은 분석하지 않습니다.";
+"Photo access is off, so saved review progress was cleared." = "사진 접근이 꺼져 있어 저장된 검토 진행 상황을 지웠습니다.";
+"Photo access is off." = "사진 접근이 꺼져 있습니다.";
+"Photo access is off. Grant access before reviewing current results." = "사진 접근이 꺼져 있습니다. 현재 결과를 검토하려면 접근을 허용하세요.";
+"Photo analysis happens on this iPhone. Stillmint does not upload your photos or videos." = "사진 분석은 이 iPhone에서 이루어집니다. Stillmint는 사진이나 동영상을 업로드하지 않습니다.";
+"Photo analysis stays on this iPhone. Limited Access works; Full Access lets you review more of your library." = "사진 분석은 이 iPhone에서 이루어집니다. 제한된 접근으로도 이용할 수 있으며, 모든 사진 접근을 허용하면 더 많은 항목을 검토할 수 있습니다.";
+"Photos" = "사진";
+"Potential file size difference: %@%@" = "가능한 파일 크기 차이: %@%@";
+"Prefer %@ as keeper" = "%@ 보관 우선 지정";
+"Prefer %@ as keeper without selecting deletion" = "삭제를 선택하지 않고 %@ 보관 우선 지정";
+"Preparing preview" = "미리보기 준비 중";
+"Preparing video" = "동영상 준비 중";
+"Preview" = "미리보기";
+"Preview %@" = "%@ 미리보기";
+"Privacy Policy" = "개인정보 처리방침";
+"Protect recent media" = "최근 미디어 보호";
+"Protected Items" = "보호된 항목";
+"Protected album unavailable" = "보호된 앨범을 사용할 수 없음";
+"Protected albums" = "보호된 앨범";
+"Protected item" = "보호된 항목";
+"Protected items couldn’t be loaded. Deletion is disabled to keep them safe." = "보호된 항목을 불러오지 못했습니다. 안전을 위해 삭제가 비활성화됩니다.";
+"Protected items couldn’t be reconciled. Deletion is disabled to keep them safe." = "보호된 항목을 대조하지 못했습니다. 안전을 위해 삭제가 비활성화됩니다.";
+"Protected · Unlock" = "보호됨 · 보호 해제";
+"Protection changed. Start a fresh review; no deletion choices were carried over." = "보호 상태가 변경되었습니다. 새 검토를 시작하세요. 이전 삭제 선택은 유지되지 않습니다.";
+"Protection couldn’t be removed." = "보호를 해제하지 못했습니다.";
+"Protection couldn’t be saved. This item was not skipped." = "보호 설정을 저장하지 못했습니다. 이 항목은 건너뛰지 않았습니다.";
+"Protection or access changed. Review the original again." = "보호 또는 접근 권한이 변경되었습니다. 원본을 다시 검토하세요.";
+"Protection rules" = "보호 규칙";
+"Protection rules cannot be fully checked. Manage rules in Settings before cleanup." = "보호 규칙을 완전히 확인할 수 없습니다. 정리 전에 설정에서 규칙을 관리하세요.";
+"Protection rules changed. Start a new review to use the updated rules." = "보호 규칙이 변경되었습니다. 업데이트된 규칙을 적용하려면 새 검토를 시작하세요.";
+"Protection rules could not be loaded. Cleanup is paused to keep your media safe." = "보호 규칙을 불러오지 못했습니다. 미디어를 보호하기 위해 정리를 일시 정지합니다.";
+"Protection rules could not be saved. Cleanup is paused." = "보호 규칙을 저장하지 못했습니다. 정리가 일시 정지됩니다.";
+"Protection rules could not be verified. Start a new review after resolving them." = "보호 규칙을 확인하지 못했습니다. 문제를 해결한 후 새 검토를 시작하세요.";
+"Protection rules must be verified before starting a new batch." = "새 묶음을 시작하기 전에 보호 규칙을 확인해야 합니다.";
+"Purchase canceled." = "구입이 취소되었습니다.";
+"Purchase canceled. Your selections are still here." = "구입이 취소되었습니다. 선택한 항목은 유지됩니다.";
+"Purchase could not be verified." = "구입을 검증하지 못했습니다.";
+"Purchase did not complete." = "구입이 완료되지 않았습니다.";
+"Purchase did not complete. Your selections are still here." = "구입이 완료되지 않았습니다. 선택한 항목은 유지됩니다.";
+"Purchase is pending approval." = "구입 승인 대기 중입니다.";
+"Purchases" = "구입";
+"Purchases are unavailable. You can still scan and preview." = "구입을 사용할 수 없습니다. 스캔과 미리보기는 계속 이용할 수 있습니다.";
+"Purchases are up to date." = "구입 내역이 최신 상태입니다.";
+"Purchasing…" = "구입 중…";
+"Ready to save" = "저장 준비 완료";
+"Recent media" = "최근 미디어";
+"Recommended first batch" = "추천 첫 묶음";
+"Recovery: Open Photos › Recently Deleted to recover items Apple still retains." = "복구: 사진 › 최근 삭제된 항목을 열어 Apple이 아직 보관 중인 항목을 복구하세요.";
+"Reference photo" = "기준 사진";
+"Remove from deletion" = "삭제 대상에서 제외";
+"Remove protection" = "보호 해제";
+"Requested" = "요청됨";
+"Requesting photo access" = "사진 접근 요청 중";
+"Rescan Library" = "보관함 다시 스캔";
+"Restore Purchases" = "구입 복원";
+"Restore purchases failed." = "구입을 복원하지 못했습니다.";
+"Restore result: %@" = "복원 결과: %@";
+"Restore was canceled." = "복원이 취소되었습니다.";
+"Restoring…" = "복원 중…";
+"Resume Scan" = "스캔 재개";
+"Resume review" = "검토 재개";
+"Retry cleanup verification" = "정리 결과 다시 확인";
+"Retry saved-copy verification" = "저장된 사본 다시 확인";
+"Returns to the deletion summary with unchanged items still selected" = "변경되지 않은 항목의 선택을 유지한 채 삭제 요약으로 돌아갑니다";
+"Returns to the welcome screen without requesting access" = "접근 권한을 요청하지 않고 시작 화면으로 돌아갑니다";
+"Review" = "검토";
+"Review Again" = "다시 검토";
+"Review Results" = "검토 결과";
+"Review Selection" = "선택 항목 검토";
+"Review Unchanged Items" = "변경되지 않은 항목 검토";
+"Review at your pace" = "원하는 속도로 검토하세요";
+"Review before deleting" = "삭제 전에 확인하세요";
+"Review candidates" = "후보 검토";
+"Review candidates are ready" = "검토할 후보가 준비되었습니다";
+"Review original for deletion" = "원본 삭제 전 검토";
+"Review progress couldn’t be restored. Deletion is disabled until a new review starts." = "검토 진행 상황을 복원하지 못했습니다. 새 검토를 시작할 때까지 삭제가 비활성화됩니다.";
+"Review progress couldn’t be saved. Deletion is disabled." = "검토 진행 상황을 저장하지 못했습니다. 삭제가 비활성화됩니다.";
+"Review similar photos carefully" = "유사한 사진을 신중하게 검토하세요";
+"Review updated" = "검토가 업데이트되었습니다";
+"Safety, protection, previews and recovery are always free." = "안전, 보호, 미리보기 및 복구 기능은 항상 무료입니다.";
+"Sample size does not measure whole-video savings." = "샘플 크기로 전체 동영상의 절감량을 측정할 수 없습니다.";
+"Saved and verified · Keep both" = "저장 및 확인됨 · 둘 다 보관";
+"Saved review progress couldn’t be cleared. Deletion is disabled." = "저장된 검토 진행 상황을 지우지 못했습니다. 삭제가 비활성화됩니다.";
+"Saving" = "저장 중";
+"Scan and preview for free. Delete 100 items and successfully compress 10 videos free, with no size or duration limits." = "무료로 스캔하고 미리 보세요. 미디어 100개 삭제, 동영상 압축 성공 20회, ZIP 보관 5회를 크기나 길이 제한 없이 무료로 이용할 수 있습니다.";
+"Scan paused" = "스캔 일시 정지됨";
+"Scan your library or manage Photo Access." = "보관함을 스캔하거나 사진 접근 권한을 관리하세요.";
+"Screen recordings" = "화면 기록";
+"Screenshots" = "스크린샷";
+"Screenshots or recordings to review" = "검토할 스크린샷 또는 화면 기록";
+"Select" = "선택";
+"Select for deletion" = "삭제 대상으로 선택";
+"Selected" = "선택됨";
+"Settings" = "설정";
+"Sharper image" = "더 선명한 이미지";
+"Similar group %@ of %@ · %@" = "유사 그룹 %@ / %@ · %@";
+"Similar photos" = "유사한 사진";
+"Similar proportions" = "비슷한 비율";
+"Size comparison unavailable" = "크기 비교를 사용할 수 없음";
+"Skip & protect" = "건너뛰고 보호";
+"Smaller" = "더 작게";
+"Some items couldn’t be deleted" = "일부 항목을 삭제하지 못했습니다.";
+"Source dimensions, higher quality" = "원본 해상도, 고화질";
+"Start On-device Scan" = "기기 내 스캔 시작";
+"Start over" = "처음부터 시작";
+"Status" = "상태";
+"Stillmint finds photos and videos worth reviewing. Nothing is selected or deleted without you." = "Stillmint가 검토할 만한 사진과 동영상을 찾습니다. 사용자가 직접 선택하기 전에는 아무것도 선택되거나 삭제되지 않습니다.";
+"Success" = "성공";
+"Suggested keeper" = "추천 보관 사진";
+"Support & Feedback" = "지원 및 피드백";
+"Support contact is not configured in this build." = "이 빌드에는 지원 연락처가 설정되지 않았습니다.";
+"Terms of Use" = "이용 약관";
+"The compressed video could not be saved to Photos. No free compression was used." = "압축한 동영상을 사진 앱에 저장하지 못했습니다. 무료 압축 횟수는 차감되지 않았습니다.";
+"The compressed video did not pass validation. Your original is unchanged." = "압축한 동영상이 검증을 통과하지 못했습니다. 원본은 변경되지 않았습니다.";
+"The compression result is in Activity; its delivery acknowledgement will be retried on restart." = "압축 결과가 활동에 있습니다. 재시작 시 결과 수신 확인을 다시 시도합니다.";
+"The original is always kept. Export quality depends on the source; compression is not lossless." = "원본은 항상 보관됩니다. 내보내기 화질은 원본에 따라 달라지며, 무손실 압축이 아닙니다.";
+"The original is kept by default. Keeping both can use more storage." = "원본은 기본적으로 보관됩니다. 둘 다 보관하면 더 많은 공간을 사용할 수 있습니다.";
+"The result cannot be proven. Closing records it as unverified, changes no allowance and deletes nothing. Confirmed cleanups still count normally." = "결과를 입증할 수 없습니다. 종료하면 미확인 상태로 기록되며, 한도 변경이나 삭제는 없습니다. 확인된 정리는 정상적으로 한도에 반영됩니다.";
+"The saved copy could not be verified. Original cleanup allowance is unavailable." = "저장된 사본을 확인하지 못했습니다. 원본 정리의 한도 면제를 이용할 수 없습니다.";
+"The saved-copy record could not be prepared, so no video resource was added to Photos. No free compression was used. Please try again when storage is available." = "사본 저장 기록을 준비하지 못하여 사진 앱에 동영상 리소스를 추가하지 않았습니다. 무료 압축 횟수는 차감되지 않았습니다. 저장 공간을 확보한 후 다시 시도하세요.";
+"The scan stopped. Retry when you’re ready." = "스캔이 중지되었습니다. 준비가 되면 다시 시도하세요.";
+"The unverified cleanup was closed. Start a fresh review; no deletion choices were carried over." = "미확인 정리를 종료했습니다. 새 검토를 시작하세요. 이전 삭제 선택은 유지되지 않습니다.";
+"The video changed while it was being prepared. Review it and try again." = "준비 중 동영상이 변경되었습니다. 검토 후 다시 시도하세요.";
+"The video could not be exported. Your original is unchanged." = "동영상을 내보내지 못했습니다. 원본은 변경되지 않았습니다.";
+"There is not enough temporary storage to export safely." = "안전하게 내보내기에 필요한 임시 저장 공간이 부족합니다.";
+"This compression operation could not be found." = "이 압축 작업을 찾지 못했습니다.";
+"This original is protected or unavailable." = "이 원본은 보호되어 있거나 사용할 수 없습니다.";
+"Cleanup is unavailable right now. You can still review your items." = "지금은 정리할 수 없지만, 선택한 항목은 계속 확인할 수 있습니다.";
+"This selection needs ordinary deletion allowance because a compressed copy could not be verified, or your free allowance is exhausted." = "압축 사본을 확인할 수 없어 일반 삭제 한도가 필요하거나 무료 한도를 모두 사용했습니다.";
+"This video format is not supported for safe compression on this device." = "이 기기에서는 이 동영상 형식의 안전한 압축을 지원하지 않습니다.";
+"This video is not available locally. Download it in Photos and try again." = "이 동영상은 기기에 없습니다. 사진 앱에서 다운로드한 후 다시 시도하세요.";
+"This video is protected. Review its protection rules before creating a full compressed copy." = "이 동영상은 보호되어 있습니다. 전체 압축 사본을 만들기 전에 보호 규칙을 검토하세요.";
+"Unchanged" = "변경 없음";
+"Unlock %@, protected" = "%@ 보호 해제, 현재 보호됨";
+"Unlock to delete these items" = "이 항목을 삭제하려면 잠금 해제";
+"Untitled album" = "제목 없는 앨범";
+"Unverified cleanup closed by you. Some media may have been deleted, but the result could not be proven. No deletion was repeated and no allowance was added or reset." = "미확인 정리를 직접 종료했습니다. 일부 미디어가 삭제되었을 수 있지만 결과를 입증하지 못했습니다. 삭제를 반복하지 않았으며 한도를 추가하거나 초기화하지 않았습니다.";
+"Up to 1080p" = "최대 1080p";
+"Up to 720p" = "최대 720p";
+"Updated review progress couldn’t be saved. Deletion is disabled." = "업데이트된 검토 진행 상황을 저장하지 못했습니다. 삭제가 비활성화됩니다.";
+"Validating" = "검증 중";
+"Verified" = "확인됨";
+"Verifying…" = "확인 중…";
+"Video" = "동영상";
+"Video compression" = "동영상 압축";
+"Video preview unavailable · inspect before deciding" = "동영상 미리보기 불가 · 확인 후 결정";
+"Visual feature match" = "시각적 특징 일치";
+"Waiting for Photos…" = "사진 앱 응답 대기 중…";
+"Worth reviewing" = "검토할 만한 항목";
+"You edited this photo" = "직접 편집한 사진";
+"You favorited this photo" = "즐겨찾기에 추가한 사진";
+"Your 10 free successful video compressions have been used. Lifetime unlocks unlimited compression." = "무료 동영상 압축 성공 20회를 모두 사용했습니다. 영구 잠금 해제 시 무제한 압축이 가능합니다.";
+"Your library changed" = "보관함이 변경되었습니다";
+"Your library changed. Review again before deleting." = "보관함이 변경되었습니다. 삭제하기 전에 다시 검토하세요.";
+"Your original is still kept. Device space has not necessarily increased." = "원본이 여전히 보관되어 있습니다. 기기의 여유 공간이 늘었다는 의미는 아닙니다.";
+"Your photo library changed, and none of the saved review items are still available." = "사진 보관함이 변경되어 저장된 검토 항목을 모두 사용할 수 없게 되었습니다.";
+"Your photo library changed. The saved review was updated to include only items that are still available." = "사진 보관함이 변경되었습니다. 사용 가능한 항목만 포함하도록 저장된 검토를 업데이트했습니다.";
+"Your preferred keeper. Deletion choices are unchanged." = "보관을 우선 지정한 사진입니다. 삭제 선택은 변경되지 않습니다.";
+"Your result is shown, but Activity could not be saved. Further operations are paused until history is repaired." = "결과는 표시되지만 활동을 저장하지 못했습니다. 기록이 복구될 때까지 추가 작업이 일시 정지됩니다.";
+"cancelled" = "취소됨";
+"failed" = "실패";
+"partial" = "일부 완료";
+"pendingVerification" = "확인 대기 중";
+"protected" = "보호됨";
+"selected" = "선택됨";
+"success" = "성공";
+"suggested keeper" = "추천 보관 사진";
+"unknown date" = "날짜 알 수 없음";
+
+"Estimated candidates" = "정리 후보(예상)";
+
+"Scan details" = "스캔 상세";
+
+"Content checks are partial." = "콘텐츠 검사는 일부만 진행됩니다.";
+"Find similar photos, screenshots, and large videos. You decide what to keep or delete." = "비슷한 사진, 스크린샷, 용량이 큰 동영상을 찾습니다. 무엇을 남기고 삭제할지는 직접 결정하세요.";
+"Free to start" = "무료로 시작";
+"Choose what Stillmint can review" = "Stillmint가 확인할 항목 선택";
+"Showing results from your last scan." = "지난 스캔 결과를 표시하고 있습니다.";
+"Items to review" = "검토할 항목";
+"Review recommended items" = "추천 항목 검토";
+"No items are available to review in this scan." = "이번 스캔에서 검토할 수 있는 항목이 없습니다.";
+"Refresh suggestions" = "정리 제안 새로고침";
+"Your photo library changed. Start a fresh review; no deletion choices were carried over." = "사진 보관함이 변경되었습니다. 삭제 선택은 이전되지 않았으니 새로 검토해 주세요.";
+"Start organizing" = "정리 시작";
+"Your iPhone will ask which photos and videos to share. You can choose just a few." = "iPhone에서 어떤 사진과 동영상을 허용할지 묻습니다. 일부만 선택해도 됩니다.";
+"These are suggestions from your photo library." = "사진 보관함을 바탕으로 정리할 항목을 제안합니다.";
+"Exact duplicate photos" = "완전히 중복된 사진";
+"Exact duplicate videos" = "완전히 중복된 동영상";
+"Similar videos" = "비슷한 동영상";
+"Sampled frames look similar. Audio, edits, or other moments can differ. Preview before deciding." = "샘플 프레임이 비슷합니다. 소리, 편집 내용 또는 다른 장면은 다를 수 있습니다. 미리 본 뒤 결정하세요.";
+"Items in each group have matching file content. Review the suggested copy before choosing what to delete." = "그룹 안의 파일 내용이 일치합니다. 삭제할 항목을 고르기 전에 추천 사본을 확인하세요.";
+"Reference item" = "비교 기준 항목";
+"Group %@ of %@ · %@" = "그룹 %@ / %@ · %@";
+"Select other items in this group" = "이 그룹의 나머지 항목 선택";
+"This only selects items. Nothing is deleted until you review and confirm." = "항목을 선택하기만 합니다. 검토하고 확인하기 전에는 삭제하지 않습니다.";
+"This item is already protected." = "이미 보호된 항목입니다.";
+"Video grouping checks a limited set of videos available on this iPhone. Results may not include every match." = "동영상 그룹은 이 iPhone에서 이용 가능한 일부 동영상을 검사합니다. 모든 일치 항목이 표시되지는 않을 수 있습니다.";
+"Your preferred keeper." = "우선 보관하도록 선택한 항목입니다.";
+"Prefer to keep this video" = "이 동영상 우선 보관";
+"Deep scan" = "심층 스캔";
+"Check more items available on this iPhone. No iCloud downloads. Keep Stillmint open while it runs." = "이 iPhone에서 이용 가능한 항목을 더 검사합니다. iCloud에서 다운로드하지 않습니다. 실행 중에는 Stillmint를 열어 두세요.";
+"Checked" = "검사 완료";
+"Pending" = "검사 대기";
+"Unreadable on this iPhone" = "이 iPhone에서 읽을 수 없음";
+"Outside technical limits" = "기술적 한도 초과";
+"Prepare deep scan" = "심층 스캔 준비";
+"Start deep scan" = "심층 스캔 시작";
+"Pause deep scan" = "심층 스캔 일시 정지";
+"Resume deep scan" = "심층 스캔 재개";
+"Cancel deep scan" = "심층 스캔 취소";
+"Ready to start" = "시작 준비 완료";
+"Deep scan is running" = "심층 스캔 중";
+"Deep scan paused" = "심층 스캔 일시 정지됨";
+"Check your access and start again" = "접근 권한을 확인하고 다시 시작하세요";
+"Deep scan ended. Some items may not have been checked." = "심층 스캔이 끝났습니다. 일부 항목은 검사되지 않았을 수 있습니다.";
+"Select eligible items in this batch" = "현재 묶음에서 정리 가능한 항목 선택";
+"Select other items · keep one per group" = "나머지 항목 선택 · 그룹당 하나 보관";
+"Counts are checks, not unique items." = "항목 수가 아니라 검사 횟수입니다.";
+"No eligible deep scan checks were needed." = "필요한 심층 검사 항목이 없었습니다.";
+"Planned deep scan checks are complete." = "예정된 심층 검사가 완료되었습니다.";
+
+/* Scan refresh and completion feedback */
+"Scan again" = "다시 스캔";
+"Showing previous results while checking for updates…" = "업데이트를 확인하는 동안 이전 결과를 표시합니다…";
+"Results may be out of date. Scan again to check." = "결과가 오래되었을 수 있습니다. 다시 스캔하여 확인하세요.";
+"Last checked: %@" = "최근 확인: %@";
+"Run deep scan again" = "정밀 스캔 다시 실행";
+
+/* Candidate choices and explicit deletion scope */
+"1 keeper" = "보관할 항목 1개";
+"Mark for deletion" = "삭제 대상으로 표시";
+"Pending deletion" = "삭제 대기";
+"Kept for now" = "일단 보관";
+"Delete this item" = "이 항목 삭제";
+"Opens confirmation for this item. Other pending choices are kept." = "이 항목의 확인 화면을 엽니다. 다른 삭제 대기 선택은 유지됩니다.";
+"Only this item. Other pending choices are kept." = "이 항목만 대상입니다. 다른 삭제 대기 선택은 유지됩니다.";
+"Only these items. Other pending choices are kept." = "이 항목들만 대상입니다. 다른 삭제 대기 선택은 유지됩니다.";
+"All pending choices across categories." = "모든 분류에서 선택한 삭제 대기 항목입니다.";
+"Canceling here keeps your pending choices. Nothing is deleted." = "돌아가도 삭제 대기 선택은 유지되며 아무것도 삭제되지 않습니다.";
+"Resume your saved choices before starting another review." = "다른 검토를 시작하기 전에 저장한 선택을 이어서 확인하세요.";
+
+"The 720p profile cannot preserve this HDR video. Choose Balanced or Higher quality. Your original is unchanged." = "선택한 설정으로는 이 동영상의 HDR을 유지할 수 없습니다. ‘고화질’을 선택하거나 취소하세요. 원본은 변경되지 않습니다.";
+
+"This video cannot be exported with the selected profile. Try another profile. Your original is unchanged." = "선택한 설정으로 이 비디오를 내보낼 수 없습니다. 다른 설정을 시도하세요. 원본은 변경되지 않습니다.";
+
+"HDR color preservation could not be verified. No copy was saved and your original is unchanged." = "HDR 색상 유지 여부를 확인할 수 없습니다. 사본을 저장하지 않았으며 원본은 변경되지 않습니다.";
+
+"This video's track layout is not supported for safe compression. Your original is unchanged." = "이 동영상의 형식, 색상 범위, 시간 정보 또는 해상도가 지원되는 압축 범위를 벗어납니다. 사본은 저장되지 않았으며 무료 압축 횟수도 차감되지 않았습니다. 기기에 있는 일반적인 동영상으로 시도하거나 취소하세요. 원본은 변경되지 않습니다.";
+
+"Deep scan compares photos across capture times. Similar videos must have nearly the same length and framing; clips over 10 minutes, trimmed or cropped clips are outside this check." = "정밀 스캔은 촬영 시간이 다른 사진도 비교합니다. 유사한 비디오는 길이와 구도가 거의 같아야 합니다. 10분이 넘거나 길이 또는 화면을 잘라낸 비디오는 제외됩니다.";
+
+"Comparing photos and videos" = "사진 및 비디오 비교 중";
+
+"Quick checks use nearby capture times. Run a deep scan to compare more photos." = "빠른 검사는 촬영 시간이 가까운 사진을 비교합니다. 더 많은 사진을 비교하려면 정밀 스캔을 실행하세요.";
+
+"Screenshots are organized separately." = "스크린샷은 별도 분류로 정리됩니다.";
+
+"The copy must save at least 5% and 1 MB (1,000,000 bytes). No copy was saved and no free compression was used. Try another profile or cancel. Your original is unchanged." = "사본을 저장하려면 5퍼센트 이상이면서 1 MB(1,000,000바이트) 이상 줄어야 합니다. 사본을 저장하지 않았으며 무료 압축 횟수도 사용하지 않았습니다. 다른 품질 설정을 시도하거나 취소하세요. 원본은 변경되지 않았습니다.";
+
+"The original or output file size could not be measured. No copy was saved and no free compression was used. Download the original in Photos and retry, or cancel." = "원본 또는 출력 파일의 크기를 측정할 수 없습니다. 사본을 저장하지 않았으며 무료 압축 횟수도 사용하지 않았습니다. 사진 앱에서 원본을 다운로드한 후 다시 시도하거나 취소하세요.";
+
+"Deep Scan needs a new check because its saved algorithm or coverage cannot be verified. Check your Photos scope, then tap Start or Resume." = "저장된 알고리즘이나 검사 범위를 확인할 수 없어 정밀 검사를 다시 해야 합니다. 사진 접근 범위를 확인한 다음 시작 또는 재개를 탭하세요.";
+
+"Copies are saved only when they save at least 5% and 1 MB (1,000,000 bytes). Small videos may not reach this minimum. Free previews do not use an allowance." = "5퍼센트 이상이면서 1 MB(1,000,000바이트) 이상 줄어드는 경우에만 사본을 저장합니다. 작은 동영상은 이 기준에 도달하지 못할 수 있습니다. 무료 미리보기는 횟수를 사용하지 않습니다.";
+
+"Local visual diagnostics" = "기기 내 시각 진단";
+
+"Record visual comparison counts on this iPhone" = "이 iPhone에 시각 비교 집계 기록";
+
+"Off by default. Records algorithm versions, candidate and comparison counts, failures and distance ranges in local logs. No photos, locations or full photo identifiers are recorded or uploaded." = "기본값은 꺼짐입니다. 알고리즘 버전, 후보 수, 비교 수, 실패 수와 거리 구간을 기기 내 로그에 기록합니다. 사진, 위치 또는 전체 사진 식별자는 기록하거나 업로드하지 않습니다.";
+
+"Recognized members include the keeper. Candidates exclude the keeper. Pending deletion counts only items you selected." = "인식된 항목에는 보관 항목이 포함됩니다. 후보에서는 보관 항목을 제외합니다. 삭제 대기 수는 직접 선택한 항목만 집계합니다.";
+
+"Original: %@ · Output: %@ · File size savings: %@" = "원본: %@ · 출력: %@ · 파일 크기 절감률: %@";
+
+"Size unavailable" = "크기를 확인할 수 없음";
+
+"%@ bytes" = "%@바이트";
+
+"Source dimensions and frame rate · stronger compression" = "원본 해상도와 프레임률 · 강한 압축";
+
+"Source dimensions and frame rate · balanced compression" = "원본 해상도와 프레임률 · 균형 잡힌 압축";
+
+"Source dimensions and frame rate · gentler compression" = "원본 해상도와 프레임률 · 약한 압축";
+
+"This video cannot use a lower bitrate within the supported quality range. It may already be efficiently encoded. No copy was saved and no free compression was used. Try Higher quality or cancel." = "지원되는 화질 범위에서는 이 동영상의 비트레이트를 더 낮출 수 없습니다. 이미 효율적으로 인코딩되었을 수 있습니다. 사본은 저장되지 않았으며 무료 압축 횟수도 차감되지 않았습니다. ‘고화질’을 선택하거나 취소하세요.";
+
+"The copy did not pass the picture-quality check. No copy was saved and no free compression was used. Try Higher quality or cancel." = "사본이 화질 검사를 통과하지 못했습니다. 사본은 저장되지 않았으며 무료 압축 횟수도 차감되지 않았습니다. ‘고화질’을 선택하거나 취소하세요.";
+
+"Picture quality or frame timing could not be verified. No copy was saved and no free compression was used. Retry with the local original or cancel." = "화질 또는 프레임 시간 정보를 확인할 수 없습니다. 사본은 저장되지 않았으며 무료 압축 횟수도 차감되지 않았습니다. 기기에 있는 원본으로 다시 시도하거나 취소하세요.";
+
+"The export stopped because it made no progress or exceeded its time limit. No copy was saved and no free compression was used. Try again or cancel." = "진행이 멈추거나 제한 시간을 초과하여 내보내기를 중단했습니다. 사본은 저장되지 않았으며 무료 압축 횟수도 차감되지 않았습니다. 다시 시도하거나 취소하세요.";
+
+"All profiles keep the source dimensions and frame rate. Actual file size savings vary." = "모든 설정은 원본 해상도와 프레임률을 유지합니다. 실제로 줄어드는 파일 크기는 동영상마다 다릅니다.";
+
+"HDR copies preserve verified 10-bit HLG/PQ base HDR. Dolby Vision dynamic metadata is not guaranteed." = "HDR 사본은 검증된 10비트 HLG/PQ 기본 HDR을 유지합니다. Dolby Vision 동적 메타데이터의 보존은 보장하지 않습니다.";
+
+"Picture quality is checked at sampled moments. This cannot guarantee identical appearance throughout the video. Compare the free preview before saving." = "화질은 일부 시점을 추출하여 검사합니다. 동영상 전체의 모습이 완전히 동일하다고 보장할 수 없습니다. 저장하기 전에 무료 미리보기로 비교하세요.";
+
+// Plain-language deep-scan results.
+"Photos that cannot be checked for identical original files: %d" = "원본 파일이 완전히 같은지 확인할 수 없는 사진: %d장";
+"We cannot currently confirm whether these photos have identical original files." = "현재 이 사진들의 원본 파일이 완전히 같은지 확인할 수 없습니다.";
+"These photos can still be checked for similar pictures. The check has ended. Your original photos are unchanged." = "이 사진들도 화면이 비슷한지 확인할 수 있습니다. 검사가 끝났으며 원본 사진은 변경되지 않았습니다.";
+"These photos can still be checked for similar pictures. Your original photos are unchanged." = "이 사진들도 화면이 비슷한지 확인할 수 있습니다. 원본 사진은 변경되지 않았습니다.";
+"Could not read" = "읽을 수 없음";
+"Could not read these items. Check whether they open in Photos, then try again." = "이 항목들을 읽을 수 없습니다. 사진 앱에서 열리는지 확인한 후 다시 시도하세요.";
+"Checks that could not finish" = "완료하지 못한 검사 횟수";
+"Some checks did not finish. The saved results do not include a reason. You can try again." = "일부 검사가 완료되지 않았습니다. 저장된 결과에 이유가 기록되어 있지 않습니다. 다시 시도할 수 있습니다.";
+"Some photos or videos could not be checked fully. You can try again." = "일부 사진이나 비디오를 끝까지 검사하지 못했습니다. 다시 시도할 수 있습니다.";
+"Your iPhone is warm. Paused; continue after it cools." = "iPhone이 뜨거워 일시 정지했습니다. 식은 후 계속할 수 있습니다.";
+"Paused. You can continue." = "일시 정지했습니다. 계속할 수 있습니다.";
+"Check the photos available to Stillmint, then start again." = "Stillmint에서 볼 수 있는 사진을 확인한 후 다시 시작하세요.";
+"Check ended. Some checks could not finish." = "검사가 끝났습니다. 일부 검사는 완료하지 못했습니다.";
+"Similar-photo checks are complete." = "비슷한 사진 검사가 완료되었습니다.";
+"Check totals may count the same photo or video more than once." = "같은 사진이나 비디오가 여러 검사에 중복 집계될 수 있습니다.";
+"Similar-photo checks are complete. Your original photos are unchanged." = "화면이 비슷한지 확인을 마쳤으며 원본 사진은 변경되지 않았습니다.";
+
+"The additional information in this video could not be preserved. No copy was saved and no free compression was used." = "이 동영상의 추가 정보를 온전히 보존할 수 없습니다. 원본은 변경되지 않았으며 사본이 저장되거나 무료 압축 횟수가 차감되지 않았습니다.";
+
+// Original video review feedback
+"This original video is currently kept and will not be added to pending deletion." = "이 원본 동영상은 보관 대상으로 설정되어 삭제 대기에 추가되지 않습니다.";
+"The compressed copy is verified. Both videos will be kept. Compare the similar videos before deciding which one to keep." = "압축 사본이 확인되었습니다. 두 동영상 모두 보관됩니다. 유사한 동영상을 비교한 후 보관할 동영상을 결정하세요.";
+"Checking the original video and saved copy…" = "원본 동영상과 저장된 사본을 확인하는 중…";
+"View similar videos" = "유사한 동영상 보기";
+"This page is for viewing only. It does not delete videos or change keeper choices." = "이 페이지는 확인 전용입니다. 동영상을 삭제하거나 보관 선택을 변경하지 않습니다.";
+"Original review is unavailable while the library is updating. Try again when it finishes." = "보관함 업데이트 중에는 원본을 검토할 수 없습니다. 완료되면 다시 시도하세요.";
+"The original could not be prepared for review. Your choices are unchanged. Review the library and try again." = "원본 검토를 준비하지 못했습니다. 선택은 변경되지 않았습니다. 보관함을 확인한 후 다시 시도하세요.";
+"Original check cancelled. Your choices are unchanged." = "원본 확인이 취소되었습니다. 기존 선택은 변경되지 않았습니다.";
+
+"%lld items without a date are not included." = "날짜 없는 항목 %lld개는 포함되지 않습니다.";
+
+"%lld items · %lld original resources" = "항목 %lld개 · 원본 리소스 %lld개";
+
+"%lld of %lld resources · %@ read" = "리소스 %lld/%lld개 · %@ 읽음";
+
+"%lld of %lld selected" = "%lld/%lld개 선택됨";
+
+"A copy could not be prepared. Check storage and retry. Your local ZIP is still available." = "사본을 준비하지 못했습니다. 저장 공간을 확인하고 다시 시도하세요. 로컬 ZIP은 그대로 있습니다.";
+
+"All matching items start selected. Unselect anything you do not want in the ZIP." = "일치하는 모든 항목이 기본 선택됩니다. ZIP에서 제외할 항목을 선택 해제하세요.";
+
+"Archive by date" = "ZIP 보관";
+
+"Archive history could not be read. Completed ZIP files remain in Files." = "보관 기록을 읽을 수 없습니다. 완료된 ZIP은 파일 앱에 남아 있습니다.";
+
+"Archive original photos and videos by date. Your originals stay unchanged." = "원본 사진과 비디오를 날짜별로 보관합니다. 원본은 변경되지 않습니다.";
+
+"Archive ready" = "보관 파일 준비됨";
+
+"Background time expired. No ZIP was created. Keep Stillmint open and retry." = "백그라운드 시간이 만료되어 ZIP을 만들지 않았습니다. Stillmint를 열어 둔 채 다시 시도하세요.";
+
+"Both the start and end day are included." = "시작일과 종료일 당일을 모두 포함합니다.";
+
+"Cancel" = "취소";
+
+"Cancelled. Your original photos and videos are unchanged." = "취소했습니다. 원본 사진과 비디오는 변경되지 않았습니다.";
+
+"Choose an end date on or after the start date." = "종료일은 시작일과 같거나 이후여야 합니다.";
+
+"Copy saved: %@" = "사본 저장됨: %@";
+
+"Create original ZIP" = "원본 ZIP 만들기";
+
+"Created archives" = "생성된 보관 파일";
+
+"Date range updated. All items in this range are selected again." = "날짜 범위를 변경하여 해당 범위의 모든 항목을 다시 선택했습니다.";
+
+"Dates changed. Query this range before creating a ZIP." = "날짜가 변경되었습니다. ZIP을 만들기 전에 이 범위를 조회하세요.";
+
+"End date" = "종료일";
+
+"Estimated: %@" = "예상: %@";
+
+"Files → On My iPhone → Stillmint → Archives" = "파일 → 나의 iPhone → Stillmint → Archives";
+
+"Item %lld: the complete original is unavailable on this iPhone. No ZIP was created. Unselect this item, or download its original in Photos and retry." = "항목 %lld: 이 iPhone에서 전체 원본을 가져올 수 없어 ZIP을 만들지 않았습니다. 이 항목을 해제하거나 사진 앱에서 원본을 다운로드한 뒤 다시 시도하세요.";
+
+"Live Photo" = "Live Photo";
+
+"Manage Access" = "접근 권한 관리";
+
+"No accessible photos or videos match this date range." = "이 날짜 범위에 접근 가능한 사진이나 비디오가 없습니다.";
+
+"Not enough storage. No ZIP was created. Your originals are unchanged. Free some space and retry." = "저장 공간이 부족하여 ZIP을 만들지 않았습니다. 원본은 변경되지 않았습니다. 공간을 확보한 뒤 다시 시도하세요.";
+
+"Not selected" = "선택 안 됨";
+
+"Only items Stillmint is allowed to access are included." = "Stillmint의 접근이 허용된 항목만 포함됩니다.";
+
+"Original information, including location, is preserved. ZIP files may be slightly larger than the original files." = "위치를 포함한 원본 정보가 유지됩니다. ZIP 크기는 원본 파일 합계보다 약간 클 수 있습니다.";
+
+"Photo access changed or is unavailable. Manage access, then query this range again." = "사진 접근 권한이 변경되었거나 사용할 수 없습니다. 권한을 관리한 후 이 범위를 다시 조회하세요.";
+
+"Preparing archive" = "보관 준비 중";
+
+"Query this date range" = "이 날짜 범위 조회";
+
+"Querying date range" = "날짜 범위 조회 중";
+
+"Reading original resources" = "원본 리소스 읽는 중";
+
+"Review selected items" = "항목 확인 및 선택";
+
+"Save a copy cancelled. Your local ZIP is still in Files → On My iPhone → Stillmint → Archives." = "사본 저장을 취소했습니다. 로컬 ZIP은 파일 → 나의 iPhone → Stillmint → Archives에 그대로 있습니다.";
+
+"Save a copy to Files" = "파일에 사본 저장";
+
+"Saved on this iPhone" = "이 iPhone에 저장됨";
+
+"Select all" = "모두 선택";
+
+"Select at least one item to create a ZIP." = "ZIP을 만들려면 항목을 하나 이상 선택하세요.";
+
+"Share ZIP" = "ZIP 공유";
+
+"Start date" = "시작일";
+
+"The archive could not be completed and verified. Your originals are unchanged. Check storage and retry." = "보관 및 검증을 완료하지 못했습니다. 원본은 변경되지 않았습니다. 저장 공간을 확인한 뒤 다시 시도하세요.";
+
+"The photo library changed. Query this range again before creating a ZIP." = "사진 보관함이 변경되었습니다. ZIP을 만들기 전에 이 범위를 다시 조회하세요.";
+
+"This ZIP is no longer available here. It may have been moved or deleted in Files. Generate it again if needed." = "이 위치에서 ZIP을 찾을 수 없습니다. 파일 앱에서 이동하거나 삭제했을 수 있습니다. 필요하면 다시 생성하세요.";
+
+"Unselect all" = "모두 선택 해제";
+
+"Verifying archive" = "보관 파일 검증 중";
+
+"View ZIP contents" = "ZIP 내용 보기";
+
+"Writing ZIP" = "ZIP 쓰는 중";
+
+"Your original photos and videos are unchanged." = "원본 사진과 비디오는 변경되지 않았습니다.";
+
+"ZIP contents" = "ZIP 내용";
+
+"ZIP created" = "ZIP 생성됨";
+
+"Synthetic test archive in the app sandbox" = "앱 샌드박스의 합성 테스트 보관 파일";
+
+"Item %lld" = "항목 %lld";
+
+"Open-source licenses" = "오픈 소스 라이선스";
+
+"Licenses could not be loaded." = "라이선스를 불러올 수 없습니다.";
+
+"Original unavailable. Unselect this item or download it in Photos and retry." = "원본을 사용할 수 없습니다. 이 항목을 해제하거나 사진 앱에서 다운로드한 뒤 다시 시도하세요.";
+
+"Grid view" = "패널 보기";
+
+"List view" = "목록 보기";
+
+"End date moved to match the start date." = "종료일을 시작일과 같은 날로 변경했습니다.";
+
+"%lld free ZIP archives remaining" = "무료 ZIP 보관 %lld회 남음";
+
+"Free ZIP archives remaining" = "무료 ZIP 보관 남은 횟수";
+
+"Your 5 free ZIP archives have been used. Lifetime unlocks unlimited archives." = "무료 ZIP 보관 5회를 모두 사용했습니다. 영구 잠금 해제 시 무제한으로 만들 수 있습니다.";
+
+"Free archive allowance could not be verified. No new ZIP was started. Reopen this page to retry." = "무료 보관 횟수를 확인할 수 없어 새 ZIP을 만들지 않았습니다. 이 페이지를 다시 열어 재시도하세요.";
+
+"Your ZIP was saved. Its free allowance record could not be verified. Open this page again to retry before creating another ZIP." = "ZIP은 저장되었지만 무료 사용 기록을 확인할 수 없습니다. 다음 ZIP을 만들기 전에 이 페이지를 다시 열어 확인하세요.";
+
+"Your 20 free successful video compressions have been used. Lifetime unlocks unlimited compression." = "무료 동영상 압축 성공 20회를 모두 사용했습니다. 영구 잠금 해제 시 무제한 압축이 가능합니다.";
+
+"Free includes 100 confirmed item deletions, 20 successful video compressions and 5 ZIP archives. Safety, protection, previews and recovery stay free." = "무료로 미디어 100개 삭제, 동영상 압축 성공 20회, ZIP 보관 5회를 제공합니다. 안전, 보호, 미리보기 및 복구는 계속 무료입니다.";
+
+"Scan and preview for free. Delete 100 items, successfully compress 20 videos and create 5 ZIP archives free, with no size or duration limits." = "무료로 스캔하고 미리 보세요. 미디어 100개 삭제, 동영상 압축 성공 20회, ZIP 보관 5회를 크기나 길이 제한 없이 무료로 이용할 수 있습니다.";
+
+"Create smaller copies while keeping originals. 20 successful compressions are free; previews never use allowance." = "원본을 유지하면서 더 작은 사본을 만듭니다. 압축 성공 20회는 무료이며 미리보기는 횟수를 사용하지 않습니다.";
+
+"Official Website" = "공식 웹사이트";

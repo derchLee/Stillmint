@@ -1,0 +1,2 @@
+"NSPhotoLibraryUsageDescription" = "Stillmint 会分析你选择的照片，帮助你决定要删除哪些内容。";
+"NSPhotoLibraryAddUsageDescription" = "Stillmint 将压缩后的视频副本保存到“照片”，保留原件，并且只会在你确认后请求删除所选项目。";

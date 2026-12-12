@@ -1,0 +1,684 @@
+"Select these items" = "Select these items";
+"Select these copies" = "Select these copies";
+"Unmarked items are kept for now. Marked items stay selected." = "Unmarked items are kept for now. Marked items stay selected.";
+"Only this group. Kept and protected items are not marked." = "Only this group. Kept and protected items are not marked.";
+"Organize photos and videos" = "Organize photos and videos";
+"Find duplicates and make smaller videos. You choose what to remove." = "Find duplicates and make smaller videos. You choose what to remove.";
+"Organize photos" = "Organize photos";
+"Duplicates, similar photos, screenshots" = "Duplicates, similar photos, screenshots";
+"Organize videos" = "Organize videos";
+"Duplicates, similar videos, recordings, large videos" = "Duplicates, similar videos, recordings, large videos";
+"Compress videos" = "Compress videos";
+"Save a smaller copy. Keep the original." = "Save a smaller copy. Keep the original.";
+"Organize" = "Organize";
+"History" = "History";
+"Free remaining" = "Free remaining";
+"Free deletions remaining" = "Free deletions remaining";
+"Free video compressions remaining" = "Free video compressions remaining";
+"Lifetime totals. No automatic charges." = "Lifetime totals. No automatic charges.";
+"View permanent unlock" = "View permanent unlock";
+"Unlimited access" = "Unlimited access";
+"Some items still need checking." = "Some items still need checking.";
+"No matches in this scan. Your library may still contain other items." = "No matches in this scan. Your library may still contain other items.";
+"No matching items in this scan" = "No matching items in this scan";
+"Change organizing category?" = "Change organizing category?";
+"Your current choices will be cleared, but nothing will be deleted." = "Your current choices will be cleared, but nothing will be deleted.";
+"Keep current choices" = "Keep current choices";
+"Clear choices and continue" = "Clear choices and continue";
+"Read-only QA: synthetic media only." = "Read-only QA: synthetic media only.";
+"This test app does not read your personal photo library." = "This test app does not read your personal photo library.";
+"Finding items to organize…" = "Finding items to organize…";
+"View deep scan" = "View deep scan";
+"Current choices" = "Current choices";
+"Choose a category to start." = "Choose a category to start.";
+"Exact copies have the same content. Similar items need your review." = "Exact copies have the same content. Similar items need your review.";
+"Mark the items you do not want to keep." = "Mark the items you do not want to keep.";
+"Only this batch. Kept and protected items are not marked." = "Only this batch. Kept and protected items are not marked.";
+"Keep" = "Keep";
+"Protected" = "Protected";
+"iPhone asks you to confirm before deleting." = "iPhone asks you to confirm before deleting.";
+"Back to change selection" = "Back to change selection";
+"Only confirmed ordinary deletions use your allowance. A compressed-copy exemption is checked again before deleting." = "Only confirmed ordinary deletions use your allowance. A compressed-copy exemption is checked again before deleting.";
+"Your original video is kept. One use is counted only after the full copy is saved and verified." = "Your original video is kept. One use is counted only after the full copy is saved and verified.";
+"Compression quality" = "Compression quality";
+"Preview for free" = "Preview for free";
+"You are already unlocked." = "You are already unlocked.";
+"Temporary access is active." = "Temporary access is active.";
+"Recovery guide" = "Recovery guide";
+" (estimated)" = " (estimated)";
+" (measured)" = " (measured)";
+"%@ %@" = "%@ %@";
+"%@ confirmed · %@ unchanged" = "%@ confirmed · %@ unchanged";
+"%@ deleted · %@ unchanged · estimated removed media %@" = "%@ deleted · %@ unchanged · estimated removed media %@";
+"%@ remaining in this batch · %@ completed" = "%@ remaining in this batch · %@ completed";
+"%@ sec · estimated %@" = "%@ sec · estimated %@";
+"%@ × %@ · estimated %@" = "%@ × %@ · estimated %@";
+"%@, %@, estimated %@" = "%@, %@, estimated %@";
+", %@" = ", %@";
+"A Photos save may have completed, but its exact copy could not be recorded. No allowance was used. Check Photos; Stillmint will not save again or delete the original automatically." = "A Photos save may have completed, but its exact copy could not be recorded. No allowance was used. Check Photos; Stillmint will not save again or delete the original automatically.";
+"A previous Photos save still needs verification. Check its status before exporting another video. A copy may already exist in Photos." = "A previous Photos save still needs verification. Check its status before exporting another video. A copy may already exist in Photos.";
+"A previous cleanup needs verification. No media will be deleted again. Verification is always free." = "A previous cleanup needs verification. No media will be deleted again. Verification is always free.";
+"Activity" = "Activity";
+"Activity could not be cleared safely. Please try again." = "Activity could not be cleared safely. Please try again.";
+"Activity could not be read. Clear the unreadable history explicitly before new operations." = "Activity could not be read. Clear the unreadable history explicitly before new operations.";
+"Activity must be readable before starting a new operation." = "Activity must be readable before starting a new operation.";
+"Album" = "Album";
+"Albums and recent media" = "Albums and recent media";
+"All" = "All";
+"All statuses" = "All statuses";
+"Allowances are lifetime totals. Supported formats, available storage and protection rules still apply." = "Allowances are lifetime totals. Supported formats, available storage and protection rules still apply.";
+"Analyzed on your iPhone" = "Analyzed on your iPhone";
+"Another compression is in progress." = "Another compression is in progress.";
+"Balanced" = "Balanced";
+"Batch %@ of %@" = "Batch %@ of %@";
+"Batch size" = "Batch size";
+"Buy Lifetime Unlock · %@" = "Buy Lifetime Unlock · %@";
+"Cancel current export" = "Cancel current export";
+"Cancelled" = "Cancelled";
+"Capture date unknown" = "Capture date unknown";
+"Changed your mind?" = "Changed your mind?";
+"Checking accessible media on this iPhone…" = "Checking accessible media on this iPhone…";
+"Checking purchases…" = "Checking purchases…";
+"Choose Photo Access" = "Choose Photo Access";
+"Choose which photos Stillmint can review" = "Choose which photos Stillmint can review";
+"Choosing a keeper does not select any photo for deletion." = "Choosing a keeper does not select any photo for deletion.";
+"Cleanup" = "Cleanup";
+"Cleanup complete" = "Cleanup complete";
+"Cleanup verification" = "Cleanup verification";
+"Cleanup verification is pending. No deletion will be repeated. Retry for free. If the result cannot be proven, you may explicitly close it as unverified without changing your allowance." = "Cleanup verification is pending. No deletion will be repeated. Retry for free. If the result cannot be proven, you may explicitly close it as unverified without changing your allowance.";
+"Cleanup · %@" = "Cleanup · %@";
+"Clear activity history" = "Clear activity history";
+"Clear history" = "Clear history";
+"Clear local activity history?" = "Clear local activity history?";
+"Close" = "Close";
+"Close capture time" = "Close capture time";
+"Close unverified cleanup" = "Close unverified cleanup";
+"Compare" = "Compare";
+"Compare before deciding" = "Compare before deciding";
+"Compare photos" = "Compare photos";
+"Compare with reference" = "Compare with reference";
+"Complete Batch" = "Complete Batch";
+"Completed" = "Completed";
+"Completed compression results could not be restored to Activity. Your saved copies and originals are unchanged." = "Completed compression results could not be restored to Activity. Your saved copies and originals are unchanged.";
+"Compress and save new copy" = "Compress and save new copy";
+"Compress video" = "Compress video";
+"Compression" = "Compression";
+"Compression records could not be read safely." = "Compression records could not be read safely.";
+"Compression records could not be verified. No new export will start until they can be read safely." = "Compression records could not be verified. No new export will start until they can be read safely.";
+"Compression was cancelled. Your original is unchanged." = "Compression was cancelled. Your original is unchanged.";
+"Compression was interrupted. Your original is unchanged. Start a new export when ready." = "Compression was interrupted. Your original is unchanged. Start a new export when ready.";
+"Compression · %@" = "Compression · %@";
+"Confirmed" = "Confirmed";
+"Confirmed cleanup and compression results appear here. Your media stays in Photos." = "Confirmed cleanup and compression results appear here. Your media stays in Photos.";
+"Content checks are partial. Exact duplicate checking is limited to up to 500 new metadata-matched photos per scan; results are not a complete library analysis." = "Content checks are partial. Exact duplicate checking is limited to up to 500 new metadata-matched photos per scan; results are not a complete library analysis.";
+"Continue to Photo Access" = "Continue to Photo Access";
+"Create free short preview" = "Create free short preview";
+"Create smaller copies while keeping originals. 10 successful compressions are free; previews never use allowance." = "Create smaller copies while keeping originals. 20 successful compressions are free; previews never use allowance.";
+"Current keeper" = "Current keeper";
+"Delete summary" = "Delete summary";
+"Deleted items move to Recently Deleted in Photos, where Apple may keep them for up to 30 days unless you remove them sooner." = "Deleted items move to Recently Deleted in Photos, where Apple may keep them for up to 30 days unless you remove them sooner.";
+"Deletion canceled" = "Deletion canceled";
+"Deselect" = "Deselect";
+"Done" = "Done";
+"Estimated %@" = "Estimated %@";
+"Estimated candidate size: %@. Review before deciding what to remove." = "Estimated candidate size: %@. Review before deciding what to remove.";
+"Estimated potential savings · original may still be kept" = "Estimated potential savings · original may still be kept";
+"Estimated removed media" = "Estimated removed media";
+"Estimated source size" = "Estimated source size";
+"Exact duplicate content checks: %@ of %@ fingerprinted; %@ still unverified. Up to %@ new checks per scan. This is not a complete library analysis." = "Exact duplicate content checks: %@ of %@ fingerprinted; %@ still unverified. Up to %@ new checks per scan. This is not a complete library analysis.";
+"Exact duplicate group" = "Exact duplicate group";
+"Exact duplicates" = "Exact duplicates";
+"Exporting" = "Exporting";
+"Failed" = "Failed";
+"Finishing saved-copy verification. Your original is kept." = "Finishing saved-copy verification. Your original is kept.";
+"Fixture observations" = "Fixture observations";
+"Free allowance could not be saved. Further deletion is disabled." = "Free allowance could not be saved. Further deletion is disabled.";
+"Free allowance could not be verified" = "Free allowance could not be verified";
+"Free allowance could not be verified. Deletion is disabled." = "Free allowance could not be verified. Deletion is disabled.";
+"Free includes 100 confirmed deletions and 10 successful video compressions. Safety, protection, previews and recovery stay free." = "Free includes 100 confirmed item deletions, 20 successful video compressions and 5 ZIP archives. Safety, protection, previews and recovery stay free.";
+"Full Photo Access is needed to verify complete album membership." = "Full Photo Access is needed to verify complete album membership.";
+"Full Photo Access: results cover currently accessible media and are suggestions for review." = "Full Photo Access: results cover currently accessible media and are suggestions for review.";
+"Full Photos access confirms the saved copy is no longer present. No free compression was used. Your original is unchanged; you can start a new compression." = "Full Photos access confirms the saved copy is no longer present. No free compression was used. Your original is unchanged; you can start a new compression.";
+"Groups match close capture times, proportions and local visual features. Suggestions are not a quality guarantee. Compare before deciding; nothing is preselected." = "Groups match close capture times, proportions and local visual features. Suggestions are not a quality guarantee. Compare before deciding; nothing is preselected.";
+"Help" = "Help";
+"Higher quality" = "Higher quality";
+"Higher resolution" = "Higher resolution";
+"History is stored only on this iPhone. Clearing it does not reset allowances, protection or compression proofs." = "History is stored only on this iPhone. Clearing it does not reset allowances, protection or compression proofs.";
+"If an active album rule cannot be verified, cleanup is paused. Changing rules starts a new review with no delete selections." = "If an active album rule cannot be verified, cleanup is paused. Changing rules starts a new review with no delete selections.";
+"Interrupted" = "Interrupted";
+"Interrupted compression records could not be recovered safely." = "Interrupted compression records could not be recovered safely.";
+"Items may remain in Recently Deleted. This is not a measurement of device space freed." = "Items may remain in Recently Deleted. This is not a measurement of device space freed.";
+"Keep the moment. Make a smaller copy." = "Keep the moment. Make a smaller copy.";
+"Know the price before you scan" = "Know the price before you scan";
+"Large local video" = "Large local video";
+"Large videos" = "Large videos";
+"Last 30 days" = "Last 30 days";
+"Last 7 days" = "Last 7 days";
+"Last 90 days" = "Last 90 days";
+"Legal" = "Legal";
+"Legal links must be configured for release." = "Legal links must be configured for release.";
+"Lifetime Unlock" = "Lifetime Unlock";
+"Lifetime Unlock is unavailable. You can still scan and preview." = "Lifetime Unlock is unavailable. You can still scan and preview.";
+"Lifetime Unlock: %@ · One-time purchase" = "Lifetime Unlock: %@ · One-time purchase";
+"Lifetime · unlimited compression" = "Lifetime · unlimited compression";
+"Limited Access · Manage Access" = "Limited Access · Manage Access";
+"Limited Photo Access: only photos and videos you allowed are included. Other library items are not analyzed." = "Limited Photo Access: only photos and videos you allowed are included. Other library items are not analyzed.";
+"Loading App Store prices…" = "Loading App Store prices…";
+"Loading products…" = "Loading products…";
+"Make space without guessing." = "Make space without guessing.";
+"Manage Photo Access" = "Manage Photo Access";
+"Marks this item for the Photos deletion confirmation" = "Marks this item for the Photos deletion confirmation";
+"Measured file size difference · original may still be kept" = "Measured file size difference · original may still be kept";
+"Measured output size" = "Measured output size";
+"Measured source size" = "Measured source size";
+"Media unavailable" = "Media unavailable";
+"Media with an unknown capture date stays protected while this rule is on." = "Media with an unknown capture date stays protected while this rule is on.";
+"Metadata checked: %@ of %@" = "Metadata checked: %@ of %@";
+"Metadata checked: %@ of %@." = "Metadata checked: %@ of %@.";
+"No authorized videos" = "No authorized videos";
+"No manually protected items" = "No manually protected items";
+"No matching activity" = "No matching activity";
+"No matching photos or videos were found in the library you allowed." = "No matching photos or videos were found in the library you allowed.";
+"No reliable quality preference. Compare before deciding." = "No reliable quality preference. Compare before deciding.";
+"No space savings" = "No space savings";
+"No subscription or recurring charge." = "No subscription or recurring charge.";
+"Not Now" = "Not Now";
+"Nothing is selected automatically." = "Nothing is selected automatically.";
+"Nothing to review" = "Nothing to review";
+"Nothing was deleted" = "Nothing was deleted";
+"OK" = "OK";
+"Off" = "Off";
+"On-device scan" = "On-device scan";
+"One-time purchase. Unlimited cleanup and full video compression forever. No subscription or recurring charge." = "One-time purchase. Unlimited cleanup and full video compression forever. No subscription or recurring charge.";
+"Open %@ full preview" = "Open %@ full preview";
+"Open %@ full-size preview" = "Open %@ full-size preview";
+"Open Settings" = "Open Settings";
+"Open the Photos app, then go to Albums › Recently Deleted to review or recover items Apple still retains." = "Open the Photos app, then go to Albums › Recently Deleted to review or recover items Apple still retains.";
+"Opens a full-size preview" = "Opens a full-size preview";
+"Operation details" = "Operation details";
+"Operation type" = "Operation type";
+"Operation · %@" = "Operation · %@";
+"Original" = "Original";
+"Output quality" = "Output quality";
+"Partial" = "Partial";
+"Pause Scan" = "Pause Scan";
+"Pause this album rule" = "Pause this album rule";
+"Payment is charged once to your Apple Account after confirmation." = "Payment is charged once to your Apple Account after confirmation.";
+"Pending verification" = "Pending verification";
+"Photo" = "Photo";
+"Photo A" = "Photo A";
+"Photo B" = "Photo B";
+"Photo access" = "Photo access";
+"Photo access changed. Start a new review with the current scope." = "Photo access changed. Start a new review with the current scope.";
+"Photo access has not been granted. Nothing outside your permission will be analyzed." = "Photo access has not been granted. Nothing outside your permission will be analyzed.";
+"Photo access is off, so saved review progress was cleared." = "Photo access is off, so saved review progress was cleared.";
+"Photo access is off." = "Photo access is off.";
+"Photo access is off. Grant access before reviewing current results." = "Photo access is off. Grant access before reviewing current results.";
+"Photo analysis happens on this iPhone. Stillmint does not upload your photos or videos." = "Photo analysis happens on this iPhone. Stillmint does not upload your photos or videos.";
+"Photo analysis stays on this iPhone. Limited Access works; Full Access lets you review more of your library." = "Photo analysis stays on this iPhone. Limited Access works; Full Access lets you review more of your library.";
+"Photos" = "Photos";
+"Potential file size difference: %@%@" = "Potential file size difference: %@%@";
+"Prefer %@ as keeper" = "Prefer %@ as keeper";
+"Prefer %@ as keeper without selecting deletion" = "Prefer %@ as keeper without selecting deletion";
+"Preparing preview" = "Preparing preview";
+"Preparing video" = "Preparing video";
+"Preview" = "Preview";
+"Preview %@" = "Preview %@";
+"Privacy Policy" = "Privacy Policy";
+"Protect recent media" = "Protect recent media";
+"Protected Items" = "Protected Items";
+"Protected album unavailable" = "Protected album unavailable";
+"Protected albums" = "Protected albums";
+"Protected item" = "Protected item";
+"Protected items couldn’t be loaded. Deletion is disabled to keep them safe." = "Protected items couldn’t be loaded. Deletion is disabled to keep them safe.";
+"Protected items couldn’t be reconciled. Deletion is disabled to keep them safe." = "Protected items couldn’t be reconciled. Deletion is disabled to keep them safe.";
+"Protected · Unlock" = "Protected · Unlock";
+"Protection changed. Start a fresh review; no deletion choices were carried over." = "Protection changed. Start a fresh review; no deletion choices were carried over.";
+"Protection couldn’t be removed." = "Protection couldn’t be removed.";
+"Protection couldn’t be saved. This item was not skipped." = "Protection couldn’t be saved. This item was not skipped.";
+"Protection or access changed. Review the original again." = "Protection or access changed. Review the original again.";
+"Protection rules" = "Protection rules";
+"Protection rules cannot be fully checked. Manage rules in Settings before cleanup." = "Protection rules cannot be fully checked. Manage rules in Settings before cleanup.";
+"Protection rules changed. Start a new review to use the updated rules." = "Protection rules changed. Start a new review to use the updated rules.";
+"Protection rules could not be loaded. Cleanup is paused to keep your media safe." = "Protection rules could not be loaded. Cleanup is paused to keep your media safe.";
+"Protection rules could not be saved. Cleanup is paused." = "Protection rules could not be saved. Cleanup is paused.";
+"Protection rules could not be verified. Start a new review after resolving them." = "Protection rules could not be verified. Start a new review after resolving them.";
+"Protection rules must be verified before starting a new batch." = "Protection rules must be verified before starting a new batch.";
+"Purchase canceled." = "Purchase canceled.";
+"Purchase canceled. Your selections are still here." = "Purchase canceled. Your selections are still here.";
+"Purchase could not be verified." = "Purchase could not be verified.";
+"Purchase did not complete." = "Purchase did not complete.";
+"Purchase did not complete. Your selections are still here." = "Purchase did not complete. Your selections are still here.";
+"Purchase is pending approval." = "Purchase is pending approval.";
+"Purchases" = "Purchases";
+"Purchases are unavailable. You can still scan and preview." = "Purchases are unavailable. You can still scan and preview.";
+"Purchases are up to date." = "Purchases are up to date.";
+"Purchasing…" = "Purchasing…";
+"Ready to save" = "Ready to save";
+"Recent media" = "Recent media";
+"Recommended first batch" = "Recommended first batch";
+"Recovery: Open Photos › Recently Deleted to recover items Apple still retains." = "Recovery: Open Photos › Recently Deleted to recover items Apple still retains.";
+"Reference photo" = "Reference photo";
+"Remove from deletion" = "Remove from deletion";
+"Remove protection" = "Remove protection";
+"Requested" = "Requested";
+"Requesting photo access" = "Requesting photo access";
+"Rescan Library" = "Rescan Library";
+"Restore Purchases" = "Restore Purchases";
+"Restore purchases failed." = "Restore purchases failed.";
+"Restore result: %@" = "Restore result: %@";
+"Restore was canceled." = "Restore was canceled.";
+"Restoring…" = "Restoring…";
+"Resume Scan" = "Resume Scan";
+"Resume review" = "Resume review";
+"Retry cleanup verification" = "Retry cleanup verification";
+"Retry saved-copy verification" = "Retry saved-copy verification";
+"Returns to the deletion summary with unchanged items still selected" = "Returns to the deletion summary with unchanged items still selected";
+"Returns to the welcome screen without requesting access" = "Returns to the welcome screen without requesting access";
+"Review" = "Review";
+"Review Again" = "Review Again";
+"Review Results" = "Review Results";
+"Review Selection" = "Review Selection";
+"Review Unchanged Items" = "Review Unchanged Items";
+"Review at your pace" = "Review at your pace";
+"Review before deleting" = "Review before deleting";
+"Review candidates" = "Review candidates";
+"Review candidates are ready" = "Review candidates are ready";
+"Review original for deletion" = "Review original for deletion";
+"Review progress couldn’t be restored. Deletion is disabled until a new review starts." = "Review progress couldn’t be restored. Deletion is disabled until a new review starts.";
+"Review progress couldn’t be saved. Deletion is disabled." = "Review progress couldn’t be saved. Deletion is disabled.";
+"Review similar photos carefully" = "Review similar photos carefully";
+"Review updated" = "Review updated";
+"Safety, protection, previews and recovery are always free." = "Safety, protection, previews and recovery are always free.";
+"Sample size does not measure whole-video savings." = "Sample size does not measure whole-video savings.";
+"Saved and verified · Keep both" = "Saved and verified · Keep both";
+"Saved review progress couldn’t be cleared. Deletion is disabled." = "Saved review progress couldn’t be cleared. Deletion is disabled.";
+"Saving" = "Saving";
+"Scan and preview for free. Delete 100 items and successfully compress 10 videos free, with no size or duration limits." = "Scan and preview for free. Delete 100 items, successfully compress 20 videos and create 5 ZIP archives free, with no size or duration limits.";
+"Scan paused" = "Scan paused";
+"Scan your library or manage Photo Access." = "Scan your library or manage Photo Access.";
+"Screen recordings" = "Screen recordings";
+"Screenshots" = "Screenshots";
+"Screenshots or recordings to review" = "Screenshots or recordings to review";
+"Select" = "Select";
+"Select for deletion" = "Select for deletion";
+"Selected" = "Selected";
+"Settings" = "Settings";
+"Sharper image" = "Sharper image";
+"Similar group %@ of %@ · %@" = "Similar group %@ of %@ · %@";
+"Similar photos" = "Similar photos";
+"Similar proportions" = "Similar proportions";
+"Size comparison unavailable" = "Size comparison unavailable";
+"Skip & protect" = "Skip & protect";
+"Smaller" = "Smaller";
+"Some items couldn’t be deleted" = "Some items couldn’t be deleted";
+"Source dimensions, higher quality" = "Source dimensions, higher quality";
+"Start On-device Scan" = "Start On-device Scan";
+"Start over" = "Start over";
+"Status" = "Status";
+"Stillmint finds photos and videos worth reviewing. Nothing is selected or deleted without you." = "Stillmint finds photos and videos worth reviewing. Nothing is selected or deleted without you.";
+"Success" = "Success";
+"Suggested keeper" = "Suggested keeper";
+"Support & Feedback" = "Support & Feedback";
+"Support contact is not configured in this build." = "Support contact is not configured in this build.";
+"Terms of Use" = "Terms of Use";
+"The compressed video could not be saved to Photos. No free compression was used." = "The compressed video could not be saved to Photos. No free compression was used.";
+"The compressed video did not pass validation. Your original is unchanged." = "The compressed video did not pass validation. Your original is unchanged.";
+"The compression result is in Activity; its delivery acknowledgement will be retried on restart." = "The compression result is in Activity; its delivery acknowledgement will be retried on restart.";
+"The original is always kept. Export quality depends on the source; compression is not lossless." = "The original is always kept. Export quality depends on the source; compression is not lossless.";
+"The original is kept by default. Keeping both can use more storage." = "The original is kept by default. Keeping both can use more storage.";
+"The result cannot be proven. Closing records it as unverified, changes no allowance and deletes nothing. Confirmed cleanups still count normally." = "The result cannot be proven. Closing records it as unverified, changes no allowance and deletes nothing. Confirmed cleanups still count normally.";
+"The saved copy could not be verified. Original cleanup allowance is unavailable." = "The saved copy could not be verified. Original cleanup allowance is unavailable.";
+"The saved-copy record could not be prepared, so no video resource was added to Photos. No free compression was used. Please try again when storage is available." = "The saved-copy record could not be prepared, so no video resource was added to Photos. No free compression was used. Please try again when storage is available.";
+"The scan stopped. Retry when you’re ready." = "The scan stopped. Retry when you’re ready.";
+"The unverified cleanup was closed. Start a fresh review; no deletion choices were carried over." = "The unverified cleanup was closed. Start a fresh review; no deletion choices were carried over.";
+"The video changed while it was being prepared. Review it and try again." = "The video changed while it was being prepared. Review it and try again.";
+"The video could not be exported. Your original is unchanged." = "The video could not be exported. Your original is unchanged.";
+"There is not enough temporary storage to export safely." = "There is not enough temporary storage to export safely.";
+"This compression operation could not be found." = "This compression operation could not be found.";
+"This original is protected or unavailable." = "This original is protected or unavailable.";
+"Cleanup is unavailable right now. You can still review your items." = "Cleanup is unavailable right now. You can still review your items.";
+"This selection needs ordinary deletion allowance because a compressed copy could not be verified, or your free allowance is exhausted." = "This selection needs ordinary deletion allowance because a compressed copy could not be verified, or your free allowance is exhausted.";
+"This video format is not supported for safe compression on this device." = "This video format is not supported for safe compression on this device.";
+"This video is not available locally. Download it in Photos and try again." = "This video is not available locally. Download it in Photos and try again.";
+"This video is protected. Review its protection rules before creating a full compressed copy." = "This video is protected. Review its protection rules before creating a full compressed copy.";
+"Unchanged" = "Unchanged";
+"Unlock %@, protected" = "Unlock %@, protected";
+"Unlock to delete these items" = "Unlock to delete these items";
+"Untitled album" = "Untitled album";
+"Unverified cleanup closed by you. Some media may have been deleted, but the result could not be proven. No deletion was repeated and no allowance was added or reset." = "Unverified cleanup closed by you. Some media may have been deleted, but the result could not be proven. No deletion was repeated and no allowance was added or reset.";
+"Up to 1080p" = "Up to 1080p";
+"Up to 720p" = "Up to 720p";
+"Updated review progress couldn’t be saved. Deletion is disabled." = "Updated review progress couldn’t be saved. Deletion is disabled.";
+"Validating" = "Validating";
+"Verified" = "Verified";
+"Verifying…" = "Verifying…";
+"Video" = "Video";
+"Video compression" = "Video compression";
+"Video preview unavailable · inspect before deciding" = "Video preview unavailable · inspect before deciding";
+"Visual feature match" = "Visual feature match";
+"Waiting for Photos…" = "Waiting for Photos…";
+"Worth reviewing" = "Worth reviewing";
+"You edited this photo" = "You edited this photo";
+"You favorited this photo" = "You favorited this photo";
+"Your 10 free successful video compressions have been used. Lifetime unlocks unlimited compression." = "Your 20 free successful video compressions have been used. Lifetime unlocks unlimited compression.";
+"Your library changed" = "Your library changed";
+"Your library changed. Review again before deleting." = "Your library changed. Review again before deleting.";
+"Your original is still kept. Device space has not necessarily increased." = "Your original is still kept. Device space has not necessarily increased.";
+"Your photo library changed, and none of the saved review items are still available." = "Your photo library changed, and none of the saved review items are still available.";
+"Your photo library changed. The saved review was updated to include only items that are still available." = "Your photo library changed. The saved review was updated to include only items that are still available.";
+"Your preferred keeper. Deletion choices are unchanged." = "Your preferred keeper. Deletion choices are unchanged.";
+"Your result is shown, but Activity could not be saved. Further operations are paused until history is repaired." = "Your result is shown, but Activity could not be saved. Further operations are paused until history is repaired.";
+"cancelled" = "cancelled";
+"failed" = "failed";
+"partial" = "partial";
+"pendingVerification" = "pendingVerification";
+"protected" = "protected";
+"selected" = "selected";
+"success" = "success";
+"suggested keeper" = "suggested keeper";
+"unknown date" = "unknown date";
+
+"Estimated candidates" = "Estimated candidates";
+
+"Scan details" = "Scan details";
+
+"Content checks are partial." = "Content checks are partial.";
+"Find similar photos, screenshots, and large videos. You decide what to keep or delete." = "Find similar photos, screenshots, and large videos. You decide what to keep or delete.";
+"Free to start" = "Free to start";
+"Choose what Stillmint can review" = "Choose what Stillmint can review";
+"Showing results from your last scan." = "Showing results from your last scan.";
+"Items to review" = "Items to review";
+"Review recommended items" = "Review recommended items";
+"No items are available to review in this scan." = "No items are available to review in this scan.";
+"Refresh suggestions" = "Refresh suggestions";
+"Your photo library changed. Start a fresh review; no deletion choices were carried over." = "Your photo library changed. Start a fresh review; no deletion choices were carried over.";
+"Start organizing" = "Start organizing";
+"Your iPhone will ask which photos and videos to share. You can choose just a few." = "Your iPhone will ask which photos and videos to share. You can choose just a few.";
+"These are suggestions from your photo library." = "These are suggestions from your photo library.";
+"Exact duplicate photos" = "Exact duplicate photos";
+"Exact duplicate videos" = "Exact duplicate videos";
+"Similar videos" = "Similar videos";
+"Sampled frames look similar. Audio, edits, or other moments can differ. Preview before deciding." = "Sampled frames look similar. Audio, edits, or other moments can differ. Preview before deciding.";
+"Items in each group have matching file content. Review the suggested copy before choosing what to delete." = "Items in each group have matching file content. Review the suggested copy before choosing what to delete.";
+"Reference item" = "Reference item";
+"Group %@ of %@ · %@" = "Group %@ of %@ · %@";
+"Select other items in this group" = "Select other items in this group";
+"This only selects items. Nothing is deleted until you review and confirm." = "This only selects items. Nothing is deleted until you review and confirm.";
+"This item is already protected." = "This item is already protected.";
+"Video grouping checks a limited set of videos available on this iPhone. Results may not include every match." = "Video grouping checks a limited set of videos available on this iPhone. Results may not include every match.";
+"Your preferred keeper." = "Your preferred keeper.";
+"Prefer to keep this video" = "Prefer to keep this video";
+"Deep scan" = "Deep scan";
+"Check more items available on this iPhone. No iCloud downloads. Keep Stillmint open while it runs." = "Check more items available on this iPhone. No iCloud downloads. Keep Stillmint open while it runs.";
+"Checked" = "Checked";
+"Pending" = "Pending";
+"Unreadable on this iPhone" = "Unreadable on this iPhone";
+"Outside technical limits" = "Outside technical limits";
+"Prepare deep scan" = "Prepare deep scan";
+"Start deep scan" = "Start deep scan";
+"Pause deep scan" = "Pause deep scan";
+"Resume deep scan" = "Resume deep scan";
+"Cancel deep scan" = "Cancel deep scan";
+"Ready to start" = "Ready to start";
+"Deep scan is running" = "Deep scan is running";
+"Deep scan paused" = "Deep scan paused";
+"Check your access and start again" = "Check your access and start again";
+"Deep scan ended. Some items may not have been checked." = "Deep scan ended. Some items may not have been checked.";
+"Select eligible items in this batch" = "Select eligible items in this batch";
+"Select other items · keep one per group" = "Select other items · keep one per group";
+"Counts are checks, not unique items." = "Counts are checks, not unique items.";
+"No eligible deep scan checks were needed." = "No eligible deep scan checks were needed.";
+"Planned deep scan checks are complete." = "Planned deep scan checks are complete.";
+
+/* Scan refresh and completion feedback */
+"Scan again" = "Scan again";
+"Showing previous results while checking for updates…" = "Showing previous results while checking for updates…";
+"Results may be out of date. Scan again to check." = "Results may be out of date. Scan again to check.";
+"Last checked: %@" = "Last checked: %@";
+"Run deep scan again" = "Run deep scan again";
+
+/* Candidate choices and explicit deletion scope */
+"1 keeper" = "1 item to keep";
+"Mark for deletion" = "Mark for deletion";
+"Pending deletion" = "Pending deletion";
+"Kept for now" = "Kept for now";
+"Delete this item" = "Delete this item";
+"Opens confirmation for this item. Other pending choices are kept." = "Opens confirmation for this item. Other pending choices are kept.";
+"Only this item. Other pending choices are kept." = "Only this item. Other pending choices are kept.";
+"Only these items. Other pending choices are kept." = "Only these items. Other pending choices are kept.";
+"All pending choices across categories." = "All pending choices across categories.";
+"Canceling here keeps your pending choices. Nothing is deleted." = "Canceling here keeps your pending choices. Nothing is deleted.";
+"Resume your saved choices before starting another review." = "Resume your saved choices before starting another review.";
+
+"The 720p profile cannot preserve this HDR video. Choose Balanced or Higher quality. Your original is unchanged." = "The selected profile cannot preserve this video’s HDR. Try Higher quality or cancel. Your original is unchanged.";
+
+"This video cannot be exported with the selected profile. Try another profile. Your original is unchanged." = "This video cannot be exported with the selected profile. Try another profile. Your original is unchanged.";
+
+"HDR color preservation could not be verified. No copy was saved and your original is unchanged." = "HDR color preservation could not be verified. No copy was saved and your original is unchanged.";
+
+"This video's track layout is not supported for safe compression. Your original is unchanged." = "This video’s format, color range, timing or dimensions are outside the supported compression range. No copy was saved and no free compression was used. Try a standard locally available video or cancel. Your original is unchanged.";
+
+"Deep scan compares photos across capture times. Similar videos must have nearly the same length and framing; clips over 10 minutes, trimmed or cropped clips are outside this check." = "Deep scan compares photos across capture times. Similar videos must have nearly the same length and framing; clips over 10 minutes, trimmed or cropped clips are outside this check.";
+
+"Comparing photos and videos" = "Comparing photos and videos";
+
+"Quick checks use nearby capture times. Run a deep scan to compare more photos." = "Quick checks use nearby capture times. Run a deep scan to compare more photos.";
+
+"Screenshots are organized separately." = "Screenshots are organized separately.";
+
+"The copy must save at least 5% and 1 MB (1,000,000 bytes). No copy was saved and no free compression was used. Try another profile or cancel. Your original is unchanged." = "The copy must save at least 5 percent and 1 MB (1,000,000 bytes). No copy was saved and no free compression was used. Try another profile or cancel. Your original is unchanged.";
+
+"The original or output file size could not be measured. No copy was saved and no free compression was used. Download the original in Photos and retry, or cancel." = "The original or output file size could not be measured. No copy was saved and no free compression was used. Download the original in Photos and retry, or cancel.";
+
+"Deep Scan needs a new check because its saved algorithm or coverage cannot be verified. Check your Photos scope, then tap Start or Resume." = "Deep Scan needs a new check because its saved algorithm or coverage cannot be verified. Check your Photos scope, then tap Start or Resume.";
+
+"Copies are saved only when they save at least 5% and 1 MB (1,000,000 bytes). Small videos may not reach this minimum. Free previews do not use an allowance." = "Copies are saved only when they save at least 5 percent and 1 MB (1,000,000 bytes). Small videos may not reach this minimum. Free previews do not use an allowance.";
+
+"Local visual diagnostics" = "Local visual diagnostics";
+
+"Record visual comparison counts on this iPhone" = "Record visual comparison counts on this iPhone";
+
+"Off by default. Records algorithm versions, candidate and comparison counts, failures and distance ranges in local logs. No photos, locations or full photo identifiers are recorded or uploaded." = "Off by default. Records algorithm versions, candidate and comparison counts, failures and distance ranges in local logs. No photos, locations or full photo identifiers are recorded or uploaded.";
+
+"Recognized members include the keeper. Candidates exclude the keeper. Pending deletion counts only items you selected." = "Recognized members include the keeper. Candidates exclude the keeper. Pending deletion counts only items you selected.";
+
+"Original: %@ · Output: %@ · File size savings: %@" = "Original: %@ · Output: %@ · File size savings: %@";
+
+"Size unavailable" = "Size unavailable";
+
+"%@ bytes" = "%@ bytes";
+
+"Source dimensions and frame rate · stronger compression" = "Source dimensions and frame rate · stronger compression";
+
+"Source dimensions and frame rate · balanced compression" = "Source dimensions and frame rate · balanced compression";
+
+"Source dimensions and frame rate · gentler compression" = "Source dimensions and frame rate · gentler compression";
+
+"This video cannot use a lower bitrate within the supported quality range. It may already be efficiently encoded. No copy was saved and no free compression was used. Try Higher quality or cancel." = "This video cannot use a lower bitrate within the supported quality range. It may already be efficiently encoded. No copy was saved and no free compression was used. Try Higher quality or cancel.";
+
+"The copy did not pass the picture-quality check. No copy was saved and no free compression was used. Try Higher quality or cancel." = "The copy did not pass the picture-quality check. No copy was saved and no free compression was used. Try Higher quality or cancel.";
+
+"Picture quality or frame timing could not be verified. No copy was saved and no free compression was used. Retry with the local original or cancel." = "Picture quality or frame timing could not be verified. No copy was saved and no free compression was used. Retry with the local original or cancel.";
+
+"The export stopped because it made no progress or exceeded its time limit. No copy was saved and no free compression was used. Try again or cancel." = "The export stopped because it made no progress or exceeded its time limit. No copy was saved and no free compression was used. Try again or cancel.";
+
+"All profiles keep the source dimensions and frame rate. Actual file size savings vary." = "All profiles keep the source dimensions and frame rate. Actual file size savings vary.";
+
+"HDR copies preserve verified 10-bit HLG/PQ base HDR. Dolby Vision dynamic metadata is not guaranteed." = "HDR copies preserve verified 10-bit HLG/PQ base HDR. Dolby Vision dynamic metadata is not guaranteed.";
+
+"Picture quality is checked at sampled moments. This cannot guarantee identical appearance throughout the video. Compare the free preview before saving." = "Picture quality is checked at sampled moments. This cannot guarantee identical appearance throughout the video. Compare the free preview before saving.";
+
+// Plain-language deep-scan results.
+"Photos that cannot be checked for identical original files: %d" = "Photos that cannot be checked for identical original files: %d";
+"We cannot currently confirm whether these photos have identical original files." = "We cannot currently confirm whether these photos have identical original files.";
+"These photos can still be checked for similar pictures. The check has ended. Your original photos are unchanged." = "These photos can still be checked for similar pictures. The check has ended. Your original photos are unchanged.";
+"These photos can still be checked for similar pictures. Your original photos are unchanged." = "These photos can still be checked for similar pictures. Your original photos are unchanged.";
+"Could not read" = "Could not read";
+"Could not read these items. Check whether they open in Photos, then try again." = "Could not read these items. Check whether they open in Photos, then try again.";
+"Checks that could not finish" = "Checks that could not finish";
+"Some checks did not finish. The saved results do not include a reason. You can try again." = "Some checks did not finish. The saved results do not include a reason. You can try again.";
+"Some photos or videos could not be checked fully. You can try again." = "Some photos or videos could not be checked fully. You can try again.";
+"Your iPhone is warm. Paused; continue after it cools." = "Your iPhone is warm. Paused; continue after it cools.";
+"Paused. You can continue." = "Paused. You can continue.";
+"Check the photos available to Stillmint, then start again." = "Check the photos available to Stillmint, then start again.";
+"Check ended. Some checks could not finish." = "Check ended. Some checks could not finish.";
+"Similar-photo checks are complete." = "Similar-photo checks are complete.";
+"Check totals may count the same photo or video more than once." = "Check totals may count the same photo or video more than once.";
+"Similar-photo checks are complete. Your original photos are unchanged." = "Similar-photo checks are complete. Your original photos are unchanged.";
+
+"The additional information in this video could not be preserved. No copy was saved and no free compression was used." = "The additional information in this video could not be preserved. No copy was saved and no free compression was used.";
+
+// Original video review feedback
+"This original video is currently kept and will not be added to pending deletion." = "This original video is currently kept and will not be added to pending deletion.";
+"The compressed copy is verified. Both videos will be kept. Compare the similar videos before deciding which one to keep." = "The compressed copy is verified. Both videos will be kept. Compare the similar videos before deciding which one to keep.";
+"Checking the original video and saved copy…" = "Checking the original video and saved copy…";
+"View similar videos" = "View similar videos";
+"This page is for viewing only. It does not delete videos or change keeper choices." = "This page is for viewing only. It does not delete videos or change keeper choices.";
+"Original review is unavailable while the library is updating. Try again when it finishes." = "Original review is unavailable while the library is updating. Try again when it finishes.";
+"The original could not be prepared for review. Your choices are unchanged. Review the library and try again." = "The original could not be prepared for review. Your choices are unchanged. Review the library and try again.";
+"Original check cancelled. Your choices are unchanged." = "Original check cancelled. Your choices are unchanged.";
+
+"%lld items without a date are not included." = "%lld items without a date are not included.";
+
+"%lld items · %lld original resources" = "%lld items · %lld original resources";
+
+"%lld of %lld resources · %@ read" = "%lld of %lld resources · %@ read";
+
+"%lld of %lld selected" = "%lld of %lld selected";
+
+"A copy could not be prepared. Check storage and retry. Your local ZIP is still available." = "A copy could not be prepared. Check storage and retry. Your local ZIP is still available.";
+
+"All matching items start selected. Unselect anything you do not want in the ZIP." = "All matching items start selected. Unselect anything you do not want in the ZIP.";
+
+"Archive by date" = "Archive ZIP";
+
+"Archive history could not be read. Completed ZIP files remain in Files." = "Archive history could not be read. Completed ZIP files remain in Files.";
+
+"Archive original photos and videos by date. Your originals stay unchanged." = "Archive original photos and videos by date. Your originals stay unchanged.";
+
+"Archive ready" = "Archive ready";
+
+"Background time expired. No ZIP was created. Keep Stillmint open and retry." = "Background time expired. No ZIP was created. Keep Stillmint open and retry.";
+
+"Both the start and end day are included." = "Both the start and end day are included.";
+
+"Cancel" = "Cancel";
+
+"Cancelled. Your original photos and videos are unchanged." = "Cancelled. Your original photos and videos are unchanged.";
+
+"Choose an end date on or after the start date." = "Choose an end date on or after the start date.";
+
+"Copy saved: %@" = "Copy saved: %@";
+
+"Create original ZIP" = "Create original ZIP";
+
+"Created archives" = "Created archives";
+
+"Date range updated. All items in this range are selected again." = "Date range updated. All items in this range are selected again.";
+
+"Dates changed. Query this range before creating a ZIP." = "Dates changed. Query this range before creating a ZIP.";
+
+"End date" = "End date";
+
+"Estimated: %@" = "Estimated: %@";
+
+"Files → On My iPhone → Stillmint → Archives" = "Files → On My iPhone → Stillmint → Archives";
+
+"Item %lld: the complete original is unavailable on this iPhone. No ZIP was created. Unselect this item, or download its original in Photos and retry." = "Item %lld: the complete original is unavailable on this iPhone. No ZIP was created. Unselect this item, or download its original in Photos and retry.";
+
+"Live Photo" = "Live Photo";
+
+"Manage Access" = "Manage Access";
+
+"No accessible photos or videos match this date range." = "No accessible photos or videos match this date range.";
+
+"Not enough storage. No ZIP was created. Your originals are unchanged. Free some space and retry." = "Not enough storage. No ZIP was created. Your originals are unchanged. Free some space and retry.";
+
+"Not selected" = "Not selected";
+
+"Only items Stillmint is allowed to access are included." = "Only items Stillmint is allowed to access are included.";
+
+"Original information, including location, is preserved. ZIP files may be slightly larger than the original files." = "Original information, including location, is preserved. ZIP files may be slightly larger than the original files.";
+
+"Photo access changed or is unavailable. Manage access, then query this range again." = "Photo access changed or is unavailable. Manage access, then query this range again.";
+
+"Preparing archive" = "Preparing archive";
+
+"Query this date range" = "Query this date range";
+
+"Querying date range" = "Querying date range";
+
+"Reading original resources" = "Reading original resources";
+
+"Review selected items" = "Review selected items";
+
+"Save a copy cancelled. Your local ZIP is still in Files → On My iPhone → Stillmint → Archives." = "Save a copy cancelled. Your local ZIP is still in Files → On My iPhone → Stillmint → Archives.";
+
+"Save a copy to Files" = "Save a copy to Files";
+
+"Saved on this iPhone" = "Saved on this iPhone";
+
+"Select all" = "Select all";
+
+"Select at least one item to create a ZIP." = "Select at least one item to create a ZIP.";
+
+"Share ZIP" = "Share ZIP";
+
+"Start date" = "Start date";
+
+"The archive could not be completed and verified. Your originals are unchanged. Check storage and retry." = "The archive could not be completed and verified. Your originals are unchanged. Check storage and retry.";
+
+"The photo library changed. Query this range again before creating a ZIP." = "The photo library changed. Query this range again before creating a ZIP.";
+
+"This ZIP is no longer available here. It may have been moved or deleted in Files. Generate it again if needed." = "This ZIP is no longer available here. It may have been moved or deleted in Files. Generate it again if needed.";
+
+"Unselect all" = "Unselect all";
+
+"Verifying archive" = "Verifying archive";
+
+"View ZIP contents" = "View ZIP contents";
+
+"Writing ZIP" = "Writing ZIP";
+
+"Your original photos and videos are unchanged." = "Your original photos and videos are unchanged.";
+
+"ZIP contents" = "ZIP contents";
+
+"ZIP created" = "ZIP created";
+
+"Synthetic test archive in the app sandbox" = "Synthetic test archive in the app sandbox";
+
+"Item %lld" = "Item %lld";
+
+"Open-source licenses" = "Open-source licenses";
+
+"Licenses could not be loaded." = "Licenses could not be loaded.";
+
+"Original unavailable. Unselect this item or download it in Photos and retry." = "Original unavailable. Unselect this item or download it in Photos and retry.";
+
+"Grid view" = "Pane view";
+
+"List view" = "List view";
+
+"End date moved to match the start date." = "End date moved to match the start date.";
+
+"%lld free ZIP archives remaining" = "%lld free ZIP archives remaining";
+
+"Free ZIP archives remaining" = "Free ZIP archives remaining";
+
+"Your 5 free ZIP archives have been used. Lifetime unlocks unlimited archives." = "Your 5 free ZIP archives have been used. Lifetime unlocks unlimited archives.";
+
+"Free archive allowance could not be verified. No new ZIP was started. Reopen this page to retry." = "Free archive allowance could not be verified. No new ZIP was started. Reopen this page to retry.";
+
+"Your ZIP was saved. Its free allowance record could not be verified. Open this page again to retry before creating another ZIP." = "Your ZIP was saved. Its free allowance record could not be verified. Open this page again to retry before creating another ZIP.";
+
+"Your 20 free successful video compressions have been used. Lifetime unlocks unlimited compression." = "Your 20 free successful video compressions have been used. Lifetime unlocks unlimited compression.";
+
+"Free includes 100 confirmed item deletions, 20 successful video compressions and 5 ZIP archives. Safety, protection, previews and recovery stay free." = "Free includes 100 confirmed item deletions, 20 successful video compressions and 5 ZIP archives. Safety, protection, previews and recovery stay free.";
+
+"Scan and preview for free. Delete 100 items, successfully compress 20 videos and create 5 ZIP archives free, with no size or duration limits." = "Scan and preview for free. Delete 100 items, successfully compress 20 videos and create 5 ZIP archives free, with no size or duration limits.";
+
+"Create smaller copies while keeping originals. 20 successful compressions are free; previews never use allowance." = "Create smaller copies while keeping originals. 20 successful compressions are free; previews never use allowance.";
+
+"Official Website" = "Official Website";

@@ -1,78 +1,77 @@
-# Stillmint — en-US submission draft
+# Stillmint — en-US submission copy
 
-Status: editorial draft, not ready to submit. Populate owner URLs and review contacts, validate the current archive, StoreKit/Sandbox and signed-device evidence first. This document does not reserve the name or approve legal declarations.
+Updated 2026-12-06. Local draft for owner review; not synchronized to ASC. The description below is separate from owner-required fields and review notes.
 
 ## Product-page fields
 
-Name: `Stillmint: Photo Cleanup` (24 characters)
+Name: `Stillmint: Photo Cleanup`
 
-Subtitle: `Keep the photos that matter` (27 characters)
+Subtitle: `Keep the photos that matter`
 
 Promotional text:
 
-`Review duplicates, similar photos, screenshots and videos on your iPhone. Keep control of every choice, with nothing selected for deletion by default.`
+`Review photos, compare videos and keep original-quality media in ZIP archives. You choose what changes. On-device analysis, with an optional one-time Lifetime Unlock.`
 
 ## Description
 
 Make space without guessing.
 
-Stillmint helps you review photos and videos that may be taking up space on your iPhone. See candidates, compare photos, preview media and choose exactly what to remove.
+Stillmint helps you review photos and videos on your iPhone. Compare candidates, protect important media and choose what to remove. Analysis runs on your device, with no account required.
 
 REVIEW BEFORE YOU DECIDE
 
-• Review exact-duplicate and close-capture similar-photo candidates
-• Gather screenshots, screen recordings and large videos
-• Compare two photos with dates, dimensions and estimated sizes
-• Choose a preferred keeper without automatically selecting another photo for deletion
-• Work in 20-, 50- or 100-item review batches and resume saved progress
+• Review duplicate and similar-photo candidates, screenshots and large videos.
+• Preview media and compare photos before choosing a keeper.
+• Switch between grid and list views and organize a date range.
+• Protect important items and review every deletion with Apple Photos.
 
-PROTECT WHAT MATTERS
+SMALLER VIDEO COPIES
 
-Nothing is selected by default. Protect individual items, albums and recent media. Favorited and edited items have additional protection. If active album protection cannot be verified with your current Photos access, cleanup pauses until the rule can be checked or you explicitly change it. Review your selection, then confirm deletion with Apple Photos.
+Preview a short sample, choose a quality profile and save a separate compressed copy. Keep both is the default. Originals are never deleted automatically. Compression is not lossless, may not reduce every file and does not free the original's space while that original remains.
 
-SMALLER VIDEO COPIES, ORIGINALS KEPT
+ORIGINAL-QUALITY ZIP ARCHIVES
 
-Create a short sample before a full export. Choose a quality profile, then save a separate compressed copy. A saved output must be checked before completion is reported. The default is Keep both; originals are never deleted automatically. Compression is not lossless and may not reduce every file. A smaller copy does not itself mean more device storage is available while the original remains.
+Group authorized photos and videos by date and create a ZIP archive containing their original resources and a verification manifest. Share or save the archive with Files. ZIP creation does not automatically remove originals or guarantee a smaller file. Original metadata may include capture locations; review what you choose to share. Stillmint is not a permanent backup service.
 
-FREE SAFETY, ONE-TIME UPGRADE
+FREE TO START, ONE-TIME UPGRADE
 
-Scanning, recommendations, previews, comparisons, protection, review progress, Activity and recovery guidance are free. Free use includes a lifetime total of 100 confirmed ordinary deletions with no byte cap and 10 successfully saved, verified full video compressions. These allowances do not reset daily. Failed or canceled operations do not consume successful-use allowance; outputs awaiting verification do not consume compression use. Preview samples do not consume export allowance. Each distinct verified export counts once; retrying the same operation does not count again.
+Scanning, previews, comparisons, protection and compression samples are free. Free use includes lifetime-cumulative allowances of 100 confirmed ordinary deletions, 20 successfully saved and verified full video compressions, and 5 completed ZIP archives. The separate allowances do not reset daily. Failed or canceled operations do not consume completed-operation allowance.
 
-One optional Lifetime Unlock purchase enables unlimited eligible cleanup and full video compression. No subscription or recurring charge. The localized price is shown by the App Store before purchase. Device format support, temporary storage and protection rules still apply to free and paid use.
-
-Reviewing the exact original associated with a verified compressed copy does not use ordinary deletion allowance when the saved copy can still be verified. Protection and explicit Photos confirmation always apply.
+An optional Lifetime Unlock enables unlimited eligible cleanup, full video compression and ZIP archive creation. No subscription or recurring charge. Apple shows your localized price before purchase. Restore Purchases is available in Settings and the purchase sheet. Technical format support, available storage and protection rules still apply.
 
 PRIVATE, ON-DEVICE REVIEW
 
-Photo analysis runs on your iPhone. Stillmint does not upload media to a developer service, use third-party advertising, or require an account. Apple Photos may download your own iCloud media when you request a full preview. Local Activity distinguishes confirmed counts from estimated sizes; it does not claim estimated file sizes equal measured device space freed.
+Stillmint does not upload your media to a developer service or use third-party advertising. Apple Photos may download your iCloud originals for requested media operations. Estimated file sizes are not a measurement of device space freed.
 
 DELETION AND RECOVERY
 
-Deleted items may remain in Recently Deleted in Photos, subject to Apple's retention and your actions. Find Recently Deleted in Photos to recover items Apple still retains. Stillmint does not provide a permanent backup or one-tap rollback. It does not clean RAM, iOS caches or other apps' files. Matching and availability depend on the authorized library; no perfect-match or all-duplicates-found guarantee is made.
+Deletion requires your selection and Apple's confirmation. Photos may retain deleted items in Recently Deleted, subject to Apple's retention and your actions. Stillmint does not offer one-tap rollback, clean system caches or guarantee that every duplicate will be found.
 
-Terms of Use: `<OWNER_INPUT: PUBLIC_TERMS_HTTPS_URL>`
+Privacy: https://stillmint.upupdays.com/en/privacy/
+Terms: https://stillmint.upupdays.com/en/terms/
+Support: elber19960712@gmail.com
 
-Privacy Policy: `<OWNER_INPUT: PUBLIC_PRIVACY_HTTPS_URL>`
+## Keywords
 
-Keywords (verify final length):
+`photo cleaner,duplicates,storage,screenshots,video compressor,photo organizer,zip,archive`
 
-`photo cleaner,duplicate photos,storage cleanup,screenshots,large videos,photo organizer,space`
+## URLs and owner fields — not description text
 
-## Owner-required URLs and contacts
-
-- Support: `<OWNER_INPUT: PUBLIC_SUPPORT_HTTPS_URL>`; working contact, permission, purchase/restore and recovery help.
-- Privacy: `<OWNER_INPUT: PUBLIC_PRIVACY_HTTPS_URL>`; data use, retention/deletion, Apple services and real contact/effective date.
-- Terms: `<OWNER_INPUT: PUBLIC_TERMS_HTTPS_URL>`; owner-approved applicable EULA, not legal clearance.
-- Marketing URL: optional; omit if no real site, never submit a placeholder.
-- Review contact name/phone/monitored email: `<OWNER_INPUT>`.
-- Copyright/legal owner: `<OWNER_INPUT>`.
+- Support URL: https://stillmint.upupdays.com/en/support/
+- Privacy Policy URL: https://stillmint.upupdays.com/en/privacy/
+- Marketing URL (optional): https://stillmint.upupdays.com/en/
+- Review contact email: elber19960712@gmail.com
+- Review contact name: owner must provide the actual person.
+- Review contact phone: owner must provide a reachable international-format phone.
+- Copyright/legal owner: owner must provide the actual rights holder/legal identity.
+- Version/build: currently1.3(15); check ASC for a unique upload number before distribution. Do not submit internal-only14 as a production candidate.
 
 ## Review notes draft
 
-Stillmint is an iPhone photo/video review utility with no account. Grant Photos access, scan, open a category, preview and explicitly select an item, then use the deletion summary and Photos confirmation. Limited access covers authorized items only. Unverifiable album protection pauses cleanup.
+Stillmint is an iPhone photo/video utility with no app account or login. Grant Full or Limited Photos access, scan, open a category and preview authorized media. Explicitly select items, view the deletion summary and confirm through Apple Photos; cancellation is supported. Limited access covers only authorized media, and unverifiable album protection pauses cleanup.
 
-Free use is 100 lifetime confirmed ordinary deletions and a separate 10 lifetime successful saved/refetch-verified full compressions, with no byte/daily/duration commercial cap. Samples remain free. Lifetime is a Non-Consumable one-time purchase. Restore Purchases appears in the purchase sheet and Settings. Technical product identifier: `com.clearkeep.lifetime`; owner must confirm the exact ASC record.
+Free use is a lifetime total of 100 ordinary confirmed deletions, 20 successfully saved/verified full video compressions and 5 completed ZIP archives. Samples remain free. Lifetime Unlock is a one-time Non-Consumable, ProductID com.upupdays.stillmint. Restore Purchases is in Settings and the purchase sheet.
 
-For compression, compare original and sample, save a new copy and await verification. Keep both is default. Original cleanup is separate, with output mapping verification, protection and Photos confirmation. Missing output provides no exemption.
+Compression saves a separate verified copy and defaults to Keep both. Original cleanup is a separate explicit action requiring trusted source/output mapping, output availability, protection and Photos confirmation. A ZIP contains original resources plus a manifest; creating or sharing it does not delete originals. Files cancellation is supported.
 
-Do not submit until actual purchase/restore/refund and device media flows pass for the submitted archive. Default unit tests do not replace blocked StoreKit/Sandbox or signed-device evidence.
+Before submission record actual device and Sandbox results for the selected candidate; this draft is not evidence of a successful purchase or App Review approval.

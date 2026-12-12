@@ -55,8 +55,8 @@ import UIKit
         let rawProduct = try XCTUnwrap(catalog.first)
         XCTAssertEqual(store.products.map(\.id), [StoreService.defaultLifetimeProductID])
         XCTAssertEqual(rawProduct.type, .nonConsumable)
-        XCTAssertEqual(rawProduct.price, Decimal(string: "19.99")) // Fixture, not final product pricing.
-        XCTAssertEqual(product.displayPrice, "$19.99")
+        XCTAssertEqual(rawProduct.price, Decimal(string: "6.99")) // Fixture, not final product pricing.
+        XCTAssertEqual(product.displayPrice, "$6.99")
         XCTAssertEqual(rawProduct.displayName, "Lifetime Unlock")
         XCTAssertEqual(store.entitlement, .none)
     }

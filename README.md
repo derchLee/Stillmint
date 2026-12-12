@@ -1,55 +1,51 @@
 # Stillmint for iPhone
 
-Native SwiftUI iOS 17+ app that scans the user-authorized Photos library on device, presents conservative review candidates, and delegates every deletion to Apple's Photos confirmation UI. Photos and videos are not uploaded.
+Native SwiftUI iOS17+ photo/video review utility. Analysis and saved progress remain on device. Users choose what to delete and Apple Photos presents confirmation; no developer media upload, account or advertising SDK.
 
-## Local build
+## Current release inputs —2026-12-06
 
-Open `ClearKeep.xcodeproj`. Debug builds intentionally disable signing and use explicit `com.example...` placeholders. An unsigned CI compile is:
+- Bundle com.upupdays.stillmint; Apple Team Q83X7B225C; version1.3/build16. project.yml and Stillmint.xcodeproj share these inputs. Do not increment blindly: check ASC version/build uniqueness before upload.
+- Lifetime non-consumable for new sales: com.upupdays.stillmint. Verified, unrevoked legacy com.clearkeep.lifetime purchases remain entitlement-only compatible.
+- Free lifetime-cumulative allowances: 100 confirmed ordinary deletions, 20 saved/refetch-verified full video compressions and 5 completed ZIP archives. No daily reset. Samples/failure/cancel/unverified operations do not consume completed-use allowance. Lifetime unlocks unlimited eligible use of all three, subject to device/storage/protection constraints.
+- Website https://stillmint.upupdays.com ; email elber19960712@gmail.com. CK_WEBSITE_URL configures the HTTPS origin; LegalLinks derives /{language}/{privacy|terms|support}/ and /{language}/. Do not restore obsolete per-page URL build keys.
+- Native and website languages: en, zh-Hans, de, es, fr, ja, ko. App language follows iOS app/preferred language, unsupported resources fall back to English. StoreKit uses Apple's localized displayPrice. Seven store localizations are optional.
 
-```sh
-xcodebuild -project ClearKeep.xcodeproj -scheme ClearKeep -configuration Release -sdk iphoneos -destination 'generic/platform=iOS' CODE_SIGNING_ALLOWED=NO build
-```
+## Build and configuration checks
 
-`ClearKeep.storekit` contains a local US Lifetime Unlock fixture ($19.99 is test pricing, not the final sale price). `ClearKeepStoreKit` is a separate test scheme/host containing this resource; the shipping app and default unit/E2E schemes do not include or activate it.
-
-Implemented free tier: 100 on-device lifetime-cumulative confirmed ordinary deletions with no byte cap, plus a separate 10 lifetime-cumulative successful full video compressions. Durable deletion confirmation is settled once using a journal and quota operation marker. An unproven interrupted/error outcome is paused, never automatically deleted again or charged just because IDs are absent; the user may explicitly close it as unverified without resetting allowance. Compression counts only after validation, Photos save, and refetch confirmation; preview/failure/cancel/save failure/`pendingVerification` do not count. There are no commercial duration/input-size/resolution/daily compression limits. Lifetime permanently unlocks unlimited cleanup and compression. Implementation is a Beta candidate, not proof that the release gates below are complete.
-
-Each distinct verified compression job counts once, including a new job for the same source with different parameters; retrying the same operation ID is idempotent. Keep both is the default. Exact source cleanup for a verified output does not use ordinary deletion quota, but only after a separate protected operation ledger revalidates the source/output mapping and output availability. This mapping is never stored in Activity history. Missing output/mapping or protected source means no exemption.
-
-## Automated tests
+Open Stillmint.xcodeproj. project.yml is the generation source and must stay aligned with published identity/version, deployment and signing inputs. A Team ID is public metadata; credentials/certificates/profiles remain outside source. No xcodegen regeneration is required for normal builds.
 
 ```sh
-scripts/run-tests.sh unit      # Default unit/hosting tests, no StoreKitTest configuration
-scripts/run-tests.sh e2e       # 12 production-UI journeys with explicit DEBUG Photos/I/O fixtures
-scripts/run-tests.sh storekit  # 9 real StoreKit cases, including one separate session-control diagnostic
-scripts/run-tests.sh all       # Unit -> StoreKit -> E2E; stops at any failure
+xcodebuild -project Stillmint.xcodeproj -scheme Stillmint -configuration Release -sdk iphoneos -destination 'generic/platform=iOS' CODE_SIGNING_ALLOWED=NO build
+python3 scripts/check-release-readiness.py --config docs/release/release-config.owner-input.json --app /absolute/path/Stillmint.app --check-urls
+python3 scripts/test_release_readiness.py
 ```
 
-Runners prefer `CK_SIMULATOR_ID`; otherwise they find a booted/available iPhone Simulator and boot it without erasing data. `CK_UNIT_RESULT`, `CK_STOREKIT_RESULT`, and `CK_E2E_RESULT` set unique `.log`/`.xcresult` prefixes. Xcode with an installed iOS Simulator runtime is required. Run suites serially against one device. The StoreKit runner uses local simulator ad-hoc development signing (no paid developer account); only its separate test host enables `get-task-allow`. Default Debug and shipping signing settings are unchanged.
+The read-only release preflight inspects resolved identity/version, CKWebsiteURL,28 public localized routes and fixture/manifest presence. It never signs/uploads, contacts ASC or certifies external gates; exit1/G4 BLOCKED is intentional while owner/runtime evidence is external. Unknown owner legal/contact fields remain null until provided. See AppStore/owner-input.md.
 
-**Release and StoreKit status, 2026-10-25: BLOCKED, not ready for submission.** Latest local StoreKit suite: 6 passed / 3 failed / 0 skipped. The original eight cases remain 5 passed / 3 failed; the ninth is a separate official session-control diagnostic and does not replace production purchase. Direct verified purchase, fresh restore, and refund remain unverified; strict assertions are retained. Thus `all` currently reports failure at StoreKit. Latest source-workspace regression: unit/integration/hosting 140 total (139 passed, 1 actual Photos authorization-dependent test skipped), E2E 12 passed, unsigned Release build succeeded. See [validation scope and remaining gates](docs/release/validation-status-2026-10-25.md). These are recorded source-workspace results, not a claim that this repository has already passed CI, signed-device testing, or App Store review.
+```sh
+scripts/run-tests.sh unit -testLanguage en -testRegion US
+scripts/run-tests.sh e2e -testLanguage en -testRegion US
+scripts/run-tests.sh storekit
+```
 
-## Required release configuration
+Use isolated DerivedData and a dedicated simulator. Suites must not compete for a device. ClearKeep.storekit belongs only to the separate StillmintStoreKit host, not the shipping app. Local StoreKit tests are not real ASC/Sandbox purchase evidence.
 
-Before archiving, replace all `CK_*` placeholder values in Release build settings (and keep `project.yml` synchronized):
+## Evidence boundaries
 
-- `CK_BUNDLE_ID`: final registered App ID
-- `DEVELOPMENT_TEAM`: owner's Apple team
-- `CK_LIFETIME_PRODUCT_ID`: App Store Connect Non-Consumable Lifetime Unlock
+Nov29 actual ASC evidence established the existing lifetime product, US$19.99 and174 selected IAP regions excluding CHN, valid PaidApps/bank/tax/810 and internal-only TestFlight1.3(14). It did not establish production review readiness. Internal Testing Only14 cannot be submitted to App Review. Current ASC fields and unique upload number require fresh owner login; this session does not update them.
 
-Legacy Pass/Annual IDs may remain internal only for verified-entitlement compatibility. They must not be requested for sale or shown in purchase UI.
-- `CK_PRIVACY_POLICY_URL`, `CK_TERMS_URL`, and `CK_SUPPORT_URL`: verified public HTTPS pages
-- `CK_MARKETING_VERSION` and `CK_BUILD_NUMBER`
+Dec05 earlier functional snapshot recorded290 distinct safe unit cases,7 simulator UI cases and selected real-device ZIP/media/data-preservation checks with explicit limitations. Later policy-link changes had6 targeted unit cases and42 simulator link opens; neither set is a claim of current whole-app certification. Older documents such as docs/release/submission-validation-2026-10-28.md and docs/localization-validation-2026-11-01.md remain historical; old failures are not current test results.
 
-Release permits automatic signing; it deliberately does not contain a team, certificate, profile, secret, or claimed final bundle ID.
+## Before submission
 
-## Verification before upload
+Follow AppStore/release-checklist.md and AppStore/review-runbook.md. Preserve ordinary review decisions across rescan group changes; verify final candidate full Photos/video/ZIP flows, permissions/iCloud/low-space interruption, real Sandbox purchase/restore/revocation and quota safety. Build a complete current device archive, distribute normally to App Store Connect and verify processing/TestFlight. Development archive signing may be resigned during distribution.
 
-1. Run unit tests and a signed Release build on a physical iPhone.
-2. Test Photos access: Full, Limited, denied, changed during review, iCloud-only/skipped, cancellation, successful and partial deletion.
-3. Test StoreKit Sandbox: lifetime purchase, cancel, pending/Ask to Buy, restore, refund/revocation, interrupted transaction, reinstall and device change; verify legacy entitlements remain compatible without being offered for sale.
-4. Complete the accessibility/device matrix: smallest supported iPhone, largest Dynamic Type, VoiceOver, Increase Contrast, Dark Mode, Reduce Motion. v1 is portrait-only.
-5. Benchmark 10k and 50k local/iCloud-heavy libraries and record duration, peak memory, battery/thermal state, cancellation latency, skipped count, and the 500-item exact-hash budget behavior.
-6. Archive, run Organizer validation, upload to TestFlight, and smoke-test the processed build.
+Finalize accurate store screenshots, metadata, owner name/phone/copyright, privacy/dependency audit, age/digitalgoods/export questionnaires, trader status and selected app countries. First Non-Consumable must accompany a new app-version review. No repository document or unsigned build guarantees App Review approval.
 
-See `AppStore/review-runbook.md` and `AppStore/release-checklist.md`. No source-only build can replace signed-device, App Store Connect, TestFlight, legal, or trademark validation.
+## Website source
+
+The current seven-language official website source is in [web/stillmint-website](web/stillmint-website/README.md). Build and verify it with `node web/stillmint-website/scripts/build.mjs` and `node web/stillmint-website/scripts/check.mjs`. The static `dist/assets` inputs are intentionally versioned; no hosting credentials are included.
+
+## Current limitations
+
+The paid-download-to-free transition discussed on 2026-12-08 is not implemented in this snapshot. Current permanent entitlements recognize verified lifetime In-App Purchases, not a historical paid app download. Publishing source does not change App Store pricing or grant that missing entitlement. Dated submission packs and validation reports remain historical evidence and can reference earlier builds or SKUs; use the current project configuration for builds.

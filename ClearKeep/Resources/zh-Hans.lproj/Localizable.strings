@@ -1,0 +1,684 @@
+"Select these items" = "勾选这些项";
+"Select these copies" = "勾选这些副本";
+"Unmarked items are kept for now. Marked items stay selected." = "未勾选的内容暂时保留，已勾选的内容会保持选中。";
+"Only this group. Kept and protected items are not marked." = "仅勾选当前组，保留项和保护项不会选中。";
+"Organize photos and videos" = "整理照片和视频";
+"Find duplicates and make smaller videos. You choose what to remove." = "找出重复内容，把视频变小。删哪些，由你决定。";
+"Organize photos" = "整理照片";
+"Duplicates, similar photos, screenshots" = "重复照片、相似照片和截图";
+"Organize videos" = "整理视频";
+"Duplicates, similar videos, recordings, large videos" = "重复视频、相似视频、录屏和大视频";
+"Compress videos" = "压缩视频";
+"Save a smaller copy. Keep the original." = "保存更小的副本，原视频保留。";
+"Organize" = "整理";
+"History" = "记录";
+"Free remaining" = "免费剩余";
+"Free deletions remaining" = "还可免费删除";
+"Free video compressions remaining" = "还可免费压缩视频";
+"Lifetime totals. No automatic charges." = "累计免费额度，不会自动收费。";
+"View permanent unlock" = "查看永久解锁";
+"Unlimited access" = "已解锁，不限次数";
+"Some items still need checking." = "还有内容未检查。";
+"No matches in this scan. Your library may still contain other items." = "本轮没有找到匹配内容，不代表相册中没有其他内容。";
+"No matching items in this scan" = "本轮没有找到匹配内容";
+"Change organizing category?" = "切换整理分类？";
+"Your current choices will be cleared, but nothing will be deleted." = "会清除当前选择，但不会删除任何内容。";
+"Keep current choices" = "保留当前选择";
+"Clear choices and continue" = "清除选择并继续";
+"Read-only QA: synthetic media only." = "只读测试版：仅使用合成素材。";
+"This test app does not read your personal photo library." = "这个测试版不会读取你的个人相册。";
+"Finding items to organize…" = "正在查找可整理的内容…";
+"View deep scan" = "查看深度扫描";
+"Current choices" = "当前选择";
+"Choose a category to start." = "选一个分类开始整理。";
+"Exact copies have the same content. Similar items need your review." = "完全重复的内容相同；相似内容请先查看再决定。";
+"Mark the items you do not want to keep." = "勾选你不想保留的内容。";
+"Only this batch. Kept and protected items are not marked." = "仅勾选当前批次，保留项和保护项不会选中。";
+"Keep" = "保留";
+"Protected" = "已保护";
+"iPhone asks you to confirm before deleting." = "删除前，iPhone 还会请你确认。";
+"Back to change selection" = "返回修改选择";
+"Only confirmed ordinary deletions use your allowance. A compressed-copy exemption is checked again before deleting." = "仅成功确认的普通删除会使用额度；压缩副本的原片豁免会在删除前再次核验。";
+"Your original video is kept. One use is counted only after the full copy is saved and verified." = "原视频会保留，完整副本成功保存并核验后才计 1 次。";
+"Compression quality" = "压缩画质";
+"Preview for free" = "免费预览";
+"You are already unlocked." = "你已经解锁。";
+"Temporary access is active." = "限时权益当前有效。";
+"Recovery guide" = "误删找回指南";
+" (estimated)" = "（估算）";
+" (measured)" = "（实测）";
+"%@ %@" = "%@ %@";
+"%@ confirmed · %@ unchanged" = "%@ 项已确认 · %@ 项未更改";
+"%@ deleted · %@ unchanged · estimated removed media %@" = "已删除 %@ 项 · %@ 项未更改 · 已移除媒体估算大小 %@";
+"%@ remaining in this batch · %@ completed" = "本批剩余 %@ 项 · 已完成 %@ 项";
+"%@ sec · estimated %@" = "%@ 秒 · 估算 %@";
+"%@ × %@ · estimated %@" = "%@ × %@ · 估算 %@";
+"%@, %@, estimated %@" = "%@，%@，估算 %@";
+", %@" = "，%@";
+"A Photos save may have completed, but its exact copy could not be recorded. No allowance was used. Check Photos; Stillmint will not save again or delete the original automatically." = "可能已保存到“照片”，但无法记录确切的副本。未消耗额度。请检查“照片”；Stillmint 不会再次保存或自动删除原件。";
+"A previous Photos save still needs verification. Check its status before exporting another video. A copy may already exist in Photos." = "上一次保存到“照片”的结果仍需核验。导出其他视频前请检查状态；“照片”中可能已有副本。";
+"A previous cleanup needs verification. No media will be deleted again. Verification is always free." = "上一次清理结果需要核验。不会再次删除媒体。核验始终免费。";
+"Activity" = "操作记录";
+"Activity could not be cleared safely. Please try again." = "无法安全清除操作记录，请重试。";
+"Activity could not be read. Clear the unreadable history explicitly before new operations." = "无法读取操作记录。开始新操作前，请明确清除无法读取的记录。";
+"Activity must be readable before starting a new operation." = "开始新操作前必须能够读取操作记录。";
+"Album" = "相册";
+"Albums and recent media" = "相册与近期媒体";
+"All" = "全部";
+"All statuses" = "全部状态";
+"Allowances are lifetime totals. Supported formats, available storage and protection rules still apply." = "免费额度为累计总额。仍受支持格式、可用存储空间和保护规则限制。";
+"Analyzed on your iPhone" = "在你的 iPhone 上分析";
+"Another compression is in progress." = "另一项压缩正在进行。";
+"Balanced" = "均衡";
+"Batch %@ of %@" = "第 %@ 批，共 %@ 批";
+"Batch size" = "每批数量";
+"Buy Lifetime Unlock · %@" = "购买永久解锁 · %@";
+"Cancel current export" = "取消当前导出";
+"Cancelled" = "已取消";
+"Capture date unknown" = "拍摄日期未知";
+"Changed your mind?" = "改变主意了？";
+"Checking accessible media on this iPhone…" = "正在找可以整理的照片和视频…";
+"Checking purchases…" = "正在检查购买记录…";
+"Choose Photo Access" = "选择照片访问权限";
+"Choose which photos Stillmint can review" = "选择 Stillmint 可以分析的照片";
+"Choosing a keeper does not select any photo for deletion." = "选择保留照片不会将任何照片选为待删除。";
+"Cleanup" = "清理";
+"Cleanup complete" = "清理完成";
+"Cleanup verification" = "清理结果核验";
+"Cleanup verification is pending. No deletion will be repeated. Retry for free. If the result cannot be proven, you may explicitly close it as unverified without changing your allowance." = "清理结果待核验，不会重复删除。可免费重试。若结果无法证实，你可明确将其关闭为未经核实，额度不会改变。";
+"Cleanup · %@" = "清理 · %@";
+"Clear activity history" = "清除操作记录";
+"Clear history" = "清除记录";
+"Clear local activity history?" = "清除本机操作记录？";
+"Close" = "关闭";
+"Close capture time" = "拍摄时间相近";
+"Close unverified cleanup" = "关闭未经核实的清理";
+"Compare" = "比较";
+"Compare before deciding" = "比较后再决定";
+"Compare photos" = "比较照片";
+"Compare with reference" = "与参考照片比较";
+"Complete Batch" = "完成此批";
+"Completed" = "已完成";
+"Completed compression results could not be restored to Activity. Your saved copies and originals are unchanged." = "已完成的压缩结果无法恢复到操作记录。已保存的副本和原件未改变。";
+"Compress and save new copy" = "压缩并保存新副本";
+"Compress video" = "压缩视频";
+"Compression" = "压缩";
+"Compression records could not be read safely." = "无法安全读取压缩记录。";
+"Compression records could not be verified. No new export will start until they can be read safely." = "无法核验压缩记录。在可安全读取记录前，不会开始新导出。";
+"Compression was cancelled. Your original is unchanged." = "压缩已取消，原件未改变。";
+"Compression was interrupted. Your original is unchanged. Start a new export when ready." = "压缩被中断，原件未改变。准备好后可开始新的导出。";
+"Compression · %@" = "压缩 · %@";
+"Confirmed" = "已确认";
+"Confirmed cleanup and compression results appear here. Your media stays in Photos." = "已确认的清理和压缩结果会显示在这里。媒体仍保存在“照片”中。";
+"Content checks are partial. Exact duplicate checking is limited to up to 500 new metadata-matched photos per scan; results are not a complete library analysis." = "内容检查尚不完整。每次扫描最多对 500 张新发现且元数据匹配的照片进行完全重复检查，结果并非全库分析。";
+"Continue to Photo Access" = "继续选择照片权限";
+"Create free short preview" = "免费生成短预览";
+"Create smaller copies while keeping originals. 10 successful compressions are free; previews never use allowance." = "制作更小的副本并保留原件。可免费成功压缩 20 次；预览始终不消耗额度。";
+"Current keeper" = "当前保留项";
+"Delete summary" = "删除确认摘要";
+"Deleted items move to Recently Deleted in Photos, where Apple may keep them for up to 30 days unless you remove them sooner." = "删除的项目会移至“照片”的“最近删除”。除非你提前移除，Apple 可能最多保留 30 天。";
+"Deletion canceled" = "删除已取消";
+"Deselect" = "取消选择";
+"Done" = "完成";
+"Estimated %@" = "估算 %@";
+"Estimated candidate size: %@. Review before deciding what to remove." = "候选内容估算大小：%@。请检查后再决定删除哪些内容。";
+"Estimated potential savings · original may still be kept" = "预计可节省空间 · 原件可能仍保留";
+"Estimated removed media" = "已移除媒体的估算大小";
+"Estimated source size" = "原视频估算大小";
+"Exact duplicate content checks: %@ of %@ fingerprinted; %@ still unverified. Up to %@ new checks per scan. This is not a complete library analysis." = "完全重复内容检查：已生成 %@ 的指纹，共 %@；%@ 仍待核验。每次扫描最多新增 %@ 次检查。这并非全库分析。";
+"Exact duplicate group" = "完全重复组";
+"Exact duplicates" = "完全重复";
+"Exporting" = "正在导出";
+"Failed" = "失败";
+"Finishing saved-copy verification. Your original is kept." = "正在完成已保存副本的核验。原件会保留。";
+"Fixture observations" = "测试场景观察值";
+"Free allowance could not be saved. Further deletion is disabled." = "无法保存免费额度，已停用后续删除。";
+"Free allowance could not be verified" = "无法核验免费额度";
+"Free allowance could not be verified. Deletion is disabled." = "无法核验免费额度，已停用删除。";
+"Free includes 100 confirmed deletions and 10 successful video compressions. Safety, protection, previews and recovery stay free." = "免费包含累计删除 100 项素材、成功压缩 20 次视频和创建 5 次 ZIP 压缩包。安全、保护、预览与恢复功能保持免费。";
+"Full Photo Access is needed to verify complete album membership." = "需要全部照片访问权限才能核验完整的相册归属。";
+"Full Photo Access: results cover currently accessible media and are suggestions for review." = "全部照片访问：结果覆盖当前可访问媒体，仅供检查参考。";
+"Full Photos access confirms the saved copy is no longer present. No free compression was used. Your original is unchanged; you can start a new compression." = "全部照片权限下已确认保存的副本不再存在。未消耗免费压缩次数。原件未改变，可重新压缩。";
+"Groups match close capture times, proportions and local visual features. Suggestions are not a quality guarantee. Compare before deciding; nothing is preselected." = "分组依据相近的拍摄时间、比例和本机视觉特征。建议不保证质量优劣。请比较后再决定；不会预选任何项目。";
+"Help" = "帮助";
+"Higher quality" = "较高画质";
+"Higher resolution" = "分辨率更高";
+"History is stored only on this iPhone. Clearing it does not reset allowances, protection or compression proofs." = "操作记录仅保存在此 iPhone 上。清除记录不会重置额度、保护设置或压缩凭据。";
+"If an active album rule cannot be verified, cleanup is paused. Changing rules starts a new review with no delete selections." = "若无法核验已启用的相册规则，清理将暂停。更改规则会开始新的检查，不保留待删除选择。";
+"Interrupted" = "已中断";
+"Interrupted compression records could not be recovered safely." = "无法安全恢复中断的压缩记录。";
+"Items may remain in Recently Deleted. This is not a measurement of device space freed." = "项目可能仍在“最近删除”中。这里并非设备已释放空间的实测值。";
+"Keep the moment. Make a smaller copy." = "留住瞬间，缩小副本。";
+"Know the price before you scan" = "扫描前就了解价格";
+"Large local video" = "本机大视频";
+"Large videos" = "大视频";
+"Last 30 days" = "最近 30 天";
+"Last 7 days" = "最近 7 天";
+"Last 90 days" = "最近 90 天";
+"Legal" = "法律信息";
+"Legal links must be configured for release." = "发布版本必须配置法律条款链接。";
+"Lifetime Unlock" = "永久解锁";
+"Lifetime Unlock is unavailable. You can still scan and preview." = "暂时无法购买永久解锁，你仍可扫描和预览。";
+"Lifetime Unlock: %@ · One-time purchase" = "永久解锁：%@ · 一次性购买";
+"Lifetime · unlimited compression" = "永久解锁 · 无限压缩";
+"Limited Access · Manage Access" = "部分访问权限 · 管理权限";
+"Limited Photo Access: only photos and videos you allowed are included. Other library items are not analyzed." = "只查看你允许的照片和视频，不分析图库里的其他内容。";
+"Loading App Store prices…" = "正在加载 App Store 价格…";
+"Loading products…" = "正在加载商品…";
+"Make space without guessing." = "给相册腾点空间";
+"Manage Photo Access" = "管理照片访问权限";
+"Marks this item for the Photos deletion confirmation" = "将此项标记为待“照片”确认删除";
+"Measured file size difference · original may still be kept" = "文件大小差实测值 · 原件可能仍保留";
+"Measured output size" = "输出文件实测大小";
+"Measured source size" = "原视频实测大小";
+"Media unavailable" = "媒体不可用";
+"Media with an unknown capture date stays protected while this rule is on." = "此规则开启时，拍摄日期未知的媒体也会保持受保护。";
+"Metadata checked: %@ of %@" = "已检查元数据：%@，共 %@";
+"Metadata checked: %@ of %@." = "已检查元数据：%@，共 %@。";
+"No authorized videos" = "没有已授权的视频";
+"No manually protected items" = "没有手动保护的项目";
+"No matching activity" = "没有匹配的操作记录";
+"No matching photos or videos were found in the library you allowed." = "在你允许访问的图库中，未找到符合条件的照片或视频。";
+"No reliable quality preference. Compare before deciding." = "无法可靠判断画质优劣，请比较后再决定。";
+"No space savings" = "没有节省空间";
+"No subscription or recurring charge." = "无订阅，无周期性收费。";
+"Not Now" = "暂时不用";
+"Nothing is selected automatically." = "不会替你勾选要删除的内容。";
+"Nothing to review" = "没有待检查内容";
+"Nothing was deleted" = "未删除任何内容";
+"OK" = "好";
+"Off" = "关闭";
+"On-device scan" = "本机扫描";
+"One-time purchase. Unlimited cleanup and full video compression forever. No subscription or recurring charge." = "一次性购买，永久解锁无限清理和完整视频压缩。无订阅，无周期性收费。";
+"Open %@ full preview" = "打开 %@ 的完整预览";
+"Open %@ full-size preview" = "打开 %@ 的全尺寸预览";
+"Open Settings" = "打开设置";
+"Open the Photos app, then go to Albums › Recently Deleted to review or recover items Apple still retains." = "打开“照片”App，前往“相册 › 最近删除”，查看或恢复 Apple 仍保留的项目。";
+"Opens a full-size preview" = "打开全尺寸预览";
+"Operation details" = "操作详情";
+"Operation type" = "操作类型";
+"Operation · %@" = "操作 · %@";
+"Original" = "原件";
+"Output quality" = "输出画质";
+"Partial" = "部分完成";
+"Pause Scan" = "暂停扫描";
+"Pause this album rule" = "暂停此相册规则";
+"Payment is charged once to your Apple Account after confirmation." = "确认后将通过你的 Apple 账户一次性扣款。";
+"Pending verification" = "待核验";
+"Photo" = "照片";
+"Photo A" = "照片 A";
+"Photo B" = "照片 B";
+"Photo access" = "照片访问权限";
+"Photo access changed. Start a new review with the current scope." = "照片访问权限已改变，请按当前范围重新检查。";
+"Photo access has not been granted. Nothing outside your permission will be analyzed." = "尚未获得照片访问权限。不会分析权限范围以外的内容。";
+"Photo access is off, so saved review progress was cleared." = "照片访问权限已关闭，因此已清除保存的检查进度。";
+"Photo access is off." = "照片访问权限已关闭。";
+"Photo access is off. Grant access before reviewing current results." = "照片访问权限已关闭。请授权后再检查当前结果。";
+"Photo analysis happens on this iPhone. Stillmint does not upload your photos or videos." = "照片分析在此 iPhone 上进行。Stillmint 不会上传你的照片或视频。";
+"Photo analysis stays on this iPhone. Limited Access works; Full Access lets you review more of your library." = "照片分析在此 iPhone 上进行。支持部分照片访问；允许全部访问可检查更多图库内容。";
+"Photos" = "照片";
+"Potential file size difference: %@%@" = "可能的文件大小差：%@%@";
+"Prefer %@ as keeper" = "优先保留 %@";
+"Prefer %@ as keeper without selecting deletion" = "优先保留 %@，不选择删除";
+"Preparing preview" = "正在准备预览";
+"Preparing video" = "正在准备视频";
+"Preview" = "预览";
+"Preview %@" = "预览 %@";
+"Privacy Policy" = "隐私政策";
+"Protect recent media" = "保护近期媒体";
+"Protected Items" = "受保护项目";
+"Protected album unavailable" = "受保护相册不可用";
+"Protected albums" = "受保护相册";
+"Protected item" = "受保护项目";
+"Protected items couldn’t be loaded. Deletion is disabled to keep them safe." = "无法加载受保护项目。为保障安全，已停用删除。";
+"Protected items couldn’t be reconciled. Deletion is disabled to keep them safe." = "无法核对受保护项目。为保障安全，已停用删除。";
+"Protected · Unlock" = "已保护 · 解除保护";
+"Protection changed. Start a fresh review; no deletion choices were carried over." = "保护状态已改变。请重新检查，先前的删除选择未被保留。";
+"Protection couldn’t be removed." = "无法解除保护。";
+"Protection couldn’t be saved. This item was not skipped." = "无法保存保护设置，未跳过此项。";
+"Protection or access changed. Review the original again." = "保护状态或访问权限已改变，请重新检查原件。";
+"Protection rules" = "保护规则";
+"Protection rules cannot be fully checked. Manage rules in Settings before cleanup." = "无法完整核验保护规则。清理前请在“设置”中管理规则。";
+"Protection rules changed. Start a new review to use the updated rules." = "保护规则已改变，请开始新检查以应用最新规则。";
+"Protection rules could not be loaded. Cleanup is paused to keep your media safe." = "无法加载保护规则。为保障媒体安全，已暂停清理。";
+"Protection rules could not be saved. Cleanup is paused." = "无法保存保护规则，已暂停清理。";
+"Protection rules could not be verified. Start a new review after resolving them." = "无法核验保护规则。解决问题后请重新检查。";
+"Protection rules must be verified before starting a new batch." = "开始新批次前必须先核验保护规则。";
+"Purchase canceled." = "购买已取消。";
+"Purchase canceled. Your selections are still here." = "购买已取消，你的选择仍保留。";
+"Purchase could not be verified." = "无法验证购买。";
+"Purchase did not complete." = "购买未完成。";
+"Purchase did not complete. Your selections are still here." = "购买未完成，你的选择仍保留。";
+"Purchase is pending approval." = "购买待批准。";
+"Purchases" = "购买";
+"Purchases are unavailable. You can still scan and preview." = "暂时无法购买，你仍可扫描和预览。";
+"Purchases are up to date." = "购买记录已更新。";
+"Purchasing…" = "正在购买…";
+"Ready to save" = "可保存";
+"Recent media" = "近期媒体";
+"Recommended first batch" = "建议从这里开始";
+"Recovery: Open Photos › Recently Deleted to recover items Apple still retains." = "恢复：打开“照片 › 最近删除”，可恢复 Apple 仍保留的项目。";
+"Reference photo" = "参考照片";
+"Remove from deletion" = "从待删除中移除";
+"Remove protection" = "移除保护";
+"Requested" = "请求数量";
+"Requesting photo access" = "正在请求照片访问权限";
+"Rescan Library" = "重新扫描图库";
+"Restore Purchases" = "恢复购买";
+"Restore purchases failed." = "恢复购买失败。";
+"Restore result: %@" = "恢复结果：%@";
+"Restore was canceled." = "恢复已取消。";
+"Restoring…" = "正在恢复…";
+"Resume Scan" = "继续扫描";
+"Resume review" = "继续上次整理";
+"Retry cleanup verification" = "重试清理核验";
+"Retry saved-copy verification" = "重试已保存副本核验";
+"Returns to the deletion summary with unchanged items still selected" = "返回删除摘要，未更改的项目仍保持选中";
+"Returns to the welcome screen without requesting access" = "返回欢迎页，不请求权限";
+"Review" = "整理";
+"Review Again" = "重新检查";
+"Review Results" = "检查结果";
+"Review Selection" = "检查所选项目";
+"Review Unchanged Items" = "检查未更改项目";
+"Review at your pace" = "按自己的节奏检查";
+"Review before deleting" = "删除前请检查";
+"Review candidates" = "检查候选内容";
+"Review candidates are ready" = "候选内容已准备好";
+"Review original for deletion" = "检查原件并决定是否删除";
+"Review progress couldn’t be restored. Deletion is disabled until a new review starts." = "无法恢复检查进度。在开始新检查前，删除已停用。";
+"Review progress couldn’t be saved. Deletion is disabled." = "无法保存检查进度，已停用删除。";
+"Review similar photos carefully" = "请仔细检查相似照片";
+"Review updated" = "检查内容已更新";
+"Safety, protection, previews and recovery are always free." = "安全、保护、预览与恢复功能始终免费。";
+"Sample size does not measure whole-video savings." = "样片大小不能用于衡量整段视频可节省的空间。";
+"Saved and verified · Keep both" = "已保存并核验 · 两份都保留";
+"Saved review progress couldn’t be cleared. Deletion is disabled." = "无法清除保存的检查进度，已停用删除。";
+"Saving" = "正在保存";
+"Scan and preview for free. Delete 100 items and successfully compress 10 videos free, with no size or duration limits." = "免费扫描与预览。可累计免费删除 100 项素材、成功压缩 20 次视频并创建 5 次 ZIP 压缩包，不限制大小或时长。";
+"Scan paused" = "扫描已暂停";
+"Scan your library or manage Photo Access." = "扫描图库或管理照片访问权限。";
+"Screen recordings" = "录屏";
+"Screenshots" = "截屏";
+"Screenshots or recordings to review" = "待检查的截屏或录屏";
+"Select" = "选择";
+"Select for deletion" = "选为待删除";
+"Selected" = "已选";
+"Settings" = "设置";
+"Sharper image" = "图像更清晰";
+"Similar group %@ of %@ · %@" = "相似组 %@，共 %@ 组 · %@";
+"Similar photos" = "相似照片";
+"Similar proportions" = "比例相似";
+"Size comparison unavailable" = "无法比较大小";
+"Skip & protect" = "跳过并保护";
+"Smaller" = "更小文件";
+"Some items couldn’t be deleted" = "部分项目无法删除";
+"Source dimensions, higher quality" = "保留原始尺寸，较高画质";
+"Start On-device Scan" = "开始本机扫描";
+"Start over" = "重新开始";
+"Status" = "状态";
+"Stillmint finds photos and videos worth reviewing. Nothing is selected or deleted without you." = "Stillmint 帮你找出值得检查的照片和视频，未经你选择不会选中或删除任何内容。";
+"Success" = "成功";
+"Suggested keeper" = "建议保留";
+"Support & Feedback" = "支持与反馈";
+"Support contact is not configured in this build." = "此版本尚未配置支持联系方式。";
+"Terms of Use" = "使用条款";
+"The compressed video could not be saved to Photos. No free compression was used." = "无法将压缩视频保存到“照片”，未消耗免费压缩次数。";
+"The compressed video did not pass validation. Your original is unchanged." = "压缩视频未通过验证，原件未改变。";
+"The compression result is in Activity; its delivery acknowledgement will be retried on restart." = "压缩结果已在操作记录中；重启时将重试确认记录已送达。";
+"The original is always kept. Export quality depends on the source; compression is not lossless." = "原件始终保留。导出画质取决于源视频，压缩并非无损。";
+"The original is kept by default. Keeping both can use more storage." = "默认保留原件。两份都保留可能占用更多空间。";
+"The result cannot be proven. Closing records it as unverified, changes no allowance and deletes nothing. Confirmed cleanups still count normally." = "无法证实结果。关闭后将记录为未经核实，不改变额度，也不删除任何内容。已确认的清理仍正常计入额度。";
+"The saved copy could not be verified. Original cleanup allowance is unavailable." = "无法核验已保存副本，暂不能使用原件清理免额权益。";
+"The saved-copy record could not be prepared, so no video resource was added to Photos. No free compression was used. Please try again when storage is available." = "无法准备副本记录，因此未向“照片”添加视频资源，未消耗免费压缩次数。请在存储空间可用时重试。";
+"The scan stopped. Retry when you’re ready." = "扫描已停止，准备好后可重试。";
+"The unverified cleanup was closed. Start a fresh review; no deletion choices were carried over." = "已关闭未经核实的清理。请重新检查，先前的删除选择未被保留。";
+"The video changed while it was being prepared. Review it and try again." = "视频在准备期间发生改变，请检查后重试。";
+"The video could not be exported. Your original is unchanged." = "无法导出视频，原件未改变。";
+"There is not enough temporary storage to export safely." = "临时存储空间不足，无法安全导出。";
+"This compression operation could not be found." = "找不到此压缩操作。";
+"This original is protected or unavailable." = "此原件受保护或不可用。";
+"Cleanup is unavailable right now. You can still review your items." = "暂时无法清理，你仍可以查看已选项目。";
+"This selection needs ordinary deletion allowance because a compressed copy could not be verified, or your free allowance is exhausted." = "由于压缩副本无法核验，此选择需要普通删除额度；也可能是免费额度已用完。";
+"This video format is not supported for safe compression on this device." = "此设备不支持对此视频格式进行安全压缩。";
+"This video is not available locally. Download it in Photos and try again." = "此视频不在本机。请在“照片”中下载后重试。";
+"This video is protected. Review its protection rules before creating a full compressed copy." = "此视频已受保护。生成完整压缩副本前，请检查保护规则。";
+"Unchanged" = "未更改";
+"Unlock %@, protected" = "解除 %@ 的保护，当前受保护";
+"Unlock to delete these items" = "解锁以删除这些项目";
+"Untitled album" = "未命名相册";
+"Unverified cleanup closed by you. Some media may have been deleted, but the result could not be proven. No deletion was repeated and no allowance was added or reset." = "你已关闭未经核实的清理。部分媒体可能已删除，但结果无法证实。没有重复删除，也未增加或重置额度。";
+"Up to 1080p" = "最高 1080p";
+"Up to 720p" = "最高 720p";
+"Updated review progress couldn’t be saved. Deletion is disabled." = "无法保存更新后的检查进度，已停用删除。";
+"Validating" = "正在验证";
+"Verified" = "已核验";
+"Verifying…" = "正在核验…";
+"Video" = "视频";
+"Video compression" = "视频压缩";
+"Video preview unavailable · inspect before deciding" = "视频预览不可用 · 请检查后再决定";
+"Visual feature match" = "视觉特征匹配";
+"Waiting for Photos…" = "正在等待“照片”…";
+"Worth reviewing" = "值得检查";
+"You edited this photo" = "你编辑过此照片";
+"You favorited this photo" = "你收藏了此照片";
+"Your 10 free successful video compressions have been used. Lifetime unlocks unlimited compression." = "已用完 20 次免费成功视频压缩。永久解锁后可无限压缩。";
+"Your library changed" = "图库已改变";
+"Your library changed. Review again before deleting." = "图库已改变，请重新检查后再删除。";
+"Your original is still kept. Device space has not necessarily increased." = "原件仍保留。设备可用空间不一定增加。";
+"Your photo library changed, and none of the saved review items are still available." = "图库已改变，保存的检查项目均已不可用。";
+"Your photo library changed. The saved review was updated to include only items that are still available." = "图库已改变，保存的检查已更新，仅保留仍可用的项目。";
+"Your preferred keeper. Deletion choices are unchanged." = "这是你优先保留的照片，删除选择未改变。";
+"Your result is shown, but Activity could not be saved. Further operations are paused until history is repaired." = "结果已显示，但无法保存操作记录。在修复记录前，后续操作已暂停。";
+"cancelled" = "已取消";
+"failed" = "失败";
+"partial" = "部分完成";
+"pendingVerification" = "待核验";
+"protected" = "已保护";
+"selected" = "已选";
+"success" = "成功";
+"suggested keeper" = "建议保留";
+"unknown date" = "日期未知";
+
+"Estimated candidates" = "候选内容（估算）";
+
+"Scan details" = "扫描详情";
+
+"Content checks are partial." = "未逐一比对所有照片。";
+"Find similar photos, screenshots, and large videos. You decide what to keep or delete." = "找出相似照片、截图和占空间的视频。哪些要留，你说了算。";
+"Free to start" = "免费开始";
+"Choose what Stillmint can review" = "选择 Stillmint 可以查看的内容";
+"Showing results from your last scan." = "正在显示上次扫描的结果。";
+"Items to review" = "可整理的照片和视频";
+"Review recommended items" = "查看建议";
+"No items are available to review in this scan." = "本次扫描没有可检查的项目。";
+"Refresh suggestions" = "更新整理建议";
+"Your photo library changed. Start a fresh review; no deletion choices were carried over." = "相册有变化，请重新整理。上次勾选要删除的内容不会沿用。";
+"Start organizing" = "开始整理";
+"Your iPhone will ask which photos and videos to share. You can choose just a few." = "iPhone 会询问你允许查看哪些照片和视频。你可以只选一部分。";
+"These are suggestions from your photo library." = "这些是根据你的相册给出的整理建议。";
+"Exact duplicate photos" = "完全重复的照片";
+"Exact duplicate videos" = "完全重复的视频";
+"Similar videos" = "相似视频";
+"Sampled frames look similar. Audio, edits, or other moments can differ. Preview before deciding." = "抽查的画面相似，但声音、剪辑或其他片段可能不同。请先预览再决定。";
+"Items in each group have matching file content. Review the suggested copy before choosing what to delete." = "每组的文件内容完全相同。请先查看建议保留的副本，再决定要删哪一份。";
+"Reference item" = "参考项目";
+"Group %@ of %@ · %@" = "第 %@ 组，共 %@ 组 · %@";
+"Select other items in this group" = "选中本组其余项";
+"This only selects items. Nothing is deleted until you review and confirm." = "此操作只勾选项目。检查并确认前不会删除任何内容。";
+"This item is already protected." = "此项目已受到保护。";
+"Video grouping checks a limited set of videos available on this iPhone. Results may not include every match." = "视频分组只检查这部 iPhone 上部分可用视频，结果不一定包含所有匹配项。";
+"Your preferred keeper." = "你选择保留的项目。";
+"Prefer to keep this video" = "优先保留此视频";
+"Deep scan" = "深度扫描";
+"Check more items available on this iPhone. No iCloud downloads. Keep Stillmint open while it runs." = "检查这部 iPhone 上更多可用项目，不从 iCloud 下载。扫描期间请保持 Stillmint 打开。";
+"Checked" = "已检查";
+"Pending" = "待检查";
+"Unreadable on this iPhone" = "本机无法读取";
+"Outside technical limits" = "超出技术限制";
+"Prepare deep scan" = "准备深度扫描";
+"Start deep scan" = "开始深度扫描";
+"Pause deep scan" = "暂停深度扫描";
+"Resume deep scan" = "继续深度扫描";
+"Cancel deep scan" = "取消深度扫描";
+"Ready to start" = "已准备好，可以开始";
+"Deep scan is running" = "正在深度扫描";
+"Deep scan paused" = "深度扫描已暂停";
+"Check your access and start again" = "请检查访问权限后重新开始";
+"Deep scan ended. Some items may not have been checked." = "深度扫描已结束，部分项目可能未检查。";
+"Select eligible items in this batch" = "选择本批可整理项目";
+"Select other items · keep one per group" = "选择其余项目 · 每组留一份";
+"Counts are checks, not unique items." = "这些数字按检查次数统计，不是不同项目的数量。";
+"No eligible deep scan checks were needed." = "没有需要进行的深度检查。";
+"Planned deep scan checks are complete." = "计划内的深度检查已完成。";
+
+/* Scan refresh and completion feedback */
+"Scan again" = "重新扫描";
+"Showing previous results while checking for updates…" = "正在检查更新，暂时显示上次结果…";
+"Results may be out of date. Scan again to check." = "结果可能已过时，请重新扫描检查。";
+"Last checked: %@" = "最近检查：%@";
+"Run deep scan again" = "重新深度扫描";
+
+/* Candidate choices and explicit deletion scope */
+"1 keeper" = "保留 1 项";
+"Mark for deletion" = "标记待删除";
+"Pending deletion" = "待删除";
+"Kept for now" = "暂时保留";
+"Delete this item" = "删除此项";
+"Opens confirmation for this item. Other pending choices are kept." = "打开此项的删除确认，其他待删选择会保留。";
+"Only this item. Other pending choices are kept." = "仅删除此项，其他待删选择保留。";
+"Only these items. Other pending choices are kept." = "仅删除这些项目，其他待删选择保留。";
+"All pending choices across categories." = "包括所有分类中标记的待删项目。";
+"Canceling here keeps your pending choices. Nothing is deleted." = "返回会保留待删选择，不会删除任何内容。";
+"Resume your saved choices before starting another review." = "开始其他检查前，请先继续已保存的选择。";
+
+"The 720p profile cannot preserve this HDR video. Choose Balanced or Higher quality. Your original is unchanged." = "所选方案无法保留此视频的 HDR。请尝试“较高画质”或取消。原视频保持不变。";
+
+"This video cannot be exported with the selected profile. Try another profile. Your original is unchanged." = "所选档位无法导出此视频，请尝试其他档位。原视频不会改变。";
+
+"HDR color preservation could not be verified. No copy was saved and your original is unchanged." = "无法验证 HDR 色彩是否保留。未保存副本，原视频不会改变。";
+
+"This video's track layout is not supported for safe compression. Your original is unchanged." = "此视频的格式、颜色范围、时间信息或尺寸超出支持的压缩范围。未保存副本，也未扣除免费压缩次数。请尝试本机可用的常规视频，或取消。原视频保持不变。";
+
+"Deep scan compares photos across capture times. Similar videos must have nearly the same length and framing; clips over 10 minutes, trimmed or cropped clips are outside this check." = "深度扫描会跨拍摄时间比较照片。相似视频需时长和画幅接近；超过10分钟、剪辑或裁剪的视频不在此次检查范围内。";
+
+"Comparing photos and videos" = "正在比较照片和视频";
+
+"Quick checks use nearby capture times. Run a deep scan to compare more photos." = "快速检查主要比较拍摄时间接近的照片。运行深度扫描可比较更多照片。";
+
+"Screenshots are organized separately." = "截图会在单独分类中整理。";
+
+"The copy must save at least 5% and 1 MB (1,000,000 bytes). No copy was saved and no free compression was used. Try another profile or cancel. Your original is unchanged." = "副本必须至少节省 百分之五 且达到 1 MB（1,000,000 字节）。未保存副本，也未扣除免费压缩次数。请尝试其他画质方案或取消。原视频保持不变。";
+
+"The original or output file size could not be measured. No copy was saved and no free compression was used. Download the original in Photos and retry, or cancel." = "无法测量原视频或输出文件的大小。未保存副本，也未扣除免费压缩次数。请先在“照片”中下载原视频后重试，或取消。";
+
+"Deep Scan needs a new check because its saved algorithm or coverage cannot be verified. Check your Photos scope, then tap Start or Resume." = "无法验证已保存的算法版本或检查覆盖范围，需要重新深度检查。请确认“照片”的访问范围，然后点按“开始”或“继续”。";
+
+"Copies are saved only when they save at least 5% and 1 MB (1,000,000 bytes). Small videos may not reach this minimum. Free previews do not use an allowance." = "只有至少节省 百分之五 且达到 1 MB（1,000,000 字节）时才保存副本。小视频可能无法达到此门槛。免费预览不扣除次数。";
+
+"Local visual diagnostics" = "本机视觉诊断";
+
+"Record visual comparison counts on this iPhone" = "在此 iPhone 上记录视觉比较计数";
+
+"Off by default. Records algorithm versions, candidate and comparison counts, failures and distance ranges in local logs. No photos, locations or full photo identifiers are recorded or uploaded." = "默认关闭。仅在本机日志记录算法版本、候选数、比较数、失败数和距离区间。不记录或上传照片、位置或完整照片标识符。";
+
+"Recognized members include the keeper. Candidates exclude the keeper. Pending deletion counts only items you selected." = "识别成员包含保留项；候选不含保留项。待删除数仅统计你已选中的项目。";
+
+"Original: %@ · Output: %@ · File size savings: %@" = "原视频：%@ · 输出：%@ · 文件大小节省率：%@";
+
+"Size unavailable" = "大小不可用";
+
+"%@ bytes" = "%@ 字节";
+
+"Source dimensions and frame rate · stronger compression" = "保持原尺寸和帧率 · 较强压缩";
+
+"Source dimensions and frame rate · balanced compression" = "保持原尺寸和帧率 · 均衡压缩";
+
+"Source dimensions and frame rate · gentler compression" = "保持原尺寸和帧率 · 较轻压缩";
+
+"This video cannot use a lower bitrate within the supported quality range. It may already be efficiently encoded. No copy was saved and no free compression was used. Try Higher quality or cancel." = "在支持的画质范围内，此视频无法使用更低的码率，可能已采用高效编码。未保存副本，也未扣除免费压缩次数。请尝试“较高画质”或取消。";
+
+"The copy did not pass the picture-quality check. No copy was saved and no free compression was used. Try Higher quality or cancel." = "副本未通过画质检查。未保存副本，也未扣除免费压缩次数。请尝试“较高画质”或取消。";
+
+"Picture quality or frame timing could not be verified. No copy was saved and no free compression was used. Retry with the local original or cancel." = "无法验证画质或帧时间信息。未保存副本，也未扣除免费压缩次数。请使用本机原视频重试，或取消。";
+
+"The export stopped because it made no progress or exceeded its time limit. No copy was saved and no free compression was used. Try again or cancel." = "导出因长时间无进展或超过时限而停止。未保存副本，也未扣除免费压缩次数。请重试或取消。";
+
+"All profiles keep the source dimensions and frame rate. Actual file size savings vary." = "所有方案均保持原视频的尺寸和帧率。实际文件大小节省量因视频而异。";
+
+"HDR copies preserve verified 10-bit HLG/PQ base HDR. Dolby Vision dynamic metadata is not guaranteed." = "HDR 副本保留经验证的 10 位 HLG/PQ 基础 HDR。不保证保留杜比视界（Dolby Vision）动态元数据。";
+
+"Picture quality is checked at sampled moments. This cannot guarantee identical appearance throughout the video. Compare the free preview before saving." = "画质检查仅覆盖抽样时刻，无法保证整段视频的观感完全一致。保存前可对比免费预览。";
+
+// Plain-language deep-scan results.
+"Photos that cannot be checked for identical original files: %d" = "%d张照片暂不支持原文件查重";
+"We cannot currently confirm whether these photos have identical original files." = "暂时不能确认这些照片的原文件是否完全相同。";
+"These photos can still be checked for similar pictures. The check has ended. Your original photos are unchanged." = "这些照片仍可检查画面是否相似。扫描已结束，原照片没有改动。";
+"These photos can still be checked for similar pictures. Your original photos are unchanged." = "这些照片仍可检查画面是否相似，原照片没有改动。";
+"Could not read" = "暂时无法读取";
+"Could not read these items. Check whether they open in Photos, then try again." = "暂时无法读取这些照片或视频，可在“照片”App确认能否打开后再试。";
+"Checks that could not finish" = "未能完成的检查次数";
+"Some checks did not finish. The saved results do not include a reason. You can try again." = "部分检查未完成，已保存的结果没有记录具体原因，可以重试。";
+"Some photos or videos could not be checked fully. You can try again." = "部分照片或视频未能检查完成，可以重试。";
+"Your iPhone is warm. Paused; continue after it cools." = "手机较热，已暂停；冷却后可继续。";
+"Paused. You can continue." = "已暂停，可继续。";
+"Check the photos available to Stillmint, then start again." = "请确认Stillmint可查看哪些照片，再重新开始。";
+"Check ended. Some checks could not finish." = "检查已结束，部分项目未完成。";
+"Similar-photo checks are complete." = "相似照片检查已完成。";
+"Check totals may count the same photo or video more than once." = "检查次数可能会重复计入同一张照片或同一个视频。";
+"Similar-photo checks are complete. Your original photos are unchanged." = "画面相似检查已完成，原照片没有改动。";
+
+"The additional information in this video could not be preserved. No copy was saved and no free compression was used." = "暂时无法完整保留这段视频的信息。原视频未改动，未保存副本，也未扣除免费次数。";
+
+// Original video review feedback
+"This original video is currently kept and will not be added to pending deletion." = "这条原视频目前被设为保留，不会加入待删除。";
+"The compressed copy is verified. Both videos will be kept. Compare the similar videos before deciding which one to keep." = "压缩副本已核验，原视频和副本都会保留。你可以先到相似视频组比较，再决定保留哪一条。";
+"Checking the original video and saved copy…" = "正在检查原视频和副本…";
+"View similar videos" = "查看相似视频组";
+"This page is for viewing only. It does not delete videos or change keeper choices." = "此页面只供查看，不会删除视频或更改保留选择。";
+"Original review is unavailable while the library is updating. Try again when it finishes." = "照片图库正在更新，暂时无法检查原视频。完成后请重试。";
+"The original could not be prepared for review. Your choices are unchanged. Review the library and try again." = "无法准备原视频检查。你的选择未改变，请检查照片图库后重试。";
+"Original check cancelled. Your choices are unchanged." = "原视频检查已取消，原有选择未改变。";
+
+"%lld items without a date are not included." = "未包含 %lld 个无日期项目。";
+
+"%lld items · %lld original resources" = "%lld 个项目 · %lld 个原始资源";
+
+"%lld of %lld resources · %@ read" = "%lld / %lld 个资源 · 已读取 %@";
+
+"%lld of %lld selected" = "已选 %lld / %lld 项";
+
+"A copy could not be prepared. Check storage and retry. Your local ZIP is still available." = "未能准备副本。请检查空间后重试。本地 ZIP 仍然可用。";
+
+"All matching items start selected. Unselect anything you do not want in the ZIP." = "默认全选所有匹配项目。可取消不想加入 ZIP 的项目。";
+
+"Archive by date" = "归档压缩";
+
+"Archive history could not be read. Completed ZIP files remain in Files." = "无法读取归档记录。已完成的 ZIP 仍在“文件”中。";
+
+"Archive original photos and videos by date. Your originals stay unchanged." = "按日期归档照片和视频原件。原件保持不变。";
+
+"Archive ready" = "归档已就绪";
+
+"Background time expired. No ZIP was created. Keep Stillmint open and retry." = "后台时间已用尽，未生成 ZIP。请保持 Stillmint 打开后重试。";
+
+"Both the start and end day are included." = "包含开始日和结束日当天。";
+
+"Cancel" = "取消";
+
+"Cancelled. Your original photos and videos are unchanged." = "已取消。照片和视频原件未改动。";
+
+"Choose an end date on or after the start date." = "结束日期不能早于开始日期。";
+
+"Copy saved: %@" = "副本已保存：%@";
+
+"Create original ZIP" = "生成原件 ZIP";
+
+"Created archives" = "已生成归档";
+
+"Date range updated. All items in this range are selected again." = "时间段已更新，已重新选中此范围内的全部项目。";
+
+"Dates changed. Query this range before creating a ZIP." = "日期已更改。请先查询此范围，再生成 ZIP。";
+
+"End date" = "结束日期";
+
+"Estimated: %@" = "预计：%@";
+
+"Files → On My iPhone → Stillmint → Archives" = "文件 → 我的 iPhone → Stillmint → Archives";
+
+"Item %lld: the complete original is unavailable on this iPhone. No ZIP was created. Unselect this item, or download its original in Photos and retry." = "第 %lld 项：本机无法取得完整原件，未生成 ZIP。请取消此项，或先在“照片”下载原件后重试。";
+
+"Live Photo" = "实况照片";
+
+"Manage Access" = "管理访问权限";
+
+"No accessible photos or videos match this date range." = "此时间段内没有可访问的照片或视频。";
+
+"Not enough storage. No ZIP was created. Your originals are unchanged. Free some space and retry." = "可用空间不足，未生成 ZIP。原件未改动，请释放空间后重试。";
+
+"Not selected" = "未选中";
+
+"Only items Stillmint is allowed to access are included." = "仅包含允许 Stillmint 访问的项目。";
+
+"Original information, including location, is preserved. ZIP files may be slightly larger than the original files." = "保留原始信息，可能包括拍摄位置。ZIP 可能略大于原文件总大小。";
+
+"Photo access changed or is unavailable. Manage access, then query this range again." = "照片访问权限已更改或不可用。请管理权限，然后重新查询此范围。";
+
+"Preparing archive" = "正在准备归档";
+
+"Query this date range" = "查询此日期范围";
+
+"Querying date range" = "正在查询日期范围";
+
+"Reading original resources" = "正在读取原始资源";
+
+"Review selected items" = "查看并选择项目";
+
+"Save a copy cancelled. Your local ZIP is still in Files → On My iPhone → Stillmint → Archives." = "已取消另存。本地 ZIP 仍在“文件 → 我的 iPhone → Stillmint → Archives”。";
+
+"Save a copy to Files" = "另存到文件";
+
+"Saved on this iPhone" = "已保存到本机";
+
+"Select all" = "全选";
+
+"Select at least one item to create a ZIP." = "请至少选择一个项目后生成 ZIP。";
+
+"Share ZIP" = "分享 ZIP";
+
+"Start date" = "开始日期";
+
+"The archive could not be completed and verified. Your originals are unchanged. Check storage and retry." = "未能完成并校验归档。原件未改动，请检查空间后重试。";
+
+"The photo library changed. Query this range again before creating a ZIP." = "照片图库已更改。请重新查询此范围后再生成 ZIP。";
+
+"This ZIP is no longer available here. It may have been moved or deleted in Files. Generate it again if needed." = "此 ZIP 在原位置已不可用，可能已在“文件”中移动或删除。需要时可重新生成。";
+
+"Unselect all" = "全不选";
+
+"Verifying archive" = "正在校验归档";
+
+"View ZIP contents" = "查看包内目录";
+
+"Writing ZIP" = "正在写入 ZIP";
+
+"Your original photos and videos are unchanged." = "照片和视频原件未改动。";
+
+"ZIP contents" = "ZIP 包内目录";
+
+"ZIP created" = "ZIP 已生成";
+
+"Synthetic test archive in the app sandbox" = "应用沙盒中的合成测试归档";
+
+"Item %lld" = "第 %lld 项";
+
+"Open-source licenses" = "开源许可";
+
+"Licenses could not be loaded." = "无法加载许可。";
+
+"Original unavailable. Unselect this item or download it in Photos and retry." = "原件不可用。请取消此项，或先在“照片”下载原件后重试。";
+
+"Grid view" = "窗格显示";
+
+"List view" = "列表显示";
+
+"End date moved to match the start date." = "结束日期已自动调整为开始日期当天。";
+
+"%lld free ZIP archives remaining" = "剩余 %lld 次免费归档压缩";
+
+"Free ZIP archives remaining" = "免费归档压缩剩余次数";
+
+"Your 5 free ZIP archives have been used. Lifetime unlocks unlimited archives." = "已用完 5 次免费归档压缩。永久解锁后可无限创建压缩包。";
+
+"Free archive allowance could not be verified. No new ZIP was started. Reopen this page to retry." = "暂时无法核对免费归档次数，尚未开始创建压缩包。请重新打开此页重试。";
+
+"Your ZIP was saved. Its free allowance record could not be verified. Open this page again to retry before creating another ZIP." = "压缩包已保存，但暂时无法核对本次免费次数记录。请重新打开此页重试核对，再创建下一个压缩包。";
+
+"Your 20 free successful video compressions have been used. Lifetime unlocks unlimited compression." = "已用完 20 次免费成功视频压缩。永久解锁后可无限压缩。";
+
+"Free includes 100 confirmed item deletions, 20 successful video compressions and 5 ZIP archives. Safety, protection, previews and recovery stay free." = "免费包含累计删除 100 项素材、成功压缩 20 次视频和创建 5 次 ZIP 压缩包。安全、保护、预览与恢复功能保持免费。";
+
+"Scan and preview for free. Delete 100 items, successfully compress 20 videos and create 5 ZIP archives free, with no size or duration limits." = "免费扫描与预览。可累计免费删除 100 项素材、成功压缩 20 次视频并创建 5 次 ZIP 压缩包，不限制大小或时长。";
+
+"Create smaller copies while keeping originals. 20 successful compressions are free; previews never use allowance." = "制作更小的副本并保留原件。可免费成功压缩 20 次；预览始终不消耗额度。";
+
+"Official Website" = "官方网站";

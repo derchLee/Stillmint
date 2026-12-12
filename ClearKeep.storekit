@@ -3,11 +3,11 @@
   "nonRenewingSubscriptions" : [],
   "products" : [
     {
-      "displayPrice" : "19.99",
+      "displayPrice" : "6.99",
       "familyShareable" : false,
       "internalID" : "BC4535D4-D4FA-4CD2-B42E-CBD8C399A90F",
       "localizations" : [{"description":"Unlock unlimited photo and video cleanups forever with one purchase.","displayName":"Lifetime Unlock","locale":"en_US"}],
-      "productID" : "com.clearkeep.lifetime",
+      "productID" : "com.upupdays.stillmint",
       "referenceName" : "Stillmint Lifetime Unlock",
       "type" : "NonConsumable"
     }

@@ -1,12 +1,12 @@
 {
-  "bundleID": null,
-  "teamID": null,
-  "lifetimeProductID": null,
-  "privacyURL": null,
-  "termsURL": null,
-  "supportURL": null,
+  "bundleID": "com.upupdays.stillmint",
+  "teamID": "Q83X7B225C",
+  "marketingVersion": "1.3",
+  "buildNumber": "16",
+  "lifetimeProductID": "com.upupdays.stillmint",
+  "websiteURL": "https://stillmint.upupdays.com",
   "legalOwner": null,
   "reviewContactName": null,
   "reviewContactPhone": null,
-  "reviewContactEmail": null
+  "reviewContactEmail": "elber19960712@gmail.com"
 }

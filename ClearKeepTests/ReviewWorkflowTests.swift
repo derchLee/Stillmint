@@ -98,4 +98,33 @@ final class ReviewWorkflowTests: XCTestCase {
         session.decisions["A"] = .delete
         XCTAssertTrue(ReviewBatcher.deletionPlan(for: session, excludedIDs: ["A"]).identifiers.isEmpty)
     }
+    func testWorkspaceSharesAssetDecisionsAcrossRoutesAndKeeperChangesNeverAutoDeletePreviousKeeper() throws {
+        let items = ["a", "b"].map { ReviewCandidateSnapshot(id: $0, groupID: "g", estimatedBytes: 1, identity: "v1", groupIdentity: "group-v1") }
+        var workspace = ReviewWorkspace()
+        workspace.activate(ReviewSession(category: .similarVideos, candidates: items))
+        var first = try XCTUnwrap(workspace.active); first.decisions["b"] = .delete; workspace.record(first)
+        workspace.activate(ReviewSession(category: .largeVideos, candidates: items))
+        XCTAssertEqual(workspace.active?.decisions["b"], .delete)
+        var second = try XCTUnwrap(workspace.active); second.decisions["b"] = .keepForNow; workspace.record(second)
+        XCTAssertTrue(workspace.pending.isEmpty)
+        XCTAssertTrue(workspace.sessions.allSatisfy { $0.decisions["b"] == .keepForNow })
+        second = try XCTUnwrap(workspace.active); second.decisions["a"] = .delete; second.keeperOverrides = ["g": "a"]; workspace.record(second)
+        XCTAssertTrue(workspace.pending.isEmpty)
+        XCTAssertTrue(workspace.sessions.allSatisfy { $0.keeperOverrides?["g"] == "a" && $0.decisions["a"] == .keepForNow })
+    }
+    func testWorkspaceCheckpointMigratesSingleSessionAndRestoresConflictsWithoutDelete() throws {
+        var one = ReviewSession(category: .screenshots, candidates: [.init(id: "same", groupID: nil, estimatedBytes: 1)])
+        one.decisions["same"] = .delete
+        let legacy = ReviewCheckpoint(scopeFingerprint: "full", session: one)
+        let store = InMemoryReviewCheckpointStore(); try store.save(legacy)
+        XCTAssertEqual(try store.load()?.resolvedWorkspace.pending, ["same"])
+        var other = one; other = ReviewSession(category: .largeVideos, candidates: one.candidates); other.decisions["same"] = .keepForNow
+        var workspace = ReviewWorkspace(sessions: [one, other], activeCategory: .screenshots)
+        XCTAssertTrue(workspace.normalize()); XCTAssertTrue(workspace.pending.isEmpty)
+        let modern = ReviewCheckpoint(scopeFingerprint: "full", session: one, workspace: workspace)
+        try store.save(modern)
+        XCTAssertEqual(try store.load()?.schemaVersion, 2)
+        XCTAssertEqual(try store.load()?.resolvedWorkspace, workspace)
+    }
+
 }

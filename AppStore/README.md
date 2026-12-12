@@ -1,21 +1,17 @@
-# Stillmint App Store submission assets
+# Stillmint App Store submission materials
 
-Market: United States (`en-US`)  
-Platform: iPhone, iOS 17+  
-Current product name: **Stillmint: Photo Cleanup**. Subtitle: **Keep the photos that matter**. Public name search is not trademark or App Store Connect availability clearance.
+Updated 2026-12-06. These are local, reviewable submission drafts, not a claim that App Store Connect has been updated or that review has passed.
 
-This directory is the source of truth for App Store Connect copy and release checks. It does not establish trademark clearance, name availability, Apple approval, or successful device/Sandbox validation.
+- Product: Stillmint: Photo Cleanup; iPhone, iOS17+; version1.3/build16 retained until ASC build-number uniqueness is checked.
+- Bundle: `com.upupdays.stillmint`; Team: `Q83X7B225C`; lifetime non-consumable: `com.upupdays.stillmint` (do not rename).
+- Free lifetime-cumulative allowances: 100 confirmed ordinary deleted items, 20 successfully saved/verified full video compressions, 5 completed ZIP archives. Separate ledgers; no daily reset. Samples, failure and cancellation consume no completed-operation allowance. Lifetime unlocks unlimited eligible cleanup, full compression and ZIP creation; device/storage/protection constraints still apply.
+- Native app and website languages: en, zh-Hans, de, es, fr, ja, ko. Seven App Store localizations are optional; this directory currently supplies en-US copy.
+- Website https://stillmint.upupdays.com/en/ ; support https://stillmint.upupdays.com/en/support/ ; privacy https://stillmint.upupdays.com/en/privacy/ ; terms https://stillmint.upupdays.com/en/terms/ . Public email: elber19960712@gmail.com.
 
-The confirmed target free tier is 100 lifetime-cumulative confirmed deletions with no byte cap and a separate 10 lifetime-cumulative saved/refetch-confirmed full video compressions. Lifetime unlocks unlimited cleanup and full compression. These rules are implemented in code; actual purchase/restore/refund and signed-device validation remain release gates. Do not submit until current artifact parity and external evidence are verified.
+## Materials
 
-## Files
+`en-US/metadata.md` contains paste-ready product copy plus explicitly separate owner fields. `en-US/iap.md` records the existing product and current review tasks. `en-US/screenshots.md` is a capture plan, not final images. `review-runbook.md`, `privacy-and-rating.md` and `release-checklist.md` cover verification and submission.
 
-- `en-US/metadata.md` — version metadata ready to paste into App Store Connect.
-- `en-US/iap.md` — in-app purchase catalog and reviewer-facing purchase notes.
-- `en-US/screenshots.md` — screenshot sequence, captions, and capture requirements.
-- `privacy-and-rating.md` — proposed privacy nutrition label and age-rating answers.
-- `release-checklist.md` — evidence-based submission checklist. Every blocking item must be checked before submission.
+Unknown legal owner, copyright holder, review contact name and international phone remain owner-required. Do not invent them or paste unresolved owner fields into ASC.
 
-## Required owner-provided values
-
-Replace every `<PLACEHOLDER: ...>` with a real, publicly reachable HTTPS URL or account value. Do not submit placeholder URLs. The final app name must be checked in App Store Connect and reviewed by counsel or a qualified trademark professional; the repository contains no trademark-clearance claim.
+Historical verified Nov29: IAP US$19.99,174/175 regions enabled (CHN excluded); PaidApps/bank/tax/810 valid; TestFlight1.3(14) uploaded for Internal Testing Only. These are dated facts, not current production availability. Internal-only14 cannot be used for App Store submission. Obtain a normal App Store Connect distribution candidate after checking current ASC version/build numbers. This session has no signed-in ASC access; it does not change prices, countries, finance or legal declarations.

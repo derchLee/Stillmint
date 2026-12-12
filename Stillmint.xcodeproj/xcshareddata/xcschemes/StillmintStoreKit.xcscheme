@@ -1,11 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Scheme
-   LastUpgradeVersion = "1430"
+   LastUpgradeVersion = "2720"
    version = "1.7">
    <BuildAction
       parallelizeBuildables = "YES"
-      buildImplicitDependencies = "YES"
-      runPostActionsOnFailure = "NO">
+      buildImplicitDependencies = "YES">
       <BuildActionEntries>
          <BuildActionEntry
             buildForTesting = "YES"
@@ -15,10 +14,10 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "7CE7F02F823719DEC14E3E77"
-               BuildableName = "ClearKeep.app"
-               BlueprintName = "ClearKeep"
-               ReferencedContainer = "container:ClearKeep.xcodeproj">
+               BlueprintIdentifier = "5B4868D5B3CDFA3E5CF51355"
+               BuildableName = "StillmintStoreKitHost.app"
+               BlueprintName = "StillmintStoreKitHost"
+               ReferencedContainer = "container:Stillmint.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -27,32 +26,35 @@
       buildConfiguration = "Debug"
       selectedDebuggerIdentifier = "Xcode.DebuggerFoundation.Debugger.LLDB"
       selectedLauncherIdentifier = "Xcode.DebuggerFoundation.Launcher.LLDB"
-      shouldUseLaunchSchemeArgsEnv = "YES"
-      onlyGenerateCoverageForSpecifiedTargets = "NO">
+      shouldUseLaunchSchemeArgsEnv = "YES">
       <MacroExpansion>
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "7CE7F02F823719DEC14E3E77"
-            BuildableName = "ClearKeep.app"
-            BlueprintName = "ClearKeep"
-            ReferencedContainer = "container:ClearKeep.xcodeproj">
+            BlueprintIdentifier = "5B4868D5B3CDFA3E5CF51355"
+            BuildableName = "StillmintStoreKitHost.app"
+            BlueprintName = "StillmintStoreKitHost"
+            ReferencedContainer = "container:Stillmint.xcodeproj">
          </BuildableReference>
       </MacroExpansion>
+      <TestPlans>
+         <TestPlanReference
+            reference = "container:StillmintStoreKit.xctestplan"
+            default = "YES">
+         </TestPlanReference>
+      </TestPlans>
       <Testables>
          <TestableReference
             skipped = "NO"
             parallelizable = "NO">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "D42EB65E4A934051B55DC5F0"
-               BuildableName = "ClearKeepTests.xctest"
-               BlueprintName = "ClearKeepTests"
-               ReferencedContainer = "container:ClearKeep.xcodeproj">
+               BlueprintIdentifier = "64F4AFC684E272855132553B"
+               BuildableName = "StillmintStoreKitTests.xctest"
+               BlueprintName = "StillmintStoreKitTests"
+               ReferencedContainer = "container:Stillmint.xcodeproj">
             </BuildableReference>
          </TestableReference>
       </Testables>
-      <CommandLineArguments>
-      </CommandLineArguments>
    </TestAction>
    <LaunchAction
       buildConfiguration = "Debug"
@@ -68,12 +70,15 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "7CE7F02F823719DEC14E3E77"
-            BuildableName = "ClearKeep.app"
-            BlueprintName = "ClearKeep"
-            ReferencedContainer = "container:ClearKeep.xcodeproj">
+            BlueprintIdentifier = "5B4868D5B3CDFA3E5CF51355"
+            BuildableName = "StillmintStoreKitHost.app"
+            BlueprintName = "StillmintStoreKitHost"
+            ReferencedContainer = "container:Stillmint.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
+      <StoreKitConfigurationFileReference
+         identifier = "../../ClearKeep.storekit">
+      </StoreKitConfigurationFileReference>
    </LaunchAction>
    <ProfileAction
       buildConfiguration = "Release"
@@ -85,10 +90,10 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "7CE7F02F823719DEC14E3E77"
-            BuildableName = "ClearKeep.app"
-            BlueprintName = "ClearKeep"
-            ReferencedContainer = "container:ClearKeep.xcodeproj">
+            BlueprintIdentifier = "5B4868D5B3CDFA3E5CF51355"
+            BuildableName = "StillmintStoreKitHost.app"
+            BlueprintName = "StillmintStoreKitHost"
+            ReferencedContainer = "container:Stillmint.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>

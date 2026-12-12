@@ -23,7 +23,7 @@ struct ActivityReceipt: Codable, Equatable, Identifiable, Sendable {
         guard let sourceSize, let outputSize else { return nil }
         return .init(bytes: max(0, sourceSize.bytes - outputSize.bytes), provenance: sourceSize.provenance == .measured && outputSize.provenance == .measured ? .measured : .estimated)
     }
-    var comparisonLabel: String { guard let comparison else { return "Size comparison unavailable" }; if comparison.bytes == 0 { return "No space savings" }; return comparison.provenance == .measured ? "Measured file size difference · original may still be kept" : "Estimated potential savings · original may still be kept" }
+    var comparisonLabel: String { guard let comparison else { return L10n.text("Size comparison unavailable") }; if comparison.bytes == 0 { return L10n.text("No space savings") }; return comparison.provenance == .measured ? L10n.text("Measured file size difference · original may still be kept") : L10n.text("Estimated potential savings · original may still be kept") }
 }
 protocol ActivityStoring: AnyObject {
     func load() throws -> [ActivityReceipt]

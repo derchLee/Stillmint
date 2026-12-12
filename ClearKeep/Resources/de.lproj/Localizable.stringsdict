@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Visual comparison unavailable for %lld items. No visual matches were guessed for them.</key>
+  <dict>
+    <key>NSStringLocalizedFormatKey</key><string>%#@count@</string>
+    <key>count</key>
+    <dict>
+      <key>NSStringFormatSpecTypeKey</key><string>NSStringPluralRuleType</string>
+      <key>NSStringFormatValueTypeKey</key><string>lld</string>
+      <key>one</key><string>Für %lld Objekt ist kein Bildvergleich verfügbar. Es wurden keine Übereinstimmungen geraten.</string>
+      <key>other</key><string>Für %lld Objekte ist kein Bildvergleich verfügbar. Es wurden keine Übereinstimmungen geraten.</string>
+    </dict>
+  </dict>
+  <key>Video compression · %lld videos</key>
+  <dict>
+    <key>NSStringLocalizedFormatKey</key><string>%#@count@</string>
+    <key>count</key>
+    <dict>
+      <key>NSStringFormatSpecTypeKey</key><string>NSStringPluralRuleType</string>
+      <key>NSStringFormatValueTypeKey</key><string>lld</string>
+      <key>one</key><string>Videokomprimierung · %lld Video</string>
+      <key>other</key><string>Videokomprimierung · %lld Videos</string>
+    </dict>
+  </dict>
+  <key>%lld manually protected items excluded</key>
+  <dict>
+    <key>NSStringLocalizedFormatKey</key><string>%#@count@</string>
+    <key>count</key>
+    <dict>
+      <key>NSStringFormatSpecTypeKey</key><string>NSStringPluralRuleType</string>
+      <key>NSStringFormatValueTypeKey</key><string>lld</string>
+      <key>one</key><string>%lld manuell geschütztes Objekt ausgeschlossen</string>
+      <key>other</key><string>%lld manuell geschützte Objekte ausgeschlossen</string>
+    </dict>
+  </dict>
+  <key>Ask Photos to Delete %lld Items</key>
+  <dict>
+    <key>NSStringLocalizedFormatKey</key><string>%#@count@</string>
+    <key>count</key>
+    <dict>
+      <key>NSStringFormatSpecTypeKey</key><string>NSStringPluralRuleType</string>
+      <key>NSStringFormatValueTypeKey</key><string>lld</string>
+      <key>one</key><string>Fotos um Löschung von %lld Objekt bitten</string>
+      <key>other</key><string>Fotos um Löschung von %lld Objekten bitten</string>
+    </dict>
+  </dict>
+  <key>%lld iCloud items were unavailable and were skipped. Download them in Photos, then rescan.</key>
+  <dict>
+    <key>NSStringLocalizedFormatKey</key><string>%#@count@</string>
+    <key>count</key>
+    <dict>
+      <key>NSStringFormatSpecTypeKey</key><string>NSStringPluralRuleType</string>
+      <key>NSStringFormatValueTypeKey</key><string>lld</string>
+      <key>one</key><string>%lld iCloud-Objekt war nicht verfügbar und wurde übersprungen. Lade es in Fotos und scanne erneut.</string>
+      <key>other</key><string>%lld iCloud-Objekte waren nicht verfügbar und wurden übersprungen. Lade sie in Fotos und scanne erneut.</string>
+    </dict>
+  </dict>
+  <key>Visual comparison was unavailable for %lld items. Other categories and previews still work.</key>
+  <dict>
+    <key>NSStringLocalizedFormatKey</key><string>%#@count@</string>
+    <key>count</key>
+    <dict>
+      <key>NSStringFormatSpecTypeKey</key><string>NSStringPluralRuleType</string>
+      <key>NSStringFormatValueTypeKey</key><string>lld</string>
+      <key>one</key><string>Für %lld Objekt war kein Bildvergleich verfügbar. Andere Kategorien und Vorschauen funktionieren weiterhin.</string>
+      <key>other</key><string>Für %lld Objekte war kein Bildvergleich verfügbar. Andere Kategorien und Vorschauen funktionieren weiterhin.</string>
+    </dict>
+  </dict>
+  <key>%lld successful free compressions remaining</key>
+  <dict>
+    <key>NSStringLocalizedFormatKey</key><string>%#@count@</string>
+    <key>count</key>
+    <dict>
+      <key>NSStringFormatSpecTypeKey</key><string>NSStringPluralRuleType</string>
+      <key>NSStringFormatValueTypeKey</key><string>lld</string>
+      <key>one</key><string>Noch %lld erfolgreiche kostenlose Komprimierung</string>
+      <key>other</key><string>Noch %lld erfolgreiche kostenlose Komprimierungen</string>
+    </dict>
+  </dict>
+  <key>%lld items · estimated %@</key>
+  <dict>
+    <key>NSStringLocalizedFormatKey</key><string>%#@count@</string>
+    <key>count</key>
+    <dict>
+      <key>NSStringFormatSpecTypeKey</key><string>NSStringPluralRuleType</string>
+      <key>NSStringFormatValueTypeKey</key><string>lld</string>
+      <key>one</key><string>%lld Objekt · geschätzt %@</string>
+      <key>other</key><string>%lld Objekte · geschätzt %@</string>
+    </dict>
+  </dict>
+  <key>%lld selected · estimated %@</key>
+  <dict>
+    <key>NSStringLocalizedFormatKey</key><string>%#@count@</string>
+    <key>count</key>
+    <dict>
+      <key>NSStringFormatSpecTypeKey</key><string>NSStringPluralRuleType</string>
+      <key>NSStringFormatValueTypeKey</key><string>lld</string>
+      <key>one</key><string>%lld ausgewählt · geschätzt %@</string>
+      <key>other</key><string>%lld ausgewählt · geschätzt %@</string>
+    </dict>
+  </dict>
+  <key>You selected %lld items, estimated %@. Nothing else will be changed.</key>
+  <dict>
+    <key>NSStringLocalizedFormatKey</key><string>%#@count@</string>
+    <key>count</key>
+    <dict>
+      <key>NSStringFormatSpecTypeKey</key><string>NSStringPluralRuleType</string>
+      <key>NSStringFormatValueTypeKey</key><string>lld</string>
+      <key>one</key><string>Du hast %lld Objekt mit geschätzten %@ ausgewählt. Sonst wird nichts geändert.</string>
+      <key>other</key><string>Du hast %lld Objekte mit geschätzten %@ ausgewählt. Sonst wird nichts geändert.</string>
+    </dict>
+  </dict>
+  <key>%lld items</key>
+  <dict>
+    <key>NSStringLocalizedFormatKey</key><string>%#@count@</string>
+    <key>count</key>
+    <dict>
+      <key>NSStringFormatSpecTypeKey</key><string>NSStringPluralRuleType</string>
+      <key>NSStringFormatValueTypeKey</key><string>lld</string>
+      <key>one</key><string>%lld Objekt</string>
+      <key>other</key><string>%lld Objekte</string>
+    </dict>
+  </dict>
+  <key>%lld accessible items</key>
+  <dict>
+    <key>NSStringLocalizedFormatKey</key><string>%#@count@</string>
+    <key>count</key>
+    <dict>
+      <key>NSStringFormatSpecTypeKey</key><string>NSStringPluralRuleType</string>
+      <key>NSStringFormatValueTypeKey</key><string>lld</string>
+      <key>one</key><string>%lld zugängliches Objekt</string>
+      <key>other</key><string>%lld zugängliche Objekte</string>
+    </dict>
+  </dict>
+  <key>%lld metadata-matched photos</key>
+  <dict>
+    <key>NSStringLocalizedFormatKey</key><string>%#@count@</string>
+    <key>count</key>
+    <dict>
+      <key>NSStringFormatSpecTypeKey</key><string>NSStringPluralRuleType</string>
+      <key>NSStringFormatValueTypeKey</key><string>lld</string>
+      <key>one</key><string>%lld Foto mit passenden Metadaten</string>
+      <key>other</key><string>%lld Fotos mit passenden Metadaten</string>
+    </dict>
+  </dict>
+  <key>Compressed sample · %lld seconds · %@ measured</key>
+  <dict>
+    <key>NSStringLocalizedFormatKey</key><string>%#@count@</string>
+    <key>count</key>
+    <dict>
+      <key>NSStringFormatSpecTypeKey</key><string>NSStringPluralRuleType</string>
+      <key>NSStringFormatValueTypeKey</key><string>lld</string>
+      <key>one</key><string>Komprimierte Vorschau · %lld Sekunde · %@ gemessen</string>
+      <key>other</key><string>Komprimierte Vorschau · %lld Sekunden · %@ gemessen</string>
+    </dict>
+  </dict>
+    <key>Review %lld selected items</key>
+    <dict>
+        <key>NSStringLocalizedFormatKey</key><string>%#@count@</string>
+        <key>count</key>
+        <dict>
+            <key>NSStringFormatSpecTypeKey</key><string>NSStringPluralRuleType</string>
+            <key>NSStringFormatValueTypeKey</key><string>lld</string>
+            <key>one</key><string>%lld ausgewähltes Element prüfen</string>
+            <key>other</key><string>%lld ausgewählte Elemente prüfen</string>
+        </dict>
+    </dict>
+    <key>Mark these %lld items</key>
+    <dict>
+        <key>NSStringLocalizedFormatKey</key><string>%#@count@</string>
+        <key>count</key>
+        <dict>
+            <key>NSStringFormatSpecTypeKey</key><string>NSStringPluralRuleType</string>
+            <key>NSStringFormatValueTypeKey</key><string>lld</string>
+            <key>one</key><string>%lld Element markieren</string>
+            <key>other</key><string>Diese %lld Elemente markieren</string>
+        </dict>
+    </dict>
+    <key>Mark these %lld copies</key>
+    <dict>
+        <key>NSStringLocalizedFormatKey</key><string>%#@count@</string>
+        <key>count</key>
+        <dict>
+            <key>NSStringFormatSpecTypeKey</key><string>NSStringPluralRuleType</string>
+            <key>NSStringFormatValueTypeKey</key><string>lld</string>
+            <key>one</key><string>%lld Kopie markieren</string>
+            <key>other</key><string>Diese %lld Kopien markieren</string>
+        </dict>
+    </dict>
+    <key>This operation may use %lld ordinary deletion credits</key>
+    <dict>
+        <key>NSStringLocalizedFormatKey</key><string>%#@count@</string>
+        <key>count</key>
+        <dict>
+            <key>NSStringFormatSpecTypeKey</key><string>NSStringPluralRuleType</string>
+            <key>NSStringFormatValueTypeKey</key><string>lld</string>
+            <key>one</key><string>Dieser Vorgang kann %lld reguläre Löschung verbrauchen</string>
+            <key>other</key><string>Dieser Vorgang kann %lld reguläre Löschungen verbrauchen</string>
+        </dict>
+    </dict>
+    <key>Delete %lld items</key>
+    <dict>
+        <key>NSStringLocalizedFormatKey</key><string>%#@count@</string>
+        <key>count</key>
+        <dict>
+            <key>NSStringFormatSpecTypeKey</key><string>NSStringPluralRuleType</string>
+            <key>NSStringFormatValueTypeKey</key><string>lld</string>
+            <key>one</key><string>%lld Element löschen</string>
+            <key>other</key><string>%lld Elemente löschen</string>
+        </dict>
+    </dict>
+  <key>%lld candidates</key>
+  <dict>
+    <key>NSStringLocalizedFormatKey</key><string>%#@count@</string>
+    <key>count</key>
+    <dict>
+      <key>NSStringFormatSpecTypeKey</key><string>NSStringPluralRuleType</string>
+      <key>NSStringFormatValueTypeKey</key><string>lld</string>
+      <key>one</key><string>%lld Kandidat</string>
+      <key>other</key><string>%lld Kandidaten</string>
+    </dict>
+  </dict>
+  <key>%lld pending deletion</key>
+  <dict>
+    <key>NSStringLocalizedFormatKey</key><string>%#@count@</string>
+    <key>count</key>
+    <dict>
+      <key>NSStringFormatSpecTypeKey</key><string>NSStringPluralRuleType</string>
+      <key>NSStringFormatValueTypeKey</key><string>lld</string>
+      <key>one</key><string>%lld zum Löschen vorgemerkt</string>
+      <key>other</key><string>%lld zum Löschen vorgemerkt</string>
+    </dict>
+  </dict>
+  <key>Delete all %lld pending items</key>
+  <dict>
+    <key>NSStringLocalizedFormatKey</key><string>%#@count@</string>
+    <key>count</key>
+    <dict>
+      <key>NSStringFormatSpecTypeKey</key><string>NSStringPluralRuleType</string>
+      <key>NSStringFormatValueTypeKey</key><string>lld</string>
+      <key>one</key><string>%lld vorgemerktes Element löschen</string>
+      <key>other</key><string>Alle %lld vorgemerkten Elemente löschen</string>
+    </dict>
+  </dict>
+  <key>%lld protected candidates</key>
+  <dict>
+    <key>NSStringLocalizedFormatKey</key><string>%#@count@</string>
+    <key>count</key>
+    <dict>
+      <key>NSStringFormatSpecTypeKey</key><string>NSStringPluralRuleType</string>
+      <key>NSStringFormatValueTypeKey</key><string>lld</string>
+      <key>one</key><string>%lld geschützter Kandidat</string>
+      <key>other</key><string>%lld geschützte Kandidaten</string>
+    </dict>
+  </dict>
+</dict>
+</plist>

@@ -47,6 +47,10 @@ Proposed questionnaire basis:
 
 The user may choose private photos containing arbitrary content, but the app does not supply, publish, or share that content. Answer the current App Store Connect questionnaire truthfully; Apple determines the displayed rating.
 
+Original-resource ZIP exports may contain metadata, including capture locations. The user chooses where to save/share; creation does not upload archives to a developer service. Website hosting and emailed support data are covered by the public policy at https://stillmint.upupdays.com/en/privacy/ ; contact elber19960712@gmail.com.
+
+Current age questions include Shared Location and Dating and Relationships; answer the current questionnaire rather than assigning a draft rating. Complete the Digital Goods and Services questionnaire for the actual one-time Apple IAP business.
+
 ## Export compliance
 
-The current source does not implement proprietary encryption or networking. Confirm archive dependencies and answer App Store Connect's encryption questions for the actual binary. Do not infer an exemption solely from this document.
+The app uses Apple services and may open HTTPS policy/support pages. ZIP archives are not password-encrypted. Based on the prior source/dependency audit, no proprietary encryption was identified; recheck the final binary rather than describing it as using no networking. Confirm archive dependencies and answer App Store Connect's encryption questions for the actual binary. Do not infer an exemption solely from this document.

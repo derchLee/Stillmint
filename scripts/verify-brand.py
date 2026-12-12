@@ -38,16 +38,16 @@ check("versioned icon reference", filename == "Stillmint-AppIcon-v1-20261024.png
 old_icon = root / "docs/branding/legacy/AppIcon-1024-before-Stillmint.png"
 check("old icon preserved", hashlib.sha256(old_icon.read_bytes()).hexdigest() == "11a422c0545da3cbf9cf2ad7683825760ef7e623e17a8b0af3260f8b347b31e4")
 protected = {
-    # 2026-10-25 accepted deletion-journal/atomic quota baseline, not a branding-only change.
-    # Historical 2026-10-24 hashes are superseded by intentional, independently tested safety work.
-    "ClearKeep/App/PlatformServices.swift": "b8c7fbcfd554893af31afbeedd469a63b2ceaaee495836de8dbe043b90cace42",
+    # 2026-11-01: approved, independently reviewed locale-display baseline; identities remain separately checked.
+    # Only these two whole-file hashes changed; identity, quota, product and storage checks remain.
+    "ClearKeep/App/PlatformServices.swift": "220ca5d629e7e74fafbff4741506454a3129197c7e18138f001b1f9321efe461",
     "ClearKeep/App/ReviewWorkflow.swift": "a98a420035fc1448f28bbb6990402e80e886064a6f0b670a8561fde87ed81c67",
-    "ClearKeep/App/AppModel.swift": "bb4520563aa00ecbd0ff0412d15c617e2dab83155a603bbd686077d5cdd4e077",
+    "ClearKeep/App/AppModel.swift": "4b56040078a95a9a4276b94ac617b19d8d61924a6d105fcb1c2448b0ff9e937a",
     "ClearKeep/Adapters/CompressionPersistence.swift": "fd23af31d31deec462e076aeca7ac58e2013190d1a1e8eaf56b8e76e39dd07b0",
 }
 for file, digest in protected.items():
     check(file + " branding baseline unchanged", hashlib.sha256((root / file).read_bytes()).hexdigest() == digest)
-check("Swift app/module retained", "struct ClearKeepApp: App" in (root / "ClearKeep/App/ClearKeepApp.swift").read_text() and (root / "ClearKeep.xcodeproj/project.pbxproj").is_file())
+check("Swift app/module retained", "struct ClearKeepApp: App" in (root / "ClearKeep/App/ClearKeepApp.swift").read_text() and (root / "Stillmint.xcodeproj/project.pbxproj").is_file())
 check("subtitle within 30 characters", len("Keep the photos that matter") <= 30)
 print(f"{sum(checks)}/{len(checks)} brand checks passed")
 sys.exit(0 if all(checks) else 1)

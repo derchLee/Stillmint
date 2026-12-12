@@ -16,7 +16,7 @@ struct CKMediaCandidate: Codable, Equatable, Sendable {
     var modificationDate: Date? = nil
 }
 enum KeeperReason: String, Codable, Sendable { case favorite, edited, higherResolution, sharper }
-struct KeeperSuggestion: Equatable, Sendable { let id: String; let reasons: [KeeperReason] }
+struct KeeperSuggestion: Codable, Equatable, Sendable { let id: String; let reasons: [KeeperReason] }
 enum KeeperPolicy {
     static func suggest(_ values: [CKMediaCandidate]) -> KeeperSuggestion? {
         let sorted = values.sorted { a,b in
@@ -38,7 +38,7 @@ enum KeeperPolicy {
         return reasons.isEmpty ? nil : .init(id: best.id, reasons: reasons)
     }
 }
-struct SimilarityCluster: Equatable, Sendable {
+struct SimilarityCluster: Codable, Equatable, Sendable {
     let id: String
     let memberIDs: [String]
     let keeper: KeeperSuggestion?
@@ -58,24 +58,18 @@ enum SimilarityEngine {
         let photos = candidates.filter { $0.kind == .photo || $0.kind == .similar }.sorted { a,b in
             if a.createdAt != b.createdAt { return (a.createdAt ?? .distantPast) < (b.createdAt ?? .distantPast) }; return a.id < b.id
         }
-        var buckets: [String: [CKMediaCandidate]] = [:]
-        for item in photos {
-            guard let date = item.createdAt else { continue }
-            let aspect = item.pixelHeight > 0 ? Int((Double(item.pixelWidth) / Double(item.pixelHeight) * 10).rounded()) : 0
-            let key = "\(Int(date.timeIntervalSince1970 / 3))-\(aspect)"
-            buckets[key, default: []].append(item)
-        }
+        let buckets = VisionSimilarityAdapter.candidateBuckets(photos)
         return buckets.keys.sorted().flatMap { key -> [SimilarityCluster] in
             var groups: [[CKMediaCandidate]] = []
             for item in buckets[key] ?? [] {
             if let index = groups.indices.reversed().prefix(8).first(where: { index in
-                guard let anchor = groups[index].first, let d = distance(anchor.id, item.id) else { return false }
+                guard let anchor = groups[index].first, let start = anchor.createdAt, let date = item.createdAt, date.timeIntervalSince(start) <= 3, let d = distance(anchor.id, item.id) else { return false }
                 return d.isFinite && d >= 0 && d <= threshold
             }) { groups[index].append(item) }
             else { groups.append([item]) }
             }
             return groups.filter { $0.count > 1 }.map { members in
-                SimilarityCluster(id: "visual-\(members[0].id)", memberIDs: members.map(\.id), keeper: KeeperPolicy.suggest(members), algorithmVersion: "vision-anchor-v1", whyGrouped: ["Close capture time", "Similar proportions", "Visual feature match"])
+                SimilarityCluster(id: "visual-\(members[0].id)", memberIDs: members.map(\.id), keeper: KeeperPolicy.suggest(members), algorithmVersion: "vision-near-anchor-v2", whyGrouped: ["Close capture time", "Similar proportions", "Visual feature match"])
             }
         }
     }

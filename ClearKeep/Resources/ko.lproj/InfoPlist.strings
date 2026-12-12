@@ -1,0 +1,2 @@
+"NSPhotoLibraryUsageDescription" = "Stillmint는 선택한 사진을 분석하여 삭제할 항목을 직접 결정할 수 있도록 도와줍니다.";
+"NSPhotoLibraryAddUsageDescription" = "Stillmint는 압축한 동영상 사본을 사진 앱에 저장하고 원본은 보관합니다. 삭제는 사용자가 확인한 항목에 한해 실행 전에 확인을 요청합니다.";

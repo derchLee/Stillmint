@@ -33,8 +33,15 @@ final class FileCompressionOperationStore: CompressionOperationStoring, @uncheck
         } catch { throw CompressionFailure.persistence }
     }
     private static func isSupported(_ operation: CompressionOperation) -> Bool {
-        operation.algorithmVersion == 1 && !operation.sourceID.isEmpty
-            && (operation.outputID == nil || operation.outputID != operation.sourceID)
+        guard [1, 2].contains(operation.algorithmVersion), !operation.sourceID.isEmpty,
+              operation.outputID == nil || operation.outputID != operation.sourceID else { return false }
+        // V1 records remain readable without being promoted to current quality proof.
+        // V2 has no proof until validation, but a save/recovery must retain that proof.
+        if operation.algorithmVersion == 2,
+           [.readyToSave, .saving, .pendingVerification, .verified, .completed].contains(operation.state) {
+            return operation.output?.encodingProof?.verifiesQuality == true
+        }
+        return true
     }
 }
 
@@ -48,15 +55,17 @@ final class KeychainCompressionQuotaLedger: CompressionQuotaLedger {
         var result: CFTypeRef?
         let status = SecItemCopyMatching(request as CFDictionary, &result)
         if status == errSecItemNotFound { return CompressionQuotaSnapshot() }
-        guard status == errSecSuccess, let data = result as? Data,
-              let value = try? JSONDecoder().decode(Envelope.self, from: data), value.version == 1,
-              value.snapshot.consumedCount <= 10 else { throw CompressionFailure.persistence }
+        guard status == errSecSuccess, let data = result as? Data else { throw CompressionFailure.persistence }
+        return try Self.decodeSnapshot(data)
+    }
+    static func decodeSnapshot(_ data: Data) throws -> CompressionQuotaSnapshot {
+        guard let value = try? JSONDecoder().decode(Envelope.self, from: data), value.version == 1, value.snapshot.consumedCount <= 20 else { throw CompressionFailure.persistence }
         return value.snapshot
     }
     func commit(operationID: UUID) throws {
         var snapshot = try read()
         if snapshot.consumedOperationIDs.contains(operationID) { return }
-        guard snapshot.consumedCount < 10 else { throw CompressionFailure.purchaseRequired }
+        guard snapshot.consumedCount < 20 else { throw CompressionFailure.purchaseRequired }
         snapshot.consumedOperationIDs.insert(operationID)
         let data = try JSONEncoder().encode(Envelope(snapshot: snapshot))
         let attributes: [String: Any] = [kSecValueData as String: data]

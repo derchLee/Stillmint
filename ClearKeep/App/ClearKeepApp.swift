@@ -16,8 +16,19 @@ struct ClearKeepApp: App {
         WindowGroup {
             RootView(model: model)
                 .preferredColorScheme(nil)
+                #if DEBUG
+                .modifier(DebugE2ELayoutModifier())
+                #endif
                 .task { await model.store.load() }
-                .onChange(of: scenePhase) { _, phase in if phase != .active { model.flushReviewCheckpoint() } }
+                .onChange(of: scenePhase, initial: true) { _, phase in
+                    if phase == .active {
+                        // The isolated DEBUG fixtures have their own explicit lifecycle.
+                        if model.photoLibrary is PhotoLibraryService { model.refreshPhotoLibrary() }
+                    } else {
+                        if model.photoLibrary is PhotoLibraryService { model.suspendPhotoRefresh(inBackground: phase == .background) }
+                        model.flushReviewCheckpoint()
+                    }
+                }
         }
     }
 }

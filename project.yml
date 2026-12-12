@@ -1,27 +1,35 @@
-name: ClearKeep
+name: Stillmint
 options:
   deploymentTarget: { iOS: "17.0" }
+  developmentLanguage: en
+  knownRegions: [en, zh-Hans, ja, ko, es, de, fr]
+packages:
+  ZIPFoundation:
+    url: https://github.com/weichsel/ZIPFoundation.git
+    exactVersion: 0.9.19
 targets:
-  ClearKeep:
+  Stillmint:
     type: application
     platform: iOS
+    dependencies: [{package: ZIPFoundation}]
     sources:
       - path: ClearKeep
     settings:
       base:
+        PRODUCT_NAME: Stillmint
+        PRODUCT_MODULE_NAME: ClearKeep
         PRODUCT_BUNDLE_IDENTIFIER: $(CK_BUNDLE_ID)
         MARKETING_VERSION: $(CK_MARKETING_VERSION)
         CURRENT_PROJECT_VERSION: $(CK_BUILD_NUMBER)
         SWIFT_VERSION: 6.0
         GENERATE_INFOPLIST_FILE: NO
         INFOPLIST_FILE: ClearKeep/Supporting/Info.plist
-        CK_BUNDLE_ID: com.example.clearkeep.replace-before-release
-        CK_MARKETING_VERSION: 1.0
-        CK_BUILD_NUMBER: 1
-        CK_LIFETIME_PRODUCT_ID: com.clearkeep.lifetime
-        CK_PRIVACY_POLICY_URL: https://YOUR-DOMAIN.example/privacy
-        CK_TERMS_URL: https://YOUR-DOMAIN.example/terms
-        CK_SUPPORT_URL: ""
+        CK_BUNDLE_ID: com.upupdays.stillmint
+        CK_MARKETING_VERSION: 1.3
+        CK_BUILD_NUMBER: 16
+        DEVELOPMENT_TEAM: Q83X7B225C
+        CK_LIFETIME_PRODUCT_ID: com.upupdays.stillmint
+        CK_WEBSITE_URL: https://stillmint.upupdays.com
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         TARGETED_DEVICE_FAMILY: 1
         SUPPORTED_PLATFORMS: iphoneos iphonesimulator
@@ -33,33 +41,39 @@ targets:
           CODE_SIGNING_ALLOWED: NO
         Release:
           CODE_SIGN_STYLE: Automatic
-  ClearKeepTests:
+  StillmintTests:
     type: bundle.unit-test
     platform: iOS
     sources: [ClearKeepTests]
-    dependencies: [{target: ClearKeep}]
+    dependencies: [{target: Stillmint}, {package: ZIPFoundation}]
     settings:
       base:
+        PRODUCT_NAME: StillmintTests
+        PRODUCT_MODULE_NAME: ClearKeepTests
+        TEST_HOST: $(BUILT_PRODUCTS_DIR)/Stillmint.app/Stillmint
         PRODUCT_BUNDLE_IDENTIFIER: com.example.clearkeep.prototype.tests
         CODE_SIGNING_ALLOWED: NO
         GENERATE_INFOPLIST_FILE: YES
         SWIFT_VERSION: 6.0
         SWIFT_STRICT_CONCURRENCY: complete
-  ClearKeepUITests:
+  StillmintUITests:
     type: bundle.ui-testing
     platform: iOS
     sources: [ClearKeepUITests]
-    dependencies: [{target: ClearKeep}]
+    dependencies: [{target: Stillmint}]
     settings:
       base:
+        PRODUCT_NAME: StillmintUITests
+        PRODUCT_MODULE_NAME: ClearKeepUITests
         PRODUCT_BUNDLE_IDENTIFIER: com.example.clearkeep.uitests
         CODE_SIGNING_ALLOWED: NO
         GENERATE_INFOPLIST_FILE: YES
         SWIFT_VERSION: 6.0
-        TEST_TARGET_NAME: ClearKeep
-  ClearKeepStoreKitHost:
+        TEST_TARGET_NAME: Stillmint
+  StillmintStoreKitHost:
     type: application
     platform: iOS
+    dependencies: [{package: ZIPFoundation}]
     sources:
       - path: ClearKeep
         excludes: [App/ClearKeepApp.swift]
@@ -68,6 +82,8 @@ targets:
         buildPhase: resources
     settings:
       base:
+        PRODUCT_NAME: StillmintStoreKitHost
+        PRODUCT_MODULE_NAME: ClearKeepStoreKitHost
         PRODUCT_BUNDLE_IDENTIFIER: com.example.clearkeep.storekit-testhost
         GENERATE_INFOPLIST_FILE: YES
         SWIFT_VERSION: 6.0
@@ -77,15 +93,18 @@ targets:
         CODE_SIGN_IDENTITY: "-"
         CODE_SIGN_ENTITLEMENTS: StoreKitTestHost/StoreKitTestHost.entitlements
         TARGETED_DEVICE_FAMILY: 1
-  ClearKeepStoreKitTests:
+  StillmintStoreKitTests:
     type: bundle.unit-test
     platform: iOS
     sources: [ClearKeepStoreKitTests]
     dependencies:
-      - target: ClearKeepStoreKitHost
+      - target: StillmintStoreKitHost
       - sdk: StoreKitTest.framework
     settings:
       base:
+        PRODUCT_NAME: StillmintStoreKitTests
+        PRODUCT_MODULE_NAME: ClearKeepStoreKitTests
+        TEST_HOST: $(BUILT_PRODUCTS_DIR)/StillmintStoreKitHost.app/StillmintStoreKitHost
         PRODUCT_BUNDLE_IDENTIFIER: com.example.clearkeep.storekit-tests
         GENERATE_INFOPLIST_FILE: YES
         CODE_SIGNING_ALLOWED: YES
@@ -93,32 +112,32 @@ targets:
         SWIFT_VERSION: 6.0
         SWIFT_STRICT_CONCURRENCY: complete
 schemes:
-  ClearKeep:
+  Stillmint:
     build:
       targets:
-        ClearKeep: all
+        Stillmint: all
     test:
-      targets: [ClearKeepTests]
-  ClearKeepE2E:
+      targets: [StillmintTests]
+  StillmintE2E:
     build:
       targets:
-        ClearKeep: all
-        ClearKeepUITests: [test]
+        Stillmint: all
+        StillmintUITests: [test]
     test:
-      targets: [ClearKeepUITests]
+      targets: [StillmintUITests]
       testPlans:
-        - path: ClearKeepE2E.xctestplan
+        - path: StillmintE2E.xctestplan
           defaultPlan: true
-  ClearKeepStoreKit:
+  StillmintStoreKit:
     run:
       storeKitConfiguration: ClearKeep.storekit
     build:
       targets:
-        ClearKeepStoreKitHost: all
+        StillmintStoreKitHost: all
     test:
       targets:
-        - name: ClearKeepStoreKitTests
+        - name: StillmintStoreKitTests
           parallelizable: false
       testPlans:
-        - path: ClearKeepStoreKit.xctestplan
+        - path: StillmintStoreKit.xctestplan
           defaultPlan: true

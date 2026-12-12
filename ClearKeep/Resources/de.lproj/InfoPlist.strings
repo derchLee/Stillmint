@@ -1,0 +1,2 @@
+"NSPhotoLibraryUsageDescription" = "Stillmint analysiert die von dir ausgewählten Fotos, damit du entscheiden kannst, was du löschen möchtest.";
+"NSPhotoLibraryAddUsageDescription" = "Stillmint speichert komprimierte Videokopien in Fotos und behält die Originale. Vor dem Löschen wird nur für die von dir bestätigten Objekte eine Bestätigung angefordert.";

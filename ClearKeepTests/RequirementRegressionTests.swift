@@ -3,6 +3,55 @@ import XCTest
 
 @MainActor
 final class RequirementRegressionTests: XCTestCase {
+    func testPlainScanReasonsSeparateOriginalPhotoPolicyFromOtherFailures() throws {
+        var work = DeepScanWork(version: 1, scope: "synthetic")
+        let ids = (0..<32).map { "photo-\($0)" }
+        var jobs = Set(ids.map { "photoExact:" + $0 })
+        for id in ids { work.states["photoExact:" + id] = .technical }
+        for id in ids + ["photo-extra"] {
+            jobs.insert("photoVisual:" + id); work.states["photoVisual:" + id] = .checked
+        }
+        var progress = work.coverage(jobs: jobs, phase: .completed)
+        progress.explanation = work.explanation(jobs: jobs, excludedExactPhotoIDs: Set(ids), comparisonsComplete: true)
+        XCTAssertEqual(progress.explanation?.unsupportedOriginalPhotos, 32)
+        XCTAssertEqual(progress.otherUnfinishedChecks, 0)
+        XCTAssertEqual(progress.statusKey, "Similar-photo checks are complete.")
+        jobs.insert("videoVisual:failed"); work.states["videoVisual:failed"] = .technical
+        progress = work.coverage(jobs: jobs, phase: .completed)
+        progress.explanation = work.explanation(jobs: jobs, excludedExactPhotoIDs: Set(ids), comparisonsComplete: true)
+        XCTAssertEqual(progress.explanation?.unsupportedOriginalPhotos, 32)
+        XCTAssertEqual(progress.otherUnfinishedChecks, 1)
+        XCTAssertEqual(progress.statusKey, "Check ended. Some checks could not finish.")
+    }
+
+    func testPlainScanVisualFailureAndHeatPauseDoNotClaimCompletion() {
+        var work = DeepScanWork(version: 1, scope: "synthetic")
+        work.states = ["photoExact:p": .technical, "photoVisual:p": .technical]
+        let jobs = Set(work.states.keys)
+        var progress = work.coverage(jobs: jobs, phase: .completed)
+        progress.explanation = work.explanation(jobs: jobs, excludedExactPhotoIDs: ["p", "outside"], comparisonsComplete: true)
+        XCTAssertEqual(progress.explanation?.unsupportedOriginalPhotos, 1)
+        XCTAssertEqual(progress.explanation?.similarPhotosComplete, false)
+        XCTAssertEqual(progress.otherUnfinishedChecks, 1)
+        XCTAssertEqual(progress.statusKey, "Check ended. Some checks could not finish.")
+        progress.phase = .paused
+        progress.explanation = work.explanation(jobs: jobs, excludedExactPhotoIDs: [], comparisonsComplete: false, pausedForHeat: true)
+        XCTAssertEqual(progress.statusKey, "Your iPhone is warm. Paused; continue after it cools.")
+        progress.explanation = work.explanation(jobs: jobs, excludedExactPhotoIDs: [], comparisonsComplete: false)
+        XCTAssertEqual(progress.statusKey, "Paused. You can continue.")
+        XCTAssertEqual(work.states["photoVisual:p"], .technical, "Display reasons must never rewrite job states")
+    }
+
+    func testPlainScanOldCacheAndUnreadableDoNotInventReasons() throws {
+        let old = Data(#"{"phase":"completed","checked":33,"pending":0,"unreadable":1,"technical":32,"totalKnown":true}"#.utf8)
+        let progress = try JSONDecoder().decode(DeepScanProgress.self, from: old)
+        XCTAssertNil(progress.explanation)
+        XCTAssertEqual(progress.otherUnfinishedChecks, 32)
+        XCTAssertEqual(progress.statusKey, "Check ended. Some checks could not finish.")
+        let paused = DeepScanProgress.unknown(.paused)
+        XCTAssertEqual(paused.statusKey, "Paused. You can continue.")
+    }
+
     func testCompressionRejectsUnknownAlgorithmWithoutDamagingKnownOperation() throws {
         let directory = temporaryDirectory()
         defer { try? FileManager.default.removeItem(at: directory) }
@@ -144,7 +193,7 @@ final class RequirementRegressionTests: XCTestCase {
         XCTAssertTrue(model.deletionPlanIdentifiers.isEmpty)
     }
 
-    func testStartingAnotherCategoryClearsPriorSelectionsAndProtectionUnlocks() async throws {
+    func testStartingAnotherCategoryPreservesExplicitPendingChoicesAndUnlocks() async throws {
         let directory = temporaryDirectory()
         defer { try? FileManager.default.removeItem(at: directory) }
         let screen = FakePhotoLibrary.makeItem(id: "protected-screen", category: .screenshots, favorite: true)
@@ -160,9 +209,9 @@ final class RequirementRegressionTests: XCTestCase {
         model.toggle(identifier: screen.id)
         XCTAssertEqual(model.selectedIdentifiers, [screen.id])
         model.beginReview(category: .similar)
-        XCTAssertTrue(model.selectedIdentifiers.isEmpty)
-        XCTAssertTrue(model.unlockedIdentifiers.isEmpty)
-        XCTAssertTrue(model.deletionPlanIdentifiers.isEmpty)
+        XCTAssertEqual(model.selectedIdentifiers, [screen.id])
+        XCTAssertTrue(model.unlockedIdentifiers.contains(screen.id))
+        XCTAssertEqual(model.deletionPlanIdentifiers, [screen.id])
     }
 
     private func temporaryDirectory() -> URL { FileManager.default.temporaryDirectory.appendingPathComponent("RequirementRegression-" + UUID().uuidString) }
@@ -204,9 +253,9 @@ private final class RegressionOperationStore: CompressionOperationStoring, @unch
 }
 
 @MainActor private final class RegressionExporter: VideoCompressionExporting {
-    func inspect(sourceID: String) async throws -> CompressionSource { .init(duration: 60, bytes: 1000, bytesAreMeasured: true, hasAudio: false, displayWidth: 100, displayHeight: 100) }
+    func inspect(sourceID: String) async throws -> CompressionSource { .init(duration: 60, bytes: 10_000_000, bytesAreMeasured: true, hasAudio: false, displayWidth: 100, displayHeight: 100) }
     func availableTemporaryBytes() throws -> Int64 { Int64.max }
-    func export(sourceID: String, profile: CompressionProfile, sampleDuration: Double?, operationID: UUID, progress: @escaping @Sendable (Double) -> Void) async throws -> CompressionExportedFile { .init(url: URL(fileURLWithPath: "/tmp/requirement-regression-not-a-real-video"), bytes: 500) }
+    func export(sourceID: String, profile: CompressionProfile, sampleDuration: Double?, operationID: UUID, progress: @escaping @Sendable (Double) -> Void) async throws -> CompressionExportedFile { .init(url: URL(fileURLWithPath: "/tmp/requirement-regression-not-a-real-video"), bytes: 5_000_000) }
     func validate(file: CompressionExportedFile, source: CompressionSource, expectedDuration: Double) async throws -> CompressionValidatedOutput { .init(bytes: file.bytes, duration: expectedDuration, hasAudio: false, displayWidth: 100, displayHeight: 100) }
     func cleanup(operationID: UUID) throws {}
 }
@@ -233,7 +282,7 @@ private final class RegressionOperationStore: CompressionOperationStoring, @unch
         if didStart { return }
         await withCheckedContinuation { startWaiters.append($0) }
     }
-    func inspect(sourceID: String) async throws -> CompressionSource { .init(duration: 60, bytes: 1000, bytesAreMeasured: true, hasAudio: false, displayWidth: 100, displayHeight: 100) }
+    func inspect(sourceID: String) async throws -> CompressionSource { .init(duration: 60, bytes: 10_000_000, bytesAreMeasured: true, hasAudio: false, displayWidth: 100, displayHeight: 100) }
     func availableTemporaryBytes() throws -> Int64 { Int64.max }
     func export(sourceID: String, profile: CompressionProfile, sampleDuration: Double?, operationID: UUID, progress: @escaping @Sendable (Double) -> Void) async throws -> CompressionExportedFile {
         try await withCheckedThrowingContinuation { continuation in
