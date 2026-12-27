@@ -1,8 +1,10 @@
 # Stillmint website
 
-Static multilingual website for Stillmint. Default language: English. Supported product locales: en, zh-Hans, de, es, fr, ja, ko.
+The static site at [stillmint.upupdays.com](https://stillmint.upupdays.com/) links to [Stillmint on the App Store](https://apps.apple.com/app/id6831987490). The default language is English. Download availability and prices depend on the visitor’s storefront.
 
 ## Build and verify
+
+Use Node.js 22 or later. From this directory, run each command in order.
 
 ```sh
 node scripts/build.mjs
@@ -10,20 +12,12 @@ node scripts/check.mjs
 python3 -m http.server 8765 --bind 127.0.0.1 --directory dist
 ```
 
-Open `/en/`. Every locale has home, features, pricing, support, privacy, terms and purchase-policy. Existing English root and policy routes are preserved. All pages work without browser JavaScript.
+Open [the English homepage](http://127.0.0.1:8765/en/) or [the Simplified Chinese homepage](http://127.0.0.1:8765/zh-Hans/). The seven languages (en, zh-Hans, de, es, fr, ja, ko) each have home, features, pricing, support, privacy, terms and purchase policy pages. English and Simplified Chinese also have guide indexes and guides for comparing photos, compressing videos and exporting originals as ZIP files.
 
-- `src/content.mjs`: complete translated content.
-- `src/site-config.mjs`: supplied domain/email and verified availability configuration. Do not invent a Store ID or price.
-- `dist/assets/site.css`: responsive shared styling.
-- `docs/asset-provenance.json`: screenshot source and SHA256. Screenshots are actual app views from a dedicated iPhone Simulator using demonstration data, not physical-device screenshots.
-- `docs/website-prd-20261205.md` and `docs/website-design-technical-20261205.md`: scope, facts and implementation.
+## Update the site
 
-## Canonical source and publication
+- Edit `src/content.mjs` for product and policy copy, `src/seo-content.mjs` for search snippets and guides, and `src/site-config.mjs` for site settings and the App Store URL.
+- Keep `dist/assets/` in place. The generator uses its stylesheet and images as inputs. Screenshot sources and checksums are in `docs/asset-provenance.json`.
+- Rebuild and commit the generated files with the source changes. The checker validates the 57 canonical pages, download links, localized metadata, structured data and sitemap. Older English paths still point to their canonical pages under `/en/`.
 
-This directory is the current seven-language source for https://stillmint.upupdays.com. It is maintained alongside the iPhone app in the Stillmint GitHub repository. `web/stillmint-public` is an older local website and is not the current site.
-
-`dist/` is included because the site is deployed as static files and the build reuses the first-party images and stylesheet in `dist/assets/`. Run the build and checker above before publishing. Node.js 22 or later is recommended.
-
-The original working source was copied from `productline/sites/stillmint-website` without its nested Git history, `.openai` hosting identity, or raw QA logs. The imported source uses `publication: public`; this records the source setting rather than proving any current server or App Store status.
-
-No server deployment is performed by committing this directory. App Store pricing, purchase availability and historical paid-download entitlements must be checked separately. `appStoreURL` remains unset until an owner-verified storefront URL is supplied.
+Publish the full `dist/` tree as the static document root. Committing the files does not deploy the site.

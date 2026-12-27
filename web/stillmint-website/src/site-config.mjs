@@ -1,1 +1,1 @@
-export const config = { name: 'Stillmint', domain: 'https://stillmint.upupdays.com', email: 'elber19960712@gmail.com', appStoreURL: null, locales: ['en','zh-Hans','de','es','fr','ja','ko'], defaultLocale: 'en', updated: '2026-12-05', publication: 'public' };
+export const config = { name: 'Stillmint', domain: 'https://stillmint.upupdays.com', email: 'elber19960712@gmail.com', appStoreURL: 'https://apps.apple.com/app/id6831987490', appStoreID: '6831987490', locales: ['en','zh-Hans','de','es','fr','ja','ko'], defaultLocale: 'en', updated: '2026-12-27', publication: 'public' };
