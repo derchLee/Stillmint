@@ -25,8 +25,8 @@ targets:
         GENERATE_INFOPLIST_FILE: NO
         INFOPLIST_FILE: ClearKeep/Supporting/Info.plist
         CK_BUNDLE_ID: com.upupdays.stillmint
-        CK_MARKETING_VERSION: 1.3
-        CK_BUILD_NUMBER: 16
+        CK_MARKETING_VERSION: 1.3.1
+        CK_BUILD_NUMBER: 17
         DEVELOPMENT_TEAM: Q83X7B225C
         CK_LIFETIME_PRODUCT_ID: com.upupdays.stillmint
         CK_WEBSITE_URL: https://stillmint.upupdays.com

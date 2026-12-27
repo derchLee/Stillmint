@@ -1086,10 +1086,10 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				CK_BUILD_NUMBER = 16;
+				CK_BUILD_NUMBER = 17;
 				CK_BUNDLE_ID = com.upupdays.stillmint;
 				CK_LIFETIME_PRODUCT_ID = com.upupdays.stillmint;
-				CK_MARKETING_VERSION = 1.3;
+				CK_MARKETING_VERSION = 1.3.1;
 				CK_WEBSITE_URL = "https://stillmint.upupdays.com";
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
@@ -1104,7 +1104,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.3;
+				MARKETING_VERSION = 1.3.1;
 				PRODUCT_BUNDLE_IDENTIFIER = "$(CK_BUNDLE_ID)";
 				"PRODUCT_BUNDLE_IDENTIFIER[sdk=iphoneos*]" = com.upupdays.stillmint;
 				PRODUCT_MODULE_NAME = ClearKeep;
@@ -1125,10 +1125,10 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				CK_BUILD_NUMBER = 16;
+				CK_BUILD_NUMBER = 17;
 				CK_BUNDLE_ID = com.upupdays.stillmint;
 				CK_LIFETIME_PRODUCT_ID = com.upupdays.stillmint;
-				CK_MARKETING_VERSION = 1.3;
+				CK_MARKETING_VERSION = 1.3.1;
 				CK_WEBSITE_URL = "https://stillmint.upupdays.com";
 				CODE_SIGNING_ALLOWED = NO;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
@@ -1144,7 +1144,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.3;
+				MARKETING_VERSION = 1.3.1;
 				PRODUCT_BUNDLE_IDENTIFIER = "$(CK_BUNDLE_ID)";
 				"PRODUCT_BUNDLE_IDENTIFIER[sdk=iphoneos*]" = com.upupdays.stillmint;
 				PRODUCT_MODULE_NAME = ClearKeep;
